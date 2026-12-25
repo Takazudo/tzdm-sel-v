@@ -7,7 +7,6 @@ Every picture names the circuit it was drawn from. --check runs offline and fail
 """
 from __future__ import annotations
 
-from concurrent.futures import ThreadPoolExecutor
 import math
 from pathlib import Path
 import sys
@@ -17,7 +16,7 @@ import run as S
 OUT = S.HERE.parents[2] / 'doc/public/simulation'
 INK, MUTED, GRID = '#1f2328', '#59636e', '#d8dee4'
 COLOURS = ('#2a78d6', '#c2571a', '#3a8a4d', '#8250b4')
-PICTURES = ('response.svg', 'resonance.svg', 'tracking.svg')
+PICTURES = ('centre.svg', 'unchosen.svg', 'step.svg')
 
 
 def panel(lines, left, top, width, height, title, x_ticks, y_ticks, x_label, y_label, log=True) -> str:
@@ -58,23 +57,25 @@ def main() -> int:
         stale = [n for n in PICTURES if S.circuit_digest() not in (OUT / n).read_text()]
         print(f'FAIL drawn from another circuit: {stale}; run sim/plots.py' if stale else 'PASS: the simulated curves belong to this circuit')
         return bool(stale)
+    import numpy as np
     S.LIBRARY[:] = [S.models()]
     hertz = {20: '20 Hz', 100: '100', 1000: '1 k', 10000: '10 k', 20000: ''}
-    level = lambda **kw: {n: S.db(y) for n, y in zip(('LP', 'BP', 'HP'), S.curves(low=10, high=30e3, points=100, end=0, **kw)[1:])}
-    f = S.curves(low=10, high=30e3, points=100, end=0)[0]
-    at_1k = S.knob_for(1000)
-    flat = level(knobs={'FREQ': at_1k, 'RES': 0.0})
-    svg('response.svg', 640, 380, 'LP, BP and HP at a cutoff of 1 kHz with RES at zero, simulated', [
-        panel({n: (f, y) for n, y in flat.items()}, 60, 60, 550, 260, 'Cutoff 1 kHz, RES at zero', hertz, (-60, -40, -20, 0, 20), 'Frequency', 'dB')])
-    svg('resonance.svg', 640, 380, 'LP at a cutoff of 1 kHz with four settings of RES, simulated', [
-        panel({f'RES {round(100 * r)} %': (f, level(knobs={'FREQ': at_1k, 'RES': r})['LP']) for r in (0.0, 0.4, 0.6, 0.75)}, 60, 60, 550, 260, 'LP, cutoff 1 kHz', hertz,
-              (-60, -40, -20, 0, 20), 'Frequency', 'dB')])
-    with ThreadPoolExecutor(4) as pool:
-        run = lambda function, items: list(pool.map(function, items))
-        rows = {f'{bw / 1e3:g} kHz cell': S.tracking(run, bandwidth=bw) for bw in (S.BANDWIDTH, 250e3, 1e6)}
-    svg('tracking.svg', 640, 380, 'Error of the oscillation against exact octaves, simulated', [
-        panel({n: ([440 * 2.0 ** k for k in r], list(r.values())) for n, r in rows.items()}, 60, 60, 550, 260, 'Oscillation at full RES, FREQ CV at one octave per volt', {50: '50 Hz', 100: '100', 1000: '1 k', 10000: '10 k', 15000: ''},
-              (-60, -40, -20, 0, 20, 40), 'Frequency', 'cents')])
+    f = np.geomspace(20, 20e3, 61)
+    level = lambda **kw: (f, S.db(S.response('v(main)', f, **kw)[:, 0]))
+    first = S._between('in2', 'a2_fb', 'C')
+    middle = {'position': 2, 'sources': {'IN 2': 'DC 0 AC 1'}, 'knobs': {'ATTEN 2': 0.5}}
+    svg('centre.svg', 640, 380, 'Audio at MAIN with the ATTEN knob in the middle, simulated', [
+        panel({'22 pF across the feedback only': level(**middle, tweaks={first: 1e-6}), '22 pF across both resistors': level(**middle)}, 60, 60, 550, 260,
+              'Audio left at MAIN with the ATTEN knob in the middle', hertz, (-120, -100, -80, -60, -40, -20, 0), 'Frequency', 'dB')])
+    svg('unchosen.svg', 640, 380, 'Channel 1 at MAIN while channel 2 is chosen, simulated', [
+        panel({f'{c * 1e12:g} pF': level(position=2, sources={'IN 1': 'DC 0 AC 1'}, contact=c) for c in (1e-12, 2e-12, 4e-12)}, 60, 60, 550, 260,
+              'Channel 1 heard at MAIN while channel 2 is chosen', hertz, (-140, -120, -100, -80, -60, -40), 'Frequency', 'dB')])
+    lines = {}
+    for farad in (0.0, 1e-9, 10e-9):
+        t, y = S.tran('v(main)', 1e-7, 210e-6, ideal=True, position=2, sources={'IN 2': 'PULSE(0 1 10u 10n 10n 1 2)'}, cable=farad)
+        lines[f'{farad * 1e9:g} nF'] = 1e6 * t[::10], y[::10, 0] - y[0, 0]
+    svg('step.svg', 640, 380, 'Step of 1 V at MAIN with three cable capacitances, simulated', [
+        panel(lines, 60, 60, 550, 260, 'Step of 1 V at MAIN with this much cable', {0: '0', 50: '50', 100: '100', 150: '150', 200: '200'}, (0, 0.2, 0.4, 0.6, 0.8, 1.0, 1.2), 'Microseconds', 'V', log=False)])
     return 0
 
 

@@ -1,0 +1,531 @@
+{
+ "circuit_sha256": "df4b9312c2696386de42fecd596b1dfa0cf5fbd652258aae3ea9282fdefebfe7",
+ "models": [
+  {
+   "part": "OPA4197IDR and OPA2197IDR (the model covers OPAx197)",
+   "title": "TI OPAx197 PSpice Model (Rev. D), Final 1.3",
+   "url": "https://www.ti.com/lit/zip/SBOMA34",
+   "sha256": "9e55fcaa23d54cee025dda3fa9872b11c41c531f82e0802c2b93d51e943666e5"
+  }
+ ],
+ "conditions": "Digital simulation; nothing was measured. The op amps are a simple 10 MHz model fitted to the data sheet. In the phase margin gate and in half of the overshoot gate the amplifier under test uses the TI model. The diodes are fits to the data sheets.",
+ "gates": {
+  "main_against_out": {
+   "limit": "OFFSET empty, 100 k on every output: MAIN is higher than the chosen OUT by the loss of the 1.5 k resistor of OUT, within 0.5 mV; the largest error of 0.1 % resistors and op amps is stated",
+   "status": "PASS",
+   "found": {
+    "MAIN and OUT at V 5 V": [
+     4.9999,
+     4.9261
+    ],
+    "MAIN minus OUT, mV": 73.8,
+    "the same as a share, %": 1.48,
+    "not explained by the resistor, mV": 0.083,
+    "more or less by 0.1 % resistors and op amp offsets, MAIN against the voltage in front of the OUT resistor, mV": 10.6
+   }
+  },
+  "slider_ends": {
+   "limit": "lower end 0 V within 20 mV and never below -20 mV; upper end 5 V within the 5 % of the regulator plus 2 %, at MAIN; OUT is lower by its resistor",
+   "status": "PASS",
+   "found": {
+    "V down, MAIN and OUT 2 into 100 k, V": [
+     0.01,
+     0.0099
+    ],
+    "V down, more or less by resistors and offsets, mV": 1.2,
+    "V up, MAIN and OUT 2 into 100 k, V": [
+     4.9889,
+     4.9152
+    ],
+    "V up, more or less by resistors and offsets, mV": 31.2,
+    "lower end, extremes, mV": [
+     -1.1,
+     11.7
+    ],
+    "upper end, extremes, V": [
+     4.71,
+     5.283
+    ],
+    "half travel, V": 2.439,
+    "note": "half travel is lower than 2.5 V because the 100 k resistor loads the 10 k track"
+   }
+  },
+  "attenuverters": {
+   "limit": "x1, 0 and x-1 at MAIN within 0.7 % of the input, the sum of all resistor tolerances on the path; the error of the click position is stated",
+   "status": "PASS",
+   "found": {
+    "ATTEN 2, x-1: volts from 5 V, and more or less, mV": [
+     -4.9995,
+     21.1
+    ],
+    "ATTEN 2, x0: volts from 5 V, and more or less, mV": [
+     -0.0,
+     6.2
+    ],
+    "ATTEN 2, x1: volts from 5 V, and more or less, mV": [
+     4.9995,
+     31.1
+    ],
+    "ATTEN OFFSET, x-1: volts from 5 V, and more or less, mV": [
+     -4.9995,
+     21.1
+    ],
+    "ATTEN OFFSET, x0: volts from 5 V, and more or less, mV": [
+     0.0,
+     6.2
+    ],
+    "ATTEN OFFSET, x1: volts from 5 V, and more or less, mV": [
+     4.9995,
+     11.1
+    ],
+    "worst error, % of the input": 0.63,
+    "at the click with the wiper at 60 % of the track, the limit of the pot, V from 5 V": 1.01,
+    "note": "the resistors of the attenuverter are exact, the click is not: the pot decides how much is left there. Bench item"
+   }
+  },
+  "centre_leak": {
+   "limit": "stated, no limit: audio at MAIN with the ATTEN knob exactly in the middle, against the knob at x1",
+   "status": "PASS",
+   "found": {
+    "at 1 kHz and 10 kHz, dB": {
+     "equal capacitors": [
+      -64.4,
+      -44.2
+     ],
+     "capacitors 5 % apart from their values, one way": [
+      -80.9,
+      -53.3
+     ],
+     "the other way": [
+      -57.8,
+      -37.9
+     ],
+     "without the capacitor across the input resistor": [
+      -42.5,
+      -22.7
+     ]
+    }
+   }
+  },
+  "unchosen": {
+   "limit": "-60 dB or less at 10 kHz for each channel that is not chosen, in every position, with 1 pF across an open contact",
+   "status": "PASS",
+   "found": {
+    "position 1, channel 2, at 1 kHz and 10 kHz, dB": [
+     -105.4,
+     -90.0
+    ],
+    "position 1, channel 3, at 1 kHz and 10 kHz, dB": [
+     -196.0,
+     -160.6
+    ],
+    "position 2, channel 1, at 1 kHz and 10 kHz, dB": [
+     -90.6,
+     -70.8
+    ],
+    "position 2, channel 3, at 1 kHz and 10 kHz, dB": [
+     -90.6,
+     -70.8
+    ],
+    "position 3, channel 1, at 1 kHz and 10 kHz, dB": [
+     -196.0,
+     -160.6
+    ],
+    "position 3, channel 2, at 1 kHz and 10 kHz, dB": [
+     -105.4,
+     -90.0
+    ],
+    "position 2 at 10 kHz with 1, 2, 3 and 4 pF across the contact, dB": [
+     -70.8,
+     -64.7,
+     -61.2,
+     -58.7
+    ],
+    "tracks": "the capacitance of the tracks is not included yet: no board"
+   }
+  },
+  "loss": {
+   "limit": "0.5 dB or less from an IN to MAIN and to its OUT at 10 kHz, against 100 Hz",
+   "status": "PASS",
+   "found": {
+    "IN 1, x-1: MAIN at 10 kHz and 20 kHz, OUT at 10 kHz, dB": [
+     -0.1,
+     -0.2,
+     -0.03
+    ],
+    "IN 1, x1: MAIN at 10 kHz and 20 kHz, OUT at 10 kHz, dB": [
+     -0.16,
+     -0.4,
+     -0.08
+    ],
+    "IN 2, x-1: MAIN at 10 kHz and 20 kHz, OUT at 10 kHz, dB": [
+     -0.1,
+     -0.2,
+     -0.03
+    ],
+    "IN 2, x1: MAIN at 10 kHz and 20 kHz, OUT at 10 kHz, dB": [
+     -0.16,
+     -0.4,
+     -0.08
+    ],
+    "OFFSET, x-1: MAIN at 10 kHz and 20 kHz, dB": [
+     -0.07,
+     -0.07
+    ],
+    "OFFSET, x1: MAIN at 10 kHz and 20 kHz, dB": [
+     -0.02,
+     0.12
+    ]
+   }
+  },
+  "loops": {
+   "limit": "45 degrees or more around every op amp, with 0 to 10 nF at every output; the amplifier under test uses the TI model",
+   "status": "PASS",
+   "found": {
+    "phase margin, degrees": {
+     "a1": 74.6,
+     "v1": 74.6,
+     "l1_b": 64.5,
+     "n5v": 72.5,
+     "a2": 74.6,
+     "v2": 75.2,
+     "l2_b": 64.5,
+     "ao": 78.8,
+     "a3": 74.6,
+     "v3": 74.6,
+     "l3_b": 64.5,
+     "buf": 64.6,
+     "mix": 71.6,
+     "v1, 0 nF at its OUT": 71.6,
+     "v1, 10 nF at its OUT": 74.6,
+     "main_d, 0 nF at MAIN": 63.8,
+     "main_d, 0.1 nF at MAIN": 65.7,
+     "main_d, 0.33 nF at MAIN": 65.8,
+     "main_d, 1 nF at MAIN": 65.8,
+     "main_d, 2.2 nF at MAIN": 65.8,
+     "main_d, 4.7 nF at MAIN": 65.8,
+     "main_d, 10 nF at MAIN": 65.8,
+     "main_d, 1 k at MAIN": 65.0,
+     "buf, position 1": 63.4,
+     "l1_b, dark lamp": 64.4,
+     "a1, knob at x-1": 74.6,
+     "a1, knob at x0": 78.4
+    }
+   }
+  },
+  "overshoot": {
+   "limit": "25 % overshoot or less after a step of 1 V, with 0 to 10 nF at MAIN and at OUT, both op amp models",
+   "status": "PASS",
+   "found": {
+    "MAIN, 0 nF: % and us to within 1 %, simple model then TI model": [
+     [
+      0.0,
+      13.5
+     ],
+     [
+      0.0,
+      13.5
+     ]
+    ],
+    "MAIN, 0.1 nF: % and us to within 1 %, simple model then TI model": [
+     [
+      0.0,
+      12.8
+     ],
+     [
+      0.0,
+      12.8
+     ]
+    ],
+    "MAIN, 0.33 nF: % and us to within 1 %, simple model then TI model": [
+     [
+      0.0,
+      11.9
+     ],
+     [
+      0.0,
+      11.9
+     ]
+    ],
+    "MAIN, 1 nF: % and us to within 1 %, simple model then TI model": [
+     [
+      0.5,
+      11.8
+     ],
+     [
+      0.5,
+      11.8
+     ]
+    ],
+    "MAIN, 2.2 nF: % and us to within 1 %, simple model then TI model": [
+     [
+      1.9,
+      93.6
+     ],
+     [
+      1.9,
+      93.6
+     ]
+    ],
+    "MAIN, 4.7 nF: % and us to within 1 %, simple model then TI model": [
+     [
+      4.3,
+      189.4
+     ],
+     [
+      4.3,
+      189.4
+     ]
+    ],
+    "MAIN, 10 nF: % and us to within 1 %, simple model then TI model": [
+     [
+      8.4,
+      269.4
+     ],
+     [
+      8.4,
+      269.4
+     ]
+    ],
+    "OUT, 0 nF: % and us to within 1 %, simple model then TI model": [
+     [
+      0.0,
+      10.3
+     ],
+     [
+      0.0,
+      10.3
+     ]
+    ],
+    "OUT, 0.1 nF: % and us to within 1 %, simple model then TI model": [
+     [
+      0.0,
+      10.4
+     ],
+     [
+      0.0,
+      10.4
+     ]
+    ],
+    "OUT, 0.33 nF: % and us to within 1 %, simple model then TI model": [
+     [
+      0.0,
+      10.8
+     ],
+     [
+      0.0,
+      10.8
+     ]
+    ],
+    "OUT, 1 nF: % and us to within 1 %, simple model then TI model": [
+     [
+      0.0,
+      12.6
+     ],
+     [
+      0.0,
+      12.5
+     ]
+    ],
+    "OUT, 2.2 nF: % and us to within 1 %, simple model then TI model": [
+     [
+      0.0,
+      18.6
+     ],
+     [
+      0.0,
+      18.5
+     ]
+    ],
+    "OUT, 4.7 nF: % and us to within 1 %, simple model then TI model": [
+     [
+      0.0,
+      34.7
+     ],
+     [
+      0.0,
+      34.6
+     ]
+    ],
+    "OUT, 10 nF: % and us to within 1 %, simple model then TI model": [
+     [
+      0.0,
+      70.5
+     ],
+     [
+      0.0,
+      70.4
+     ]
+    ]
+   }
+  },
+  "shorted": {
+   "limit": "one output shorted to GND, or on +12 V or -12 V: the others move by 1 mV or less; every part inside its ratings at a 12.6 V bus",
+   "status": "PASS",
+   "found": {
+    "largest change of another output, mV": 0.001,
+    "shorted output with the op amp at its rail, mA": 7.9,
+    "against 12 V of the other sign, mA": 15.7,
+    "output resistor then, mW of 500": 364,
+    "note": "the op amp model has a fixed supply rejection; the ground of the bus is ideal"
+   }
+  },
+  "overvoltage": {
+   "limit": "+12 V and -12 V at every input at once, module on and off, 12.6 V bus: op amp inputs 10 mA or less, pots 50 mW or less",
+   "status": "PASS",
+   "found": {
+    "largest voltage at an op amp input in the simulation, V": 12.0,
+    "into an input with the module off, mA": [
+     1.2,
+     0.12
+    ],
+    "pot, mW of 50": 1.8,
+    "into an input jack, mA": 0.27
+   }
+  },
+  "clipping": {
+   "limit": "MAIN and OUT clip without a change of sign and without falling back, with IN up to 10 V, V at 5 V and OFFSET at 5 V or 10 V",
+   "status": "PASS",
+   "found": {
+    "OFFSET 5 V, bus 12 V: MAIN and OUT at IN -10, 0, 5 and 10 V": [
+     [
+      -0.01,
+      -4.94
+     ],
+     [
+      9.99,
+      4.92
+     ],
+     [
+      11.36,
+      9.84
+     ],
+     [
+      11.36,
+      11.37
+     ]
+    ],
+    "OFFSET 10 V, bus 12 V: MAIN and OUT at IN -10, 0, 5 and 10 V": [
+     [
+      4.99,
+      -4.94
+     ],
+     [
+      11.36,
+      4.92
+     ],
+     [
+      11.36,
+      9.84
+     ],
+     [
+      11.36,
+      11.37
+     ]
+    ],
+    "OFFSET -10 V, bus 12 V: MAIN and OUT at IN -10, 0, 5 and 10 V": [
+     [
+      -11.64,
+      -4.94
+     ],
+     [
+      -5.01,
+      4.92
+     ],
+     [
+      -0.01,
+      9.84
+     ],
+     [
+      1.46,
+      11.37
+     ]
+    ],
+    "OFFSET 5 V, bus 11.4 V: MAIN and OUT at IN -10, 0, 5 and 10 V": [
+     [
+      -0.01,
+      -4.94
+     ],
+     [
+      9.99,
+      4.92
+     ],
+     [
+      10.76,
+      9.84
+     ],
+     [
+      10.76,
+      10.78
+     ]
+    ],
+    "sine of 10 V at 1 kHz, sum 0 to 20 V: MAIN from and to, V": [
+     0.01,
+     11.36
+    ]
+   }
+  },
+  "switching": {
+   "limit": "while the lever moves, MAIN stays between the voltages of the channels it passes, within 2 % of the step; 1 to 3 passes channel 2",
+   "status": "PASS",
+   "found": {
+    "1 to 2, 0 nF: outside of the levels, % of the step": 0.22,
+    "1 to 2, 1 nF: outside of the levels, % of the step": 0.5,
+    "2 to 1, 0 nF: outside of the levels, % of the step": 0.22,
+    "2 to 1, 1 nF: outside of the levels, % of the step": 0.75,
+    "1 to 3, 0 nF: outside of the levels, % of the step": 0.1,
+    "1 to 3, 1 nF: outside of the levels, % of the step": 0.22,
+    "3 to 1, 0 nF: outside of the levels, % of the step": 0.1,
+    "3 to 1, 1 nF: outside of the levels, % of the step": 0.33,
+    "MAIN between the contacts on the way from 1 to 3, V (channel 2 is at 1 V)": 1.01,
+    "note": "contacts with five bounces of 50 us. The step itself is heard as a click with audio: bench item"
+   }
+  },
+  "supply_current": {
+   "limit": "70 mA or less per rail by data sheet maxima with all lamps bright, below the 120 mA hold current of the fuse at 50 C",
+   "status": "PASS",
+   "found": {
+    "all lamps bright at 5 V, typical, +12 V and -12 V, mA": [
+     24.5,
+     15.6
+    ],
+    "the same with data sheet limits, mA": [
+     33.9,
+     22.6
+    ],
+    "one lamp at 5 V and at the clipping level, mA": [
+     2.27,
+     4.24
+    ],
+    "every channel at the clipping level, with data sheet limits, mA": [
+     39.8,
+     35.3
+    ],
+    "fuse and Schottky then, V": 0.53,
+    "note": "without load at the jacks; each shorted output adds up to 8 mA to one rail"
+   }
+  },
+  "lamps": {
+   "limit": "lamps: 0.2 mA or less at 0 V, 1.8 to 2.8 mA at 5 V, and 10 mA or less at every extreme; dark below 0 V",
+   "status": "PASS",
+   "found": {
+    "V down, mA": 0.005,
+    "V in the middle, mA": 1.109,
+    "V up, mA": 2.268,
+    "IN 10 V and V up, mA": 4.506,
+    "IN -5 V, mA": -2.268,
+    "note": "a current below zero flows through the diode and the lamp is dark. The brightness is a bench item"
+   }
+  },
+  "ramps": {
+   "limit": "power-up with ramps of 1, 10 and 100 ms, one rail 5 ms late, and a gap of 20 ms: the outputs settle to the same voltages, no latch-up",
+   "status": "PASS",
+   "found": {
+    "largest difference from the settled state, mV": 0.0,
+    "settled after the end of the ramp, ms": 0.5,
+    "largest output voltage on the way, V": 5.0,
+    "note": "the models of the chips are ideal below their supply range: real start-up and one missing rail stay bench items"
+   }
+  }
+ }
+}
