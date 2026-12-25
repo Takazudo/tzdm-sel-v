@@ -44,7 +44,7 @@ All results are checks on committed files and simulations. There are no bench me
 
 ## What the simulation does not cover
 
-- **The tracks are estimated.** `hardware/tzdm-sel-v-3u/test/stray.py` repeats the sensitive checks with their capacitance: [results](/docs/project/tzdm-sel-v-3u/#the-tracks-let-less-than-66-db-of-another-channel-through). It is a formula on the high side, not a field solver.
+- **The tracks are estimated.** `hardware/tzdm-sel-v-3u/test/stray.py` repeats the sensitive checks with their capacitance: [results](/docs/project/tzdm-sel-v-3u/#the-other-channels-stay-quiet-with-the-real-tracks-too). It is a formula on the high side, not a field solver.
 - **The op amps are a simple 10 MHz model** fitted to the data sheet. The amplifier under test in the phase margin and overshoot checks uses the model of Texas Instruments.
 - **The lamps are a generic red model.** How bright 1 mA looks is a bench question.
 - **The contacts are ideal.** Their behaviour below 1 mA is a bench question.
