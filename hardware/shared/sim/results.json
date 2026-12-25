@@ -1,5 +1,5 @@
 {
- "circuit_sha256": "df4b9312c2696386de42fecd596b1dfa0cf5fbd652258aae3ea9282fdefebfe7",
+ "circuit_sha256": "714549e21f45f165f68a196d77817d462fb7fdce71f8b8b157d714e7d65c9b7c",
  "models": [
   {
    "part": "OPA4197IDR and OPA2197IDR (the model covers OPAx197)",
@@ -141,7 +141,7 @@
      -61.2,
      -58.7
     ],
-    "tracks": "the capacitance of the tracks is not included yet: no board"
+    "tracks": "not included; test/stray.py of the board adds the capacitance of its tracks and repeats this gate"
    }
   },
   "loss": {
