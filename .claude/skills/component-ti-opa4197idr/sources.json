@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "source_id": "src-opa4197idr-ds",
+      "record_id": "rec-opa4197idr",
+      "document_title": "OPAx197 36-V, Precision, Rail-to-Rail Input/Output, Low Offset Voltage, Operational Amplifiers",
+      "document_number": "SBOS737C",
+      "revision": "C",
+      "document_date": "March 2018",
+      "authoritative_url": "https://www.ti.com/lit/ds/symlink/opa4197.pdf",
+      "alternate_authoritative_url": "",
+      "retrieval_date": "2026-12-25",
+      "authority_class": "MANUFACTURER_PRIMARY",
+      "sha256": "27653a7d5e965cbb2d23f7998919ebd774efd5cd3e126b8f0881469ae91166fd",
+      "availability": "AVAILABLE",
+      "physical_pdf_page_index": 3,
+      "printed_page_label": "4",
+      "locator": "Section 5 Pin Configuration and Functions, table Pin Functions: OPA2197 and OPA4197, OPA4197 column D (SOIC), PW (TSSOP)",
+      "evidence_extract": "Bytes re-downloaded 2026-12-25 and hashed; same file as for OPA4197IPWR. OPA4197 pins, one column for D and PW: OUT A 1, -IN A 2, +IN A 3, V+ 4, +IN B 5, -IN B 6, OUT B 7, OUT C 8, -IN C 9, +IN C 10, V- 11, +IN D 12, -IN D 13, OUT D 14."
+    },
+    {
+      "source_id": "src-opa4197idr-jlcpcb",
+      "record_id": "rec-opa4197idr",
+      "document_title": "JLCPCB part detail C2058532",
+      "document_number": "C2058532",
+      "revision": "live listing read 2026-12-25",
+      "document_date": "2026-12-25",
+      "authoritative_url": "https://jlcpcb.com/partdetail/C2058532",
+      "alternate_authoritative_url": "https://www.lcsc.com/product-detail/C2058532.html",
+      "retrieval_date": "2026-12-25",
+      "authority_class": "DISTRIBUTOR_IDENTITY",
+      "sha256": "a860d755dcc4ae520a00094a57f4fea34a2c5ca44cfd08992033243ed977dae5",
+      "availability": "AVAILABLE",
+      "physical_pdf_page_index": 0,
+      "printed_page_label": "web listing",
+      "locator": "Section: own record of C2058532 in the part detail page, fields componentModelEn, componentBrandEn, componentSpecificationEn, componentLibraryType, overseasStockCount",
+      "evidence_extract": "{\"componentBrandEn\": \"Texas Instruments\", \"componentCode\": \"C2058532\", \"componentLibraryType\": \"expand\", \"componentModelEn\": \"OPA4197IDR\", \"componentSpecificationEn\": \"SOIC-14\", \"overseasStockCount\": 3702}",
+      "refresh_policy": "VOLATILE-HTML",
+      "identity_extract_sha256": "7aaac60d2df996e58fdda631602ec29b88d62bc2a9af763c10edf324eb86c438",
+      "refresh_note": "The listing is not deterministic across time: stock changes. The SHA-256 covers the extract above, not a page; the identity hash covers the canonical identity value recorded with it."
+    },
+    {
+      "source_id": "src-opa4197idr-project",
+      "record_id": "rec-opa4197idr",
+      "document_title": "Circuit specification of tzdm-sel-v (single maintained circuit source)",
+      "document_number": "hardware/shared/gen/spec.py",
+      "revision": "cb866ab655fe90feca27d1825d6181533e13f498",
+      "document_date": "2026-12-25",
+      "authoritative_url": "https://github.com/Takazudo/tzdm-sel-v/blob/cb866ab655fe90feca27d1825d6181533e13f498/hardware/shared/gen/spec.py",
+      "alternate_authoritative_url": "",
+      "retrieval_date": "2026-12-25",
+      "authority_class": "PROJECT_GENERATOR",
+      "sha256": "556bffa6da40e8f6a0c422fc419123b28daef152783fa7749fa05584ce42b586",
+      "availability": "AVAILABLE",
+      "physical_pdf_page_index": 0,
+      "printed_page_label": "not paginated",
+      "locator": "Section LINES and sheet functions; hardware/shared/gen/verify.py compares them with kicad-cli 10.0.9 netlist exports",
+      "evidence_extract": "The only maintained electrical source of the module: orderable lines, placements and nets."
+    }
+  ]
+}

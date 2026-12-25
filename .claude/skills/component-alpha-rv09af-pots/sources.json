@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "source_id": "src-rv09af-40-25k-b100k-0c85-ds",
+      "record_id": "rec-rv09af-40-25k-b100k-0c85",
+      "document_title": "Specification RV09AF-40-25K-B100K-0C85 for Thonk Ltd.",
+      "document_number": "SP26010054",
+      "revision": "drawing SLH-214-101, drawn 2026-01-16",
+      "document_date": "2026-01-19",
+      "authoritative_url": "https://www.thonk.co.uk/wp-content/uploads/2026/05/Alpha-Thonk-SP26010054-RV09AF-40-25K-B100K-0C85.pdf",
+      "alternate_authoritative_url": "",
+      "retrieval_date": "2026-12-24",
+      "authority_class": "MANUFACTURER_MIRROR",
+      "sha256": "a3d0411d0741e40db88ee6cdf95141637552b7b5e7eda0ca84b715ace147c9ec",
+      "availability": "AVAILABLE",
+      "physical_pdf_page_index": 0,
+      "printed_page_label": "physical page 1",
+      "locator": "Section: title page (index 0), drawing (index 1), characteristics (index 2 to 4), soldering (index 5)",
+      "evidence_extract": "Taiwan Alpha specification as served by the shop it was written for. 100 kOhm +/-20 %, taper B, 0.05 W, 20 V DC, 280 degrees, 10,000 cycles; shaft 6.0 x 25 mm with 40 teeth and a white mark. Centre click at 140 +/-2 degrees, 20 to 120 gf cm, 5,000 click cycles."
+    },
+    {
+      "source_id": "src-rv09af-40-25k-b100k-0c85-project",
+      "record_id": "rec-rv09af-40-25k-b100k-0c85",
+      "document_title": "Circuit specification of tzdm-sel-v (single maintained circuit source)",
+      "document_number": "hardware/shared/gen/spec.py",
+      "revision": "cb866ab655fe90feca27d1825d6181533e13f498",
+      "document_date": "2026-12-25",
+      "authoritative_url": "https://github.com/Takazudo/tzdm-sel-v/blob/cb866ab655fe90feca27d1825d6181533e13f498/hardware/shared/gen/spec.py",
+      "alternate_authoritative_url": "",
+      "retrieval_date": "2026-12-25",
+      "authority_class": "PROJECT_GENERATOR",
+      "sha256": "556bffa6da40e8f6a0c422fc419123b28daef152783fa7749fa05584ce42b586",
+      "availability": "AVAILABLE",
+      "physical_pdf_page_index": 0,
+      "printed_page_label": "not paginated",
+      "locator": "Section LINES and sheet functions; hardware/shared/gen/verify.py compares them with kicad-cli 10.0.9 netlist exports",
+      "evidence_extract": "The only maintained electrical source of the module: orderable lines, placements and nets."
+    }
+  ]
+}

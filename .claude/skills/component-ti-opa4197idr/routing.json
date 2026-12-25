@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "routes": [
+    {
+      "route_id": "route-opa4197idr",
+      "record_id": "rec-opa4197idr",
+      "aliases": {
+        "mpn": [
+          "OPA4197IDR"
+        ],
+        "lcsc": [
+          "C2058532"
+        ],
+        "manufacturer": [
+          "Texas Instruments"
+        ],
+        "function": [
+          "quad op amp in SOIC-14"
+        ]
+      },
+      "positive": [
+        "check OPA4197IDR pinout",
+        "review the quad op amp in SOIC-14 OPA4197IDR",
+        "audit C2058532"
+      ],
+      "negative": [
+        "check unrelated part ZZ9999 pinout"
+      ]
+    }
+  ]
+}

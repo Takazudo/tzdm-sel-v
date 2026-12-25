@@ -2,10 +2,10 @@
   "schema_version": 1,
   "generator_specs": [],
   "assertions": {
-    "orderable_lines": 51,
-    "fitted_lines": 51,
+    "orderable_lines": 24,
+    "fitted_lines": 24,
     "dnp_or_hand_fit_lines": 0,
-    "fitted_placements": 149,
+    "fitted_placements": 92,
     "dnp_placements": 0
   },
   "exclusions": [],
@@ -29,17 +29,12 @@
         },
         {
           "board": "tzdm-sel-v-3u",
-          "refdes": "J2",
-          "dnp": false
-        },
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "J3",
-          "dnp": false
-        },
-        {
-          "board": "tzdm-sel-v-3u",
           "refdes": "J4",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "J2",
           "dnp": false
         },
         {
@@ -49,17 +44,22 @@
         },
         {
           "board": "tzdm-sel-v-3u",
+          "refdes": "J3",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
           "refdes": "J6",
           "dnp": false
         },
         {
           "board": "tzdm-sel-v-3u",
-          "refdes": "J7",
+          "refdes": "J8",
           "dnp": false
         },
         {
           "board": "tzdm-sel-v-3u",
-          "refdes": "J8",
+          "refdes": "J7",
           "dnp": false
         }
       ]
@@ -100,7 +100,7 @@
       "lcsc": "",
       "package": "9 mm potentiometer, rear mount, 25 mm knurled shaft with a white line, centre click (THT)",
       "dnp": false,
-      "owner_skill": "component-alpha-rv09af-40-25k-b100k-0c85",
+      "owner_skill": "component-alpha-rv09af-pots",
       "identity_state": "UNRESOLVED",
       "source_state": "AVAILABLE",
       "function": "small 100 k linear panel potentiometer with a centre click without a knob",
@@ -119,24 +119,29 @@
           "board": "tzdm-sel-v-3u",
           "refdes": "RV6",
           "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "RV7",
+          "dnp": false
         }
       ]
     },
     {
-      "line_id": "line-tc33x-2-103e",
-      "mpn": "TC33X-2-103E",
-      "manufacturer": "Bourns",
-      "lcsc": "C719176",
-      "package": "3 mm SMD trimmer",
+      "line_id": "line-toggle-2ms3t1b1m1qes-5",
+      "mpn": "2MS3T1B1M1QES-5",
+      "manufacturer": "Dailywell",
+      "lcsc": "C908281",
+      "package": "miniature toggle, SPDT ON-OFF-ON, 10-48 bushing, solder lugs (THT)",
       "dnp": false,
-      "owner_skill": "component-bourns-tc33x-trimmers",
-      "identity_state": "VERIFIED",
-      "source_state": "AVAILABLE",
-      "function": "10 k SCALE trimmer",
+      "owner_skill": "component-dailywell-2ms-toggles",
+      "identity_state": "UNRESOLVED",
+      "source_state": "SOURCE UNAVAILABLE",
+      "function": "three-position panel toggle with solder lugs",
       "placements": [
         {
           "board": "tzdm-sel-v-3u",
-          "refdes": "RV7",
+          "refdes": "SW1",
           "dnp": false
         }
       ]
@@ -161,16 +166,16 @@
       ]
     },
     {
-      "line_id": "line-ssi2164s-tu",
-      "mpn": "SSI2164S-TU",
-      "manufacturer": "Sound Semiconductor",
-      "lcsc": "",
-      "package": "16-lead SOP, 150 mil",
+      "line_id": "line-opa4197idr",
+      "mpn": "OPA4197IDR",
+      "manufacturer": "Texas Instruments",
+      "lcsc": "C2058532",
+      "package": "SOIC-14 (D)",
       "dnp": false,
-      "owner_skill": "component-soundsemi-ssi2164s-tu",
+      "owner_skill": "component-ti-opa4197idr",
       "identity_state": "VERIFIED",
       "source_state": "AVAILABLE",
-      "function": "quad voltage controlled amplifier",
+      "function": "quad op amp in SOIC-14",
       "placements": [
         {
           "board": "tzdm-sel-v-3u",
@@ -181,39 +186,10 @@
           "board": "tzdm-sel-v-3u",
           "refdes": "U2",
           "dnp": false
-        }
-      ]
-    },
-    {
-      "line_id": "line-opa4197ipwr",
-      "mpn": "OPA4197IPWR",
-      "manufacturer": "Texas Instruments",
-      "lcsc": "C2057327",
-      "package": "TSSOP-14 (PW)",
-      "dnp": false,
-      "owner_skill": "component-ti-opa4197ipwr",
-      "identity_state": "VERIFIED",
-      "source_state": "AVAILABLE",
-      "function": "quad op amp",
-      "placements": [
+        },
         {
           "board": "tzdm-sel-v-3u",
           "refdes": "U3",
-          "dnp": false
-        },
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "U4",
-          "dnp": false
-        },
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "U5",
-          "dnp": false
-        },
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "U8",
           "dnp": false
         }
       ]
@@ -228,59 +204,30 @@
       "owner_skill": "component-ti-opa2197idr",
       "identity_state": "VERIFIED",
       "source_state": "AVAILABLE",
-      "function": "dual op amp of the FREQ control",
+      "function": "dual op amp",
       "placements": [
         {
           "board": "tzdm-sel-v-3u",
-          "refdes": "U6",
+          "refdes": "U4",
           "dnp": false
         }
       ]
     },
     {
-      "line_id": "line-ref5050aidgkr",
-      "mpn": "REF5050AIDGKR",
+      "line_id": "line-ua78l05acdr",
+      "mpn": "UA78L05ACDR",
       "manufacturer": "Texas Instruments",
-      "lcsc": "C194571",
-      "package": "VSSOP-8 (DGK)",
+      "lcsc": "C87360",
+      "package": "SOIC-8 (D)",
       "dnp": false,
-      "owner_skill": "component-ti-ref5050aidgkr",
+      "owner_skill": "component-ti-ua78l05acdr",
       "identity_state": "VERIFIED",
       "source_state": "AVAILABLE",
-      "function": "5 V reference",
+      "function": "positive 5 V regulator",
       "placements": [
         {
           "board": "tzdm-sel-v-3u",
-          "refdes": "U7",
-          "dnp": false
-        }
-      ]
-    },
-    {
-      "line_id": "line-diodes-1n4148w-7-f",
-      "mpn": "1N4148W-7-F",
-      "manufacturer": "Diodes Incorporated",
-      "lcsc": "C83528",
-      "package": "SOD-123",
-      "dnp": false,
-      "owner_skill": "component-diodes-1n4148w-7-f",
-      "identity_state": "VERIFIED",
-      "source_state": "AVAILABLE",
-      "function": "servo diode",
-      "placements": [
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "D201",
-          "dnp": false
-        },
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "D301",
-          "dnp": false
-        },
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "D401",
+          "refdes": "U5",
           "dnp": false
         }
       ]
@@ -295,23 +242,8 @@
       "owner_skill": "component-nexperia-bav99-215",
       "identity_state": "UNRESOLVED",
       "source_state": "AVAILABLE",
-      "function": "clamp and limiter diode pair",
+      "function": "series diode pair",
       "placements": [
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "D202",
-          "dnp": false
-        },
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "D203",
-          "dnp": false
-        },
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "D402",
-          "dnp": false
-        },
         {
           "board": "tzdm-sel-v-3u",
           "refdes": "D501",
@@ -339,7 +271,7 @@
       "owner_skill": "component-vishay-ss14-e3-61t",
       "identity_state": "VERIFIED",
       "source_state": "AVAILABLE",
-      "function": "rail reverse-polarity Schottky",
+      "function": "reverse-polarity Schottky diode",
       "placements": [
         {
           "board": "tzdm-sel-v-3u",
@@ -349,11 +281,6 @@
         {
           "board": "tzdm-sel-v-3u",
           "refdes": "D2",
-          "dnp": false
-        },
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "D3",
           "dnp": false
         }
       ]
@@ -368,7 +295,7 @@
       "owner_skill": "component-littelfuse-1206l016wr",
       "identity_state": "UNRESOLVED",
       "source_state": "SOURCE UNAVAILABLE",
-      "function": "rail resettable fuse",
+      "function": "resettable fuse",
       "placements": [
         {
           "board": "tzdm-sel-v-3u",
@@ -383,164 +310,20 @@
       ]
     },
     {
-      "line_id": "line-tfpt0603l1001fv",
-      "mpn": "TFPT0603L1001FV",
-      "manufacturer": "Vishay",
-      "lcsc": "C143724",
-      "package": "0603",
-      "dnp": false,
-      "owner_skill": "component-vishay-tfpt0603l1001fv",
-      "identity_state": "VERIFIED",
-      "source_state": "AVAILABLE",
-      "function": "temperature compensation resistor",
-      "placements": [
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "R308",
-          "dnp": false
-        }
-      ]
-    },
-    {
-      "line_id": "line-rc0603fr-071r2l",
-      "mpn": "RC0603FR-071R2L",
+      "line_id": "line-rc0603fr-07100rl",
+      "mpn": "RC0603FR-07100RL",
       "manufacturer": "YAGEO",
-      "lcsc": "C137771",
+      "lcsc": "C105588",
       "package": "0603",
       "dnp": false,
       "owner_skill": "component-yageo-rc-l-resistors",
       "identity_state": "VERIFIED",
       "source_state": "AVAILABLE",
-      "function": "1.2 ohm 1 % resistor",
+      "function": "100 ohm 1 % resistor",
       "placements": [
         {
           "board": "tzdm-sel-v-3u",
           "refdes": "R1",
-          "dnp": false
-        }
-      ]
-    },
-    {
-      "line_id": "line-rt0603brd07300rl",
-      "mpn": "RT0603BRD07300RL",
-      "manufacturer": "YAGEO",
-      "lcsc": "C705763",
-      "package": "0603",
-      "dnp": false,
-      "owner_skill": "component-yageo-rt-precision-resistors",
-      "identity_state": "VERIFIED",
-      "source_state": "AVAILABLE",
-      "function": "300 ohm 0.1 % resistor",
-      "placements": [
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "R307",
-          "dnp": false
-        }
-      ]
-    },
-    {
-      "line_id": "line-rc0603fr-07470rl",
-      "mpn": "RC0603FR-07470RL",
-      "manufacturer": "YAGEO",
-      "lcsc": "C114669",
-      "package": "0603",
-      "dnp": false,
-      "owner_skill": "component-yageo-rc-l-resistors",
-      "identity_state": "VERIFIED",
-      "source_state": "AVAILABLE",
-      "function": "470 ohm 1 % resistor",
-      "placements": [
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "R309",
-          "dnp": false
-        }
-      ]
-    },
-    {
-      "line_id": "line-rc0603fr-07499rl",
-      "mpn": "RC0603FR-07499RL",
-      "manufacturer": "YAGEO",
-      "lcsc": "C137714",
-      "package": "0603",
-      "dnp": false,
-      "owner_skill": "component-yageo-rc-l-resistors",
-      "identity_state": "VERIFIED",
-      "source_state": "AVAILABLE",
-      "function": "499 ohm 1 % resistor",
-      "placements": [
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "R109",
-          "dnp": false
-        },
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "R112",
-          "dnp": false
-        },
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "R209",
-          "dnp": false
-        },
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "R212",
-          "dnp": false
-        },
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "R408",
-          "dnp": false
-        },
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "R411",
-          "dnp": false
-        }
-      ]
-    },
-    {
-      "line_id": "line-rt0603brd071kl",
-      "mpn": "RT0603BRD071KL",
-      "manufacturer": "YAGEO",
-      "lcsc": "C110776",
-      "package": "0603",
-      "dnp": false,
-      "owner_skill": "component-yageo-rt-precision-resistors",
-      "identity_state": "VERIFIED",
-      "source_state": "AVAILABLE",
-      "function": "1 k 0.1 % resistor",
-      "placements": [
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "R311",
-          "dnp": false
-        }
-      ]
-    },
-    {
-      "line_id": "line-rc0603fr-071k5l",
-      "mpn": "RC0603FR-071K5L",
-      "manufacturer": "YAGEO",
-      "lcsc": "C114668",
-      "package": "0603",
-      "dnp": false,
-      "owner_skill": "component-yageo-rc-l-resistors",
-      "identity_state": "VERIFIED",
-      "source_state": "AVAILABLE",
-      "function": "1.5 k 1 % resistor",
-      "placements": [
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "R110",
-          "dnp": false
-        },
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "R113",
           "dnp": false
         }
       ]
@@ -559,17 +342,17 @@
       "placements": [
         {
           "board": "tzdm-sel-v-3u",
+          "refdes": "R501",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "R502",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
           "refdes": "R503",
-          "dnp": false
-        },
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "R506",
-          "dnp": false
-        },
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "R509",
           "dnp": false
         }
       ]
@@ -588,50 +371,7 @@
       "placements": [
         {
           "board": "tzdm-sel-v-3u",
-          "refdes": "R210",
-          "dnp": false
-        },
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "R409",
-          "dnp": false
-        }
-      ]
-    },
-    {
-      "line_id": "line-rc0603fr-075k6l",
-      "mpn": "RC0603FR-075K6L",
-      "manufacturer": "YAGEO",
-      "lcsc": "C114627",
-      "package": "0603",
-      "dnp": false,
-      "owner_skill": "component-yageo-rc-l-resistors",
-      "identity_state": "VERIFIED",
-      "source_state": "AVAILABLE",
-      "function": "5.6 k 1 % resistor",
-      "placements": [
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "R204",
-          "dnp": false
-        }
-      ]
-    },
-    {
-      "line_id": "line-rt0603brd079k09l",
-      "mpn": "RT0603BRD079K09L",
-      "manufacturer": "YAGEO",
-      "lcsc": "C861611",
-      "package": "0603",
-      "dnp": false,
-      "owner_skill": "component-yageo-rt-precision-resistors",
-      "identity_state": "VERIFIED",
-      "source_state": "AVAILABLE",
-      "function": "9.09 k 0.1 % resistor",
-      "placements": [
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "R310",
+          "refdes": "R401",
           "dnp": false
         }
       ]
@@ -650,17 +390,12 @@
       "placements": [
         {
           "board": "tzdm-sel-v-3u",
+          "refdes": "R103",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
           "refdes": "R203",
-          "dnp": false
-        },
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "R215",
-          "dnp": false
-        },
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "R217",
           "dnp": false
         },
         {
@@ -670,204 +405,41 @@
         },
         {
           "board": "tzdm-sel-v-3u",
-          "refdes": "R403",
-          "dnp": false
-        },
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "R502",
-          "dnp": false
-        }
-      ]
-    },
-    {
-      "line_id": "line-rc0603fr-0715kl",
-      "mpn": "RC0603FR-0715KL",
-      "manufacturer": "YAGEO",
-      "lcsc": "C114661",
-      "package": "0603",
-      "dnp": false,
-      "owner_skill": "component-yageo-rc-l-resistors",
-      "identity_state": "VERIFIED",
-      "source_state": "AVAILABLE",
-      "function": "15 k 1 % resistor",
-      "placements": [
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "R214",
-          "dnp": false
-        },
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "R216",
-          "dnp": false
-        },
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "R501",
-          "dnp": false
-        }
-      ]
-    },
-    {
-      "line_id": "line-rt0603brd0730kl",
-      "mpn": "RT0603BRD0730KL",
-      "manufacturer": "YAGEO",
-      "lcsc": "C723585",
-      "package": "0603",
-      "dnp": false,
-      "owner_skill": "component-yageo-rt-precision-resistors",
-      "identity_state": "VERIFIED",
-      "source_state": "AVAILABLE",
-      "function": "30 k 0.1 % resistor",
-      "placements": [
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "R103",
-          "dnp": false
-        },
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "R104",
-          "dnp": false
-        },
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "R105",
-          "dnp": false
-        },
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "R108",
-          "dnp": false
-        },
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "R111",
-          "dnp": false
-        }
-      ]
-    },
-    {
-      "line_id": "line-rt0603brd0730k1l",
-      "mpn": "RT0603BRD0730K1L",
-      "manufacturer": "YAGEO",
-      "lcsc": "C705764",
-      "package": "0603",
-      "dnp": false,
-      "owner_skill": "component-yageo-rt-precision-resistors",
-      "identity_state": "VERIFIED",
-      "source_state": "AVAILABLE",
-      "function": "30.1 k 0.1 % resistor",
-      "placements": [
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "R106",
-          "dnp": false
-        }
-      ]
-    },
-    {
-      "line_id": "line-rt0603brd0733kl",
-      "mpn": "RT0603BRD0733KL",
-      "manufacturer": "YAGEO",
-      "lcsc": "C705768",
-      "package": "0603",
-      "dnp": false,
-      "owner_skill": "component-yageo-rt-precision-resistors",
-      "identity_state": "VERIFIED",
-      "source_state": "AVAILABLE",
-      "function": "33 k 0.1 % resistor",
-      "placements": [
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "R305",
-          "dnp": false
-        }
-      ]
-    },
-    {
-      "line_id": "line-rt0603brd0734kl",
-      "mpn": "RT0603BRD0734KL",
-      "manufacturer": "YAGEO",
-      "lcsc": "C705770",
-      "package": "0603",
-      "dnp": false,
-      "owner_skill": "component-yageo-rt-precision-resistors",
-      "identity_state": "VERIFIED",
-      "source_state": "AVAILABLE",
-      "function": "34 k 0.1 % resistor",
-      "placements": [
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "R304",
-          "dnp": false
-        }
-      ]
-    },
-    {
-      "line_id": "line-rc0603fr-0741k2l",
-      "mpn": "RC0603FR-0741K2L",
-      "manufacturer": "YAGEO",
-      "lcsc": "C185330",
-      "package": "0603",
-      "dnp": false,
-      "owner_skill": "component-yageo-rc-l-resistors",
-      "identity_state": "VERIFIED",
-      "source_state": "AVAILABLE",
-      "function": "41.2 k 1 % resistor",
-      "placements": [
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "R205",
-          "dnp": false
-        },
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "R206",
-          "dnp": false
-        }
-      ]
-    },
-    {
-      "line_id": "line-rc0603fr-0746k4l",
-      "mpn": "RC0603FR-0746K4L",
-      "manufacturer": "YAGEO",
-      "lcsc": "C165747",
-      "package": "0603",
-      "dnp": false,
-      "owner_skill": "component-yageo-rc-l-resistors",
-      "identity_state": "VERIFIED",
-      "source_state": "AVAILABLE",
-      "function": "46.4 k 1 % resistor",
-      "placements": [
-        {
-          "board": "tzdm-sel-v-3u",
           "refdes": "R404",
           "dnp": false
-        },
+        }
+      ]
+    },
+    {
+      "line_id": "line-rt0603brd0710kl",
+      "mpn": "RT0603BRD0710KL",
+      "manufacturer": "YAGEO",
+      "lcsc": "C95204",
+      "package": "0603",
+      "dnp": false,
+      "owner_skill": "component-yageo-rt-precision-resistors",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "10 k 0.1 % resistor",
+      "placements": [
         {
           "board": "tzdm-sel-v-3u",
           "refdes": "R405",
           "dnp": false
-        }
-      ]
-    },
-    {
-      "line_id": "line-rt0603brd0750kl",
-      "mpn": "RT0603BRD0750KL",
-      "manufacturer": "YAGEO",
-      "lcsc": "C861451",
-      "package": "0603",
-      "dnp": false,
-      "owner_skill": "component-yageo-rt-precision-resistors",
-      "identity_state": "VERIFIED",
-      "source_state": "AVAILABLE",
-      "function": "50 k 0.1 % resistor",
-      "placements": [
+        },
         {
           "board": "tzdm-sel-v-3u",
-          "refdes": "R413",
+          "refdes": "R406",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "R407",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "R408",
           "dnp": false
         }
       ]
@@ -893,78 +465,20 @@
           "board": "tzdm-sel-v-3u",
           "refdes": "R3",
           "dnp": false
-        },
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "R208",
-          "dnp": false
-        },
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "R211",
-          "dnp": false
-        },
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "R407",
-          "dnp": false
-        },
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "R410",
-          "dnp": false
         }
       ]
     },
     {
-      "line_id": "line-rt0603brd0760k4l",
-      "mpn": "RT0603BRD0760K4L",
+      "line_id": "line-rt0603brd07100kl",
+      "mpn": "RT0603BRD07100KL",
       "manufacturer": "YAGEO",
-      "lcsc": "C861495",
+      "lcsc": "C122538",
       "package": "0603",
       "dnp": false,
       "owner_skill": "component-yageo-rt-precision-resistors",
       "identity_state": "VERIFIED",
       "source_state": "AVAILABLE",
-      "function": "60.4 k 0.1 % resistor",
-      "placements": [
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "R107",
-          "dnp": false
-        }
-      ]
-    },
-    {
-      "line_id": "line-rt0603brd0763k4l",
-      "mpn": "RT0603BRD0763K4L",
-      "manufacturer": "YAGEO",
-      "lcsc": "C326723",
-      "package": "0603",
-      "dnp": false,
-      "owner_skill": "component-yageo-rt-precision-resistors",
-      "identity_state": "VERIFIED",
-      "source_state": "AVAILABLE",
-      "function": "63.4 k 0.1 % resistor",
-      "placements": [
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "R306",
-          "dnp": false
-        }
-      ]
-    },
-    {
-      "line_id": "line-rc0603fr-07100kl",
-      "mpn": "RC0603FR-07100KL",
-      "manufacturer": "YAGEO",
-      "lcsc": "C14675",
-      "package": "0603",
-      "dnp": false,
-      "owner_skill": "component-yageo-rc-l-resistors",
-      "identity_state": "VERIFIED",
-      "source_state": "AVAILABLE",
-      "function": "100 k 1 % resistor",
+      "function": "100 k 0.1 % resistor",
       "placements": [
         {
           "board": "tzdm-sel-v-3u",
@@ -974,6 +488,21 @@
         {
           "board": "tzdm-sel-v-3u",
           "refdes": "R102",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "R104",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "R105",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "R106",
           "dnp": false
         },
         {
@@ -988,6 +517,21 @@
         },
         {
           "board": "tzdm-sel-v-3u",
+          "refdes": "R204",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "R205",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "R206",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
           "refdes": "R301",
           "dnp": false
         },
@@ -998,7 +542,17 @@
         },
         {
           "board": "tzdm-sel-v-3u",
-          "refdes": "R401",
+          "refdes": "R304",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "R305",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "R306",
           "dnp": false
         },
         {
@@ -1008,79 +562,12 @@
         },
         {
           "board": "tzdm-sel-v-3u",
-          "refdes": "R504",
+          "refdes": "R403",
           "dnp": false
         },
         {
           "board": "tzdm-sel-v-3u",
-          "refdes": "R505",
-          "dnp": false
-        },
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "R507",
-          "dnp": false
-        },
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "R508",
-          "dnp": false
-        }
-      ]
-    },
-    {
-      "line_id": "line-rt0603brd07110kl",
-      "mpn": "RT0603BRD07110KL",
-      "manufacturer": "YAGEO",
-      "lcsc": "C326736",
-      "package": "0603",
-      "dnp": false,
-      "owner_skill": "component-yageo-rt-precision-resistors",
-      "identity_state": "VERIFIED",
-      "source_state": "AVAILABLE",
-      "function": "110 k 0.1 % resistor",
-      "placements": [
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "R213",
-          "dnp": false
-        }
-      ]
-    },
-    {
-      "line_id": "line-rc0603fr-07499kl",
-      "mpn": "RC0603FR-07499KL",
-      "manufacturer": "YAGEO",
-      "lcsc": "C131054",
-      "package": "0603",
-      "dnp": false,
-      "owner_skill": "component-yageo-rc-l-resistors",
-      "identity_state": "VERIFIED",
-      "source_state": "AVAILABLE",
-      "function": "499 k 1 % resistor",
-      "placements": [
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "R207",
-          "dnp": false
-        }
-      ]
-    },
-    {
-      "line_id": "line-rc0603fr-071m5l",
-      "mpn": "RC0603FR-071M5L",
-      "manufacturer": "YAGEO",
-      "lcsc": "C137773",
-      "package": "0603",
-      "dnp": false,
-      "owner_skill": "component-yageo-rc-l-resistors",
-      "identity_state": "VERIFIED",
-      "source_state": "AVAILABLE",
-      "function": "1.5 M 1 % resistor",
-      "placements": [
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "R406",
+          "refdes": "R410",
           "dnp": false
         }
       ]
@@ -1095,69 +582,26 @@
       "owner_skill": "component-yageo-rc-l-resistors",
       "identity_state": "VERIFIED",
       "source_state": "AVAILABLE",
-      "function": "1.5 k 1206 1 % 0.5 W resistor",
+      "function": "1.5 k 0.5 W output resistor",
       "placements": [
         {
           "board": "tzdm-sel-v-3u",
-          "refdes": "R114",
+          "refdes": "R107",
           "dnp": false
         },
         {
           "board": "tzdm-sel-v-3u",
-          "refdes": "R115",
+          "refdes": "R207",
           "dnp": false
         },
         {
           "board": "tzdm-sel-v-3u",
-          "refdes": "R116",
+          "refdes": "R307",
           "dnp": false
         },
         {
           "board": "tzdm-sel-v-3u",
-          "refdes": "R412",
-          "dnp": false
-        }
-      ]
-    },
-    {
-      "line_id": "line-cc0603crnpo9bn4r7",
-      "mpn": "CC0603CRNPO9BN4R7",
-      "manufacturer": "YAGEO",
-      "lcsc": "C282071",
-      "package": "0603",
-      "dnp": false,
-      "owner_skill": "component-yageo-cc0603-capacitors",
-      "identity_state": "VERIFIED",
-      "source_state": "AVAILABLE",
-      "function": "4.7 pF C0G capacitor",
-      "placements": [
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "C102",
-          "dnp": false
-        },
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "C205",
-          "dnp": false
-        }
-      ]
-    },
-    {
-      "line_id": "line-cc0603jrnpo9bn150",
-      "mpn": "CC0603JRNPO9BN150",
-      "manufacturer": "YAGEO",
-      "lcsc": "C107037",
-      "package": "0603",
-      "dnp": false,
-      "owner_skill": "component-yageo-cc0603-capacitors",
-      "identity_state": "VERIFIED",
-      "source_state": "AVAILABLE",
-      "function": "15 pF C0G capacitor",
-      "placements": [
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "C103",
+          "refdes": "R409",
           "dnp": false
         }
       ]
@@ -1176,7 +620,7 @@
       "placements": [
         {
           "board": "tzdm-sel-v-3u",
-          "refdes": "C6",
+          "refdes": "C5",
           "dnp": false
         },
         {
@@ -1186,12 +630,12 @@
         },
         {
           "board": "tzdm-sel-v-3u",
-          "refdes": "C106",
+          "refdes": "C102",
           "dnp": false
         },
         {
           "board": "tzdm-sel-v-3u",
-          "refdes": "C109",
+          "refdes": "C103",
           "dnp": false
         },
         {
@@ -1201,7 +645,22 @@
         },
         {
           "board": "tzdm-sel-v-3u",
+          "refdes": "C202",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "C203",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
           "refdes": "C301",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "C302",
           "dnp": false
         },
         {
@@ -1213,48 +672,10 @@
           "board": "tzdm-sel-v-3u",
           "refdes": "C401",
           "dnp": false
-        }
-      ]
-    },
-    {
-      "line_id": "line-cc0603jrnpo9bn470",
-      "mpn": "CC0603JRNPO9BN470",
-      "manufacturer": "YAGEO",
-      "lcsc": "C105622",
-      "package": "0603",
-      "dnp": false,
-      "owner_skill": "component-yageo-cc0603-capacitors",
-      "identity_state": "VERIFIED",
-      "source_state": "AVAILABLE",
-      "function": "47 pF C0G capacitor",
-      "placements": [
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "C405",
-          "dnp": false
-        }
-      ]
-    },
-    {
-      "line_id": "line-cc0603jrnpo9bn101",
-      "mpn": "CC0603JRNPO9BN101",
-      "manufacturer": "YAGEO",
-      "lcsc": "C14665",
-      "package": "0603",
-      "dnp": false,
-      "owner_skill": "component-yageo-cc0603-capacitors",
-      "identity_state": "VERIFIED",
-      "source_state": "AVAILABLE",
-      "function": "100 pF C0G capacitor",
-      "placements": [
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "C203",
-          "dnp": false
         },
         {
           "board": "tzdm-sel-v-3u",
-          "refdes": "C302",
+          "refdes": "C402",
           "dnp": false
         },
         {
@@ -1265,66 +686,17 @@
       ]
     },
     {
-      "line_id": "line-cc0603jrnpo9bn181",
-      "mpn": "CC0603JRNPO9BN181",
-      "manufacturer": "YAGEO",
-      "lcsc": "C107041",
+      "line_id": "line-cl10c102jb8nnnc",
+      "mpn": "CL10C102JB8NNNC",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "lcsc": "C163508",
       "package": "0603",
       "dnp": false,
-      "owner_skill": "component-yageo-cc0603-capacitors",
+      "owner_skill": "component-samsung-cl-mlcc",
       "identity_state": "VERIFIED",
       "source_state": "AVAILABLE",
-      "function": "180 pF C0G capacitor",
+      "function": "1 nF C0G capacitor",
       "placements": [
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "C105",
-          "dnp": false
-        },
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "C108",
-          "dnp": false
-        }
-      ]
-    },
-    {
-      "line_id": "line-cc0603jrnpo9bn561",
-      "mpn": "CC0603JRNPO9BN561",
-      "manufacturer": "YAGEO",
-      "lcsc": "C107054",
-      "package": "0603",
-      "dnp": false,
-      "owner_skill": "component-yageo-cc0603-capacitors",
-      "identity_state": "VERIFIED",
-      "source_state": "AVAILABLE",
-      "function": "560 pF C0G capacitor",
-      "placements": [
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "C104",
-          "dnp": false
-        },
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "C107",
-          "dnp": false
-        },
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "C202",
-          "dnp": false
-        },
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "C204",
-          "dnp": false
-        },
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "C402",
-          "dnp": false
-        },
         {
           "board": "tzdm-sel-v-3u",
           "refdes": "C404",
@@ -1346,32 +718,22 @@
       "placements": [
         {
           "board": "tzdm-sel-v-3u",
-          "refdes": "C110",
+          "refdes": "C104",
           "dnp": false
         },
         {
           "board": "tzdm-sel-v-3u",
-          "refdes": "C111",
+          "refdes": "C105",
           "dnp": false
         },
         {
           "board": "tzdm-sel-v-3u",
-          "refdes": "C112",
+          "refdes": "C204",
           "dnp": false
         },
         {
           "board": "tzdm-sel-v-3u",
-          "refdes": "C113",
-          "dnp": false
-        },
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "C206",
-          "dnp": false
-        },
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "C207",
+          "refdes": "C205",
           "dnp": false
         },
         {
@@ -1386,32 +748,12 @@
         },
         {
           "board": "tzdm-sel-v-3u",
+          "refdes": "C405",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
           "refdes": "C406",
-          "dnp": false
-        },
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "C407",
-          "dnp": false
-        },
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "C408",
-          "dnp": false
-        },
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "C409",
-          "dnp": false
-        },
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "C501",
-          "dnp": false
-        },
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "C502",
           "dnp": false
         }
       ]
@@ -1430,7 +772,7 @@
       "placements": [
         {
           "board": "tzdm-sel-v-3u",
-          "refdes": "C4",
+          "refdes": "C3",
           "dnp": false
         }
       ]
@@ -1459,12 +801,7 @@
         },
         {
           "board": "tzdm-sel-v-3u",
-          "refdes": "C3",
-          "dnp": false
-        },
-        {
-          "board": "tzdm-sel-v-3u",
-          "refdes": "C5",
+          "refdes": "C4",
           "dnp": false
         }
       ]

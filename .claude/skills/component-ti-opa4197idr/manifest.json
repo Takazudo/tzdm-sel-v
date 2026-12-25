@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "skill": "component-ti-opa4197idr",
+  "records": [
+    {
+      "record_id": "rec-opa4197idr",
+      "line_id": "line-opa4197idr",
+      "kind": "standalone",
+      "parent_record_id": null,
+      "mpn": "OPA4197IDR",
+      "manufacturer": "Texas Instruments",
+      "lcsc": "C2058532",
+      "package": "SOIC-14 (D)",
+      "source_ids": [
+        "src-opa4197idr-ds",
+        "src-opa4197idr-jlcpcb",
+        "src-opa4197idr-project"
+      ],
+      "fact_ids": [
+        "fact-opa4197idr-manufacturer",
+        "fact-opa4197idr-orderable-identity",
+        "fact-opa4197idr-pinout",
+        "fact-opa4197idr-supply-absolute",
+        "fact-opa4197idr-input-absolute",
+        "fact-opa4197idr-supply-recommended",
+        "fact-opa4197idr-offset-voltage",
+        "fact-opa4197idr-bias-current",
+        "fact-opa4197idr-common-mode-range",
+        "fact-opa4197idr-output-swing",
+        "fact-opa4197idr-quiescent-current",
+        "fact-opa4197idr-thermal-d",
+        "fact-opa4197idr-package-land",
+        "fact-opa4197idr-lcsc-identity",
+        "fact-opa4197idr-application",
+        "fact-opa4197idr-procurement",
+        "fact-opa4197idr-mechanical-fit"
+      ],
+      "interaction_ids": [
+        "int-opa4197idr-rails"
+      ],
+      "open_domains": [
+        "project operating point",
+        "procurement",
+        "mechanical fit"
+      ]
+    }
+  ]
+}

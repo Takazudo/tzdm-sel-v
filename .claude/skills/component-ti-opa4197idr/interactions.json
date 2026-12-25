@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "interactions": [
+    {
+      "interaction_id": "int-opa4197idr-rails",
+      "record_ids": [
+        "rec-opa4197idr"
+      ],
+      "fact_ids": [
+        "fact-opa4197idr-supply-recommended"
+      ],
+      "conditions": "V+ pin 4 on VCC and V- pin 11 on VEE, each behind a Schottky diode and a resettable fuse. The span of about 24 V stays below the recommended maximum of 36 V.",
+      "verdict": "NEEDS BENCH"
+    }
+  ]
+}
