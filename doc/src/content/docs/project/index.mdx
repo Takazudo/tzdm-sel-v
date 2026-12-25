@@ -1,0 +1,40 @@
+---
+title: "Selectable voltages and signal switch"
+description: "Three voltages with a slider each, three attenuverters, a switch to MAIN and an OFFSET input for Eurorack 3U, 8HP. Digital design on physical hold."
+sidebar_position: 1
+---
+
+Takazudo Modular (tzdm) voltage source and switch. Three channels, each with a slider for a fixed voltage, an input with an attenuverter, and an output. A left, centre, right switch sends one channel to MAIN.
+
+**The [tzdm hub](https://tzdm.zudolab.dev/docs/project/) comes first:** it has all modules, their [shared parts](https://tzdm.zudolab.dev/docs/project/catalog/), [shared circuits](https://tzdm.zudolab.dev/docs/architecture/shared-circuits/) and [common rules](https://tzdm.zudolab.dev/docs/architecture/rules/). This site covers only tzdm-sel-v.
+
+**The circuit is designed and passes its digital checks. The board is not drawn yet.** Nothing is ordered, built or measured, and this site is not live yet.
+
+## What comes out
+
+| Output | Voltage |
+| --- | --- |
+| OUT 1, 2, 3 | IN × ATTEN + V of the same channel |
+| MAIN | The channel that the switch chooses, plus OFFSET × its ATTEN |
+
+ATTEN goes from −1 to +1. An empty input counts as 0 V.
+
+| Control | What it does |
+| --- | --- |
+| V 1 to 3, sliders | 0 V at the bottom, 5 V at the top. The lamp in the lever shows the voltage of the whole channel |
+| ATTEN 1 to 3, small pots | Right adds the input, left subtracts it, the click in the middle turns it off |
+| Switch | Left is channel 1, centre is channel 2, right is channel 3 |
+| ATTEN of OFFSET | The same as the other ATTEN pots, for the OFFSET input |
+
+- **OUT 1 to 3 always work,** whatever the switch does. OFFSET does not reach them.
+- **From 1 to 3 the lever passes 2,** so channel 2 is heard for a moment.
+- **It switches audio too.** The change between two signals can click.
+
+| | |
+| --- | --- |
+| Format | Eurorack 3U, 8HP, one board |
+| Range | The outputs clip at about ±11 V |
+| Coupling | DC from every input to every output |
+| Power | 10-pin shrouded header, ±12 V. With all lamps bright at most about 34 mA from +12 V and 23 mA from −12 V by calculation, and 40 and 35 mA when every channel clips |
+
+The [architecture](/docs/architecture/) explains the circuit. The [verification](/docs/verification/) page lists the results, and [next actions](/docs/project/next-actions/) what is still open.

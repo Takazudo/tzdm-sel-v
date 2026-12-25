@@ -1,0 +1,215 @@
+{
+  "sources": {
+    "tzdm-central": {
+      "repository": "https://github.com/Takazudo/tzdm-central",
+      "commit": "b46d0cfaaf9d0c74decf9b75eb257cc141b65c34"
+    },
+    "tzdm-vcf": {
+      "repository": "https://github.com/Takazudo/tzdm-vcf",
+      "commit": "0e8b5e21c8665f6e3d6af399e34c75a4b75d65ec"
+    },
+    "tzdm-sh": {
+      "repository": "https://github.com/Takazudo/tzdm-sh",
+      "commit": "6bd83ac5d3f794d5124314f849248c4e1be99a44"
+    },
+    "tzdm-ar": {
+      "repository": "https://github.com/Takazudo/tzdm-ar",
+      "commit": "1312067a19f3621bbef1624a6eede21ef1bd256c"
+    },
+    "tzdm-ao": {
+      "repository": "https://github.com/Takazudo/tzdm-ao",
+      "commit": "492d44b047e875a93a7e71c1cd9624344e79564b"
+    }
+  },
+  "files": {
+    "packages/C_0603_1608Metric.glb": {
+      "sha256": "b852295fdefc4da028a65ed4570998840bf578b30525cccfd62b0ebcb8a328f3",
+      "repository": "tzdm-vcf",
+      "from": "hardware/shared/lib/packages/C_0603_1608Metric.glb",
+      "source_sha256": "b852295fdefc4da028a65ed4570998840bf578b30525cccfd62b0ebcb8a328f3",
+      "change": "none"
+    },
+    "packages/C_1206_3216Metric.glb": {
+      "sha256": "9f14bda4221aec900a5881fc3c1ee2946359996c132cc982777a889250a59fb5",
+      "repository": "tzdm-vcf",
+      "from": "hardware/shared/lib/packages/C_1206_3216Metric.glb",
+      "source_sha256": "9f14bda4221aec900a5881fc3c1ee2946359996c132cc982777a889250a59fb5",
+      "change": "none"
+    },
+    "packages/D_SMA.glb": {
+      "sha256": "67b2000f0fbd0ffc7217a43f51ad83152bfdac9ee95137006bff90478dcf60bb",
+      "repository": "tzdm-vcf",
+      "from": "hardware/shared/lib/packages/D_SMA.glb",
+      "source_sha256": "67b2000f0fbd0ffc7217a43f51ad83152bfdac9ee95137006bff90478dcf60bb",
+      "change": "none"
+    },
+    "packages/R_0603_1608Metric.glb": {
+      "sha256": "8d107196c7111f7cbd65935c4a4a8c992717ffc1c6f21dd305d11694a753d621",
+      "repository": "tzdm-vcf",
+      "from": "hardware/shared/lib/packages/R_0603_1608Metric.glb",
+      "source_sha256": "8d107196c7111f7cbd65935c4a4a8c992717ffc1c6f21dd305d11694a753d621",
+      "change": "none"
+    },
+    "packages/R_1206_3216Metric.glb": {
+      "sha256": "1d6ba00dd80642db9e087f24434883ba6f5ab2f7366adf6d1fd4b03de510bf14",
+      "repository": "tzdm-vcf",
+      "from": "hardware/shared/lib/packages/R_1206_3216Metric.glb",
+      "source_sha256": "1d6ba00dd80642db9e087f24434883ba6f5ab2f7366adf6d1fd4b03de510bf14",
+      "change": "none"
+    },
+    "packages/SOIC-14_3.9x8.7mm_P1.27mm.glb": {
+      "sha256": "5438daa23057eed7f7b13f23abdfed91f2a0a77d097cff2b490f5e35477e057d",
+      "generated_by": "hardware/shared/gen/model_geometry.py"
+    },
+    "packages/SOIC-8_3.9x4.9mm_P1.27mm.glb": {
+      "sha256": "0bee70fd12737ece0ed543a817543e5d4b3f3ba33f526936273b11140d8c78f5",
+      "repository": "tzdm-vcf",
+      "from": "hardware/shared/lib/packages/SOIC-8_3.9x4.9mm_P1.27mm.glb",
+      "source_sha256": "0bee70fd12737ece0ed543a817543e5d4b3f3ba33f526936273b11140d8c78f5",
+      "change": "none"
+    },
+    "packages/SOT-23.glb": {
+      "sha256": "6c203232ad9dc9285d0f452dd85c40f08c35de436a23737dcf99fc2fa9d3b20b",
+      "repository": "tzdm-vcf",
+      "from": "hardware/shared/lib/packages/SOT-23.glb",
+      "source_sha256": "6c203232ad9dc9285d0f452dd85c40f08c35de436a23737dcf99fc2fa9d3b20b",
+      "change": "none"
+    },
+    "tzdm-sel-v.3dshapes/IC_SOIC-14_3.9x8.7.wrl": {
+      "sha256": "89b9fb5069339a1d386eab0e153a3be93d198b23dff19c121abd5550b1f98a3d",
+      "generated_by": "hardware/shared/gen/model_geometry.py"
+    },
+    "tzdm-sel-v.3dshapes/IC_SOIC-8_3.9x4.9.wrl": {
+      "sha256": "657b1cd3a59d79393bb371ad26d538e99f8cfd4fe2a9c28e8114eaea7dfd6547",
+      "repository": "tzdm-vcf",
+      "from": "hardware/shared/lib/tzdm-vcf.3dshapes/IC_SOIC-8_3.9x4.9.wrl",
+      "source_sha256": "657b1cd3a59d79393bb371ad26d538e99f8cfd4fe2a9c28e8114eaea7dfd6547",
+      "change": "none"
+    },
+    "tzdm-sel-v.3dshapes/IC_SOT-23.wrl": {
+      "sha256": "e89e53b2806fb56bbfab3fa26b373a8549c58b6d48f63f6687dd83de90bf7fe4",
+      "repository": "tzdm-vcf",
+      "from": "hardware/shared/lib/tzdm-vcf.3dshapes/IC_SOT-23.wrl",
+      "source_sha256": "e89e53b2806fb56bbfab3fa26b373a8549c58b6d48f63f6687dd83de90bf7fe4",
+      "change": "none"
+    },
+    "tzdm-sel-v.3dshapes/IDC-Header_2x05_XUNPU_Vertical.wrl": {
+      "sha256": "40c266c39b18cb47b6c90a71e8337a636fad67e87665ba85df1dcfb8b4234edc",
+      "generated_by": "hardware/shared/gen/model_geometry.py"
+    },
+    "tzdm-sel-v.3dshapes/Jack_3.5mm_HOAUC_PJ301CM.wrl": {
+      "sha256": "a4f97f33c113bfe59a792e533f8d9336822ed6a6e092e4881c125094d0fa21da",
+      "generated_by": "hardware/shared/gen/model_geometry.py"
+    },
+    "tzdm-sel-v.3dshapes/Potentiometer_Alpha_RV09AF-40.wrl": {
+      "sha256": "bcc9aeae8af44a732e0eaff7e5eaf954df1c2a91761b482334c458656d1088c5",
+      "generated_by": "hardware/shared/gen/model_geometry.py"
+    },
+    "tzdm-sel-v.3dshapes/Slider_Bourns_PTL30.wrl": {
+      "sha256": "a426c869835b90d2bc2f915229a60e28ba9e1cfe5994e9f49fa83cc1f8c33532",
+      "generated_by": "hardware/shared/gen/model_geometry.py"
+    },
+    "tzdm-sel-v.3dshapes/Toggle_Dailywell_2MS_T1B1M1.wrl": {
+      "sha256": "5a2c16832da750e41618701cce50710a8d07fc29e2f2c7cb275ec8c7c4e2c40e",
+      "generated_by": "hardware/shared/gen/model_geometry.py"
+    },
+    "tzdm-sel-v.kicad_sym": {
+      "sha256": "bb88ed59830ff44da070596438b60191fa5ad9ed5fecd9403fd9d7b2333fe044",
+      "from": "symbols of the source repositories",
+      "source_sha256": {
+        "tzdm-ar: hardware/shared/lib/tzdm-ar.kicad_sym": "45da1f43d0bf3686bb9dd09666d875982eb61aad6420b64f1ed9372a72df32d6",
+        "tzdm-central: catalog/symbols/PJ301CM.kicad_sym": "d4b58b979c27fb46516cf642e64c9895b140e1aa42c5e3742135ed145b174ac7",
+        "tzdm-sh: hardware/shared/lib/tzdm-sh.kicad_sym": "f7b2cc2a0e2751d995b9e1613dd8469472b66d9ca8bc81ae28d9dce848974d59",
+        "tzdm-vcf: hardware/shared/lib/tzdm-vcf.kicad_sym": "40fd85c063b575c68efcfcb4bfd893a9d3f88c6a6beeaaf87f16155d9d68c21b"
+      }
+    },
+    "tzdm-sel-v.pretty/C_0603_1608Metric.kicad_mod": {
+      "sha256": "df808e66eb4b67c93215edf87335f68a95d1e00471bf0668d635bb3b9ecfdaf2",
+      "repository": "tzdm-vcf",
+      "from": "hardware/shared/lib/tzdm-vcf.pretty/C_0603_1608Metric.kicad_mod",
+      "source_sha256": "df808e66eb4b67c93215edf87335f68a95d1e00471bf0668d635bb3b9ecfdaf2",
+      "change": "none"
+    },
+    "tzdm-sel-v.pretty/C_1206_3216Metric.kicad_mod": {
+      "sha256": "a62bd54aa2e8f3d6e69124422e8c3bfe983290e024b5f8138277eb45700c2f38",
+      "repository": "tzdm-vcf",
+      "from": "hardware/shared/lib/tzdm-vcf.pretty/C_1206_3216Metric.kicad_mod",
+      "source_sha256": "a62bd54aa2e8f3d6e69124422e8c3bfe983290e024b5f8138277eb45700c2f38",
+      "change": "none"
+    },
+    "tzdm-sel-v.pretty/D_SMA.kicad_mod": {
+      "sha256": "e38127b390506ddb3100d421258126fb2d9695c9b04b113fb991391159f6094c",
+      "repository": "tzdm-vcf",
+      "from": "hardware/shared/lib/tzdm-vcf.pretty/D_SMA.kicad_mod",
+      "source_sha256": "e38127b390506ddb3100d421258126fb2d9695c9b04b113fb991391159f6094c",
+      "change": "none"
+    },
+    "tzdm-sel-v.pretty/IDC-Header_2x05_XUNPU_Vertical.kicad_mod": {
+      "sha256": "ca0cc919e7bf6b88d6a24b3fc4be9e9ff360324b8f346a71f62979fdf9a61904",
+      "repository": "tzdm-vcf",
+      "from": "hardware/shared/lib/tzdm-vcf.pretty/IDC-Header_2x05_XUNPU_Vertical.kicad_mod",
+      "source_sha256": "53e5df01776fd855b84b60568f64a37c66b7293ef15c594738655a514d710c3d",
+      "change": "library name only"
+    },
+    "tzdm-sel-v.pretty/Jack_3.5mm_HOAUC_PJ301CM.kicad_mod": {
+      "sha256": "18be46c4a7c381559cad063ec99ff8a2a501d6a69d59b490ab52e29892c064cc",
+      "repository": "tzdm-central",
+      "from": "catalog/footprints/Jack_3.5mm_HOAUC_PJ301CM.kicad_mod",
+      "source_sha256": "54e98d358efac0b91c049ef4975e6bb1cbdffc0bea6418643366aabb75af535e",
+      "change": "library name only"
+    },
+    "tzdm-sel-v.pretty/Potentiometer_Alpha_RV09AF-40.kicad_mod": {
+      "sha256": "be7f772d4aa9d45fba1fc283082917ee81f766371705374754996a5a545d4c0e",
+      "repository": "tzdm-vcf",
+      "from": "hardware/shared/lib/tzdm-vcf.pretty/Potentiometer_Alpha_RV09AF-40.kicad_mod",
+      "source_sha256": "d5c034c403cb1e60748b2fcf7820ce7636b564057184954814b4a0f911eda9f3",
+      "change": "library name only"
+    },
+    "tzdm-sel-v.pretty/R_0603_1608Metric.kicad_mod": {
+      "sha256": "9acc5538673e3ac852bfe5f2efde728fc10f86c75c942187e18ef2d09bda20f8",
+      "repository": "tzdm-vcf",
+      "from": "hardware/shared/lib/tzdm-vcf.pretty/R_0603_1608Metric.kicad_mod",
+      "source_sha256": "9acc5538673e3ac852bfe5f2efde728fc10f86c75c942187e18ef2d09bda20f8",
+      "change": "none"
+    },
+    "tzdm-sel-v.pretty/R_1206_3216Metric.kicad_mod": {
+      "sha256": "7e267afc6b70b443c753d339f7d743ad09084ab8f34c7890f081a7aa076bc830",
+      "repository": "tzdm-vcf",
+      "from": "hardware/shared/lib/tzdm-vcf.pretty/R_1206_3216Metric.kicad_mod",
+      "source_sha256": "7e267afc6b70b443c753d339f7d743ad09084ab8f34c7890f081a7aa076bc830",
+      "change": "none"
+    },
+    "tzdm-sel-v.pretty/SOIC-14_3.9x8.7mm_P1.27mm.kicad_mod": {
+      "sha256": "633cb60719fc1af9f741ba9933a1d8633aa353b81d85a97021dab4c062a839bf",
+      "repository": "tzdm-ao",
+      "from": "hardware/shared/lib/tzdm-ao.pretty/SOIC-14_3.9x8.7mm_P1.27mm.kicad_mod",
+      "source_sha256": "a885b619b22880c9559522d2bf865b059d80453b95a98defc9e6ceef284da1fc",
+      "change": "path of the 3D model only"
+    },
+    "tzdm-sel-v.pretty/SOIC-8_3.9x4.9mm_P1.27mm.kicad_mod": {
+      "sha256": "c553e2b10fe09efeb3cbd8a8e34572c403a18ade6a8c30a36e00f935c4a5d3a3",
+      "repository": "tzdm-vcf",
+      "from": "hardware/shared/lib/tzdm-vcf.pretty/SOIC-8_3.9x4.9mm_P1.27mm.kicad_mod",
+      "source_sha256": "e58c61c0bc73657a2ad2f1d81de45bd7e57cada5987d00e16fa1e49e0194c349",
+      "change": "library name only"
+    },
+    "tzdm-sel-v.pretty/SOT-23.kicad_mod": {
+      "sha256": "77282655ed0461ccc5c60a8f0e33fcf8863324c2cff01d90f4084d942de3c8d9",
+      "repository": "tzdm-vcf",
+      "from": "hardware/shared/lib/tzdm-vcf.pretty/SOT-23.kicad_mod",
+      "source_sha256": "77b40064e78c462372def8ebc577aef53e7e483a63818e6672ea9b5898c4230a",
+      "change": "library name only"
+    },
+    "tzdm-sel-v.pretty/Slider_Bourns_PTL30.kicad_mod": {
+      "sha256": "efa925606ddbb3699de477bfa935e4a34b9e9384000a76b256bc69954b7ecd74",
+      "repository": "tzdm-vcf",
+      "from": "hardware/shared/lib/tzdm-vcf.pretty/Slider_Bourns_PTL30.kicad_mod",
+      "source_sha256": "3f590a7234e62524bc80e5785fa399debeca816cf07edfa0eaad14f5a76c8054",
+      "change": "library name only"
+    },
+    "tzdm-sel-v.pretty/Toggle_Dailywell_2MS_T1B1M1.kicad_mod": {
+      "sha256": "021df3dc1b9e9f0348b6d1a3867305dd7895933ec09ce439a7bb2b1e26f45e31",
+      "generated_by": "hardware/shared/gen/library.py"
+    }
+  }
+}

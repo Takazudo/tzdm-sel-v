@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "interactions": [
+    {
+      "interaction_id": "int-toggle-2ms3t1b1m1qes-5-dry-contact",
+      "record_ids": [
+        "rec-toggle-2ms3t1b1m1qes-5"
+      ],
+      "fact_ids": [
+        "fact-toggle-2ms3t1b1m1qes-5-contact-ratings"
+      ],
+      "conditions": "The contacts switch signals of op amp outputs into an op amp input. Their current is far below the 100 mA at which the maker states the contact resistance.",
+      "verdict": "NEEDS BENCH"
+    }
+  ]
+}

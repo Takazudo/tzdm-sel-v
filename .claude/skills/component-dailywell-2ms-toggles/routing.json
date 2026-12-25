@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "routes": [
+    {
+      "route_id": "route-toggle-2ms3t1b1m1qes-5",
+      "record_id": "rec-toggle-2ms3t1b1m1qes-5",
+      "aliases": {
+        "mpn": [
+          "2MS3T1B1M1QES-5"
+        ],
+        "lcsc": [
+          "C908281"
+        ],
+        "manufacturer": [
+          "Dailywell"
+        ],
+        "function": [
+          "three-position panel toggle with solder lugs"
+        ]
+      },
+      "positive": [
+        "check 2MS3T1B1M1QES-5 pinout",
+        "three-position panel toggle with solder lugs 2MS3T1B1M1QES-5",
+        "audit C908281"
+      ],
+      "negative": [
+        "check unrelated part ZZ9999 pinout"
+      ]
+    }
+  ]
+}

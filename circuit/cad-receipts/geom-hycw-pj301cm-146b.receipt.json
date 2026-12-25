@@ -1,0 +1,176 @@
+{
+  "receipt_version": 1,
+  "identity": {
+    "asset_id": "geom-hycw-pj301cm-146b",
+    "record_id": "rec-hycw-pj301cm-146b",
+    "manufacturer": "HOAUC",
+    "mpn": "HYCW-PJ301CM-146B",
+    "package": "Jack_3.5mm_HOAUC_PJ301CM",
+    "variant_notes": "Parametric geometry for fit checks and views; not vendor CAD"
+  },
+  "acquisition": {
+    "provider": "project-generated (hardware/shared/gen/model_geometry.py)",
+    "library_release_tag": null,
+    "source_url": null,
+    "acquired_on": null,
+    "original_filenames": [],
+    "sha256": {}
+  },
+  "representation": {
+    "files": [
+      "hardware/shared/lib/tzdm-sel-v.3dshapes/Jack_3.5mm_HOAUC_PJ301CM.wrl"
+    ],
+    "formats": [
+      "wrl",
+      "features written into the assembly GLBs"
+    ],
+    "units": "mm (footprint frame: x right, y down; h above the mounting face); WRL in KiCad 0.1 inch units",
+    "original_paths": []
+  },
+  "fidelity": {
+    "class": "derived",
+    "reason": "Primitives from the dimensions under derivation.parameters. Features marked envelope are labelled bounding volumes. Not printed on a drawing: none.",
+    "evidence": [
+      "HOAUC drawing HYC-2610161150, PJ-301CM (LCSC mirror): front view, side view, PCB LAYOUT, TOLERANCE +/-0.15"
+    ]
+  },
+  "derivation": {
+    "derived": true,
+    "input_sha256": {
+      "src-hycw-pj301cm-146b-drawing": "11dd26fcf8772144fb2e8bfc59a616cdcbe0c14c4f26210f0fd56e4a5efd9532",
+      "hardware/shared/lib/tzdm-sel-v.pretty/Jack_3.5mm_HOAUC_PJ301CM.kicad_mod": "18be46c4a7c381559cad063ec99ff8a2a501d6a69d59b490ab52e29892c064cc"
+    },
+    "tool": "hardware/shared/gen/model_geometry.py",
+    "tool_version": "committed with this receipt",
+    "parameters": {
+      "body_w": {
+        "value": 9.0,
+        "status": "dimensioned",
+        "locator": "front view, 9.00 +/-0.15"
+      },
+      "axis_to_tip_side": {
+        "value": 5.7,
+        "status": "dimensioned",
+        "locator": "front views, 10.50 +/-0.20 less 4.80"
+      },
+      "axis_to_sleeve_side": {
+        "value": 4.8,
+        "status": "dimensioned",
+        "locator": "front view with the step, 4.80 from the axis to the body edge on the sleeve side"
+      },
+      "body_depth": {
+        "value": 9.0,
+        "status": "dimensioned",
+        "locator": "side view, 9.00 +/-0.15"
+      },
+      "collar_h": {
+        "value": 1.0,
+        "status": "dimensioned",
+        "locator": "bottom view, 10.00 +/-0.15 less 9.00: a step in front of the body; the panel lies on it"
+      },
+      "step_w": {
+        "value": 7.9,
+        "status": "dimensioned",
+        "locator": "front view with the step, 7.90 +/-0.15"
+      },
+      "step_l": {
+        "value": 6.2,
+        "status": "dimensioned",
+        "locator": "front view with the step, 6.20 +/-0.15 along the terminals"
+      },
+      "bushing_h": {
+        "value": 5.6,
+        "status": "dimensioned",
+        "locator": "side view, 5.60 +/-0.15 from the body to the end of the thread"
+      },
+      "thread_d": {
+        "value": 6.0,
+        "status": "dimensioned",
+        "locator": "side view, thread dia 6.00"
+      },
+      "terminal_len": {
+        "value": 3.3,
+        "status": "dimensioned",
+        "locator": "side view, 12.30 +/-0.20 less 9.00 behind the body"
+      },
+      "sleeve_tab_w": {
+        "value": 0.8,
+        "status": "dimensioned",
+        "locator": "rear view, sleeve terminal 0.80 wide"
+      },
+      "sleeve_tab_out": {
+        "value": 1.6,
+        "status": "dimensioned",
+        "locator": "side view: middle of the sleeve terminal 8.00 + 2.75 - 4.50 from the axis, half of its 0.30, less 4.80"
+      },
+      "tolerance": {
+        "value": 0.15,
+        "status": "dimensioned",
+        "locator": "side and front views, +/-0.15 on width and depth; +/-0.20 on 10.50"
+      },
+      "washer_d": {
+        "value": 9.0,
+        "status": "dimensioned",
+        "locator": "seller table: outer 8.91 to 8.96, inner 6.03 to 6.15; chosen by the owner, https://ja.aliexpress.com/item/32918722399.html, 6x9x0.5"
+      },
+      "washer_h": {
+        "value": 0.5,
+        "status": "dimensioned",
+        "locator": "seller table, 0.45 to 0.5"
+      },
+      "nut_h": {
+        "value": 1.9,
+        "status": "dimensioned",
+        "locator": "nut figure, 1.90"
+      },
+      "nut_d": {
+        "value": 8.0,
+        "status": "dimensioned",
+        "locator": "nut figure, dia 8.00"
+      }
+    },
+    "output_sha256": {
+      "Jack_3.5mm_HOAUC_PJ301CM features (canonical JSON)": "5983cc6155a497023af790ad6c454e975b35dc6b0d18416a9ca953e38406ad81",
+      "hardware/shared/lib/tzdm-sel-v.3dshapes/Jack_3.5mm_HOAUC_PJ301CM.wrl": "a4f97f33c113bfe59a792e533f8d9336822ed6a6e092e4881c125094d0fa21da"
+    }
+  },
+  "cad_use": {
+    "symbol": null,
+    "footprint": "tzdm-sel-v:Jack_3.5mm_HOAUC_PJ301CM",
+    "model_path": "${KIPRJMOD}/../../shared/lib/tzdm-sel-v.3dshapes/Jack_3.5mm_HOAUC_PJ301CM.wrl",
+    "transform": {
+      "offset": [
+        "0",
+        "0",
+        "0"
+      ],
+      "rotation": [
+        "0",
+        "0",
+        "0"
+      ],
+      "scale": [
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    "seating_plane": "h = 0 is the face of the board that the body sits on"
+  },
+  "checks": {
+    "performed": [
+      "drawing dimensions against the parameters",
+      "pad positions against the footprint"
+    ],
+    "remaining_physical_checks": [
+      "terminal fit in the drilled holes",
+      "panel stack, nut and washer",
+      "sleeve tab bend"
+    ]
+  },
+  "publication": {
+    "preview_selected": false,
+    "download_published": false,
+    "permitted_scope": "project-authored geometry; no vendor file copied"
+  }
+}

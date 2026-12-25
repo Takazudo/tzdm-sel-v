@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "pin_maps": [
+    {
+      "pin_map_id": "pinmap-toggle-2ms3t1b1m1qes-5",
+      "record_id": "rec-toggle-2ms3t1b1m1qes-5",
+      "symbol": "Toggle_SPDT",
+      "footprint": "Toggle_Dailywell_2MS_T1B1M1",
+      "pins": [
+        {
+          "symbol_pin": "1",
+          "name": "THROW_1",
+          "footprint_pad": "1",
+          "function": "throw, closed when the lever leans to the side of terminal 3 (POS. 3); check with a meter",
+          "net": "V1"
+        },
+        {
+          "symbol_pin": "2",
+          "name": "COMMON",
+          "footprint_pad": "2",
+          "function": "common contact",
+          "net": "COM"
+        },
+        {
+          "symbol_pin": "3",
+          "name": "THROW_3",
+          "footprint_pad": "3",
+          "function": "throw, closed when the lever leans to the side of terminal 1 (POS. 1); check with a meter",
+          "net": "V3"
+        }
+      ],
+      "reviewed_by": "Nets written from hardware/shared/gen/spec.py, which hardware/shared/gen/verify.py compares with kicad-cli netlist exports"
+    }
+  ]
+}

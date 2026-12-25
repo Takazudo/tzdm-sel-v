@@ -1,0 +1,42 @@
+---
+title: "Next actions"
+description: "What is done, what is open, and what holds a prototype order."
+sidebar_position: 5
+---
+
+## The circuit is done, the board comes next
+
+| Step | State |
+| --- | --- |
+| [Circuit, netlist checks, simulation, parts evidence](https://github.com/Takazudo/tzdm-sel-v/issues/2) | Done |
+| [Board, panel and 3D model](https://github.com/Takazudo/tzdm-sel-v/issues/3) | Open |
+| [Viewer, parts list, complete documentation](https://github.com/Takazudo/tzdm-sel-v/issues/4) | Open |
+| [Entry in the tzdm hub](https://github.com/Takazudo/tzdm-sel-v/issues/5) | Open |
+
+The [build epic](https://github.com/Takazudo/tzdm-sel-v/issues/1) has the record.
+
+## Holds before any prototype order
+
+The [holds of all modules](https://tzdm.zudolab.dev/docs/verification/holds/) are combined on the tzdm hub, because one measurement often settles several modules.
+
+| Hold | Settled by |
+| --- | --- |
+| Jack holes come from a drawing only | Try one real jack in the holes |
+| No lamp of a real slider was lit yet. The data sheet (page 4, Circuit) says: B plus, E minus, L a dummy | Light the lamp of one slider with plus at B and minus at E |
+| The switch is known from the maker's drawing: which way the lever points for which contact, and the size of its lugs | Buy one, check it with a continuity tester and try it in the slots |
+| The small pot is known from its drawing only: slots for its lugs, direction, white line | Buy one and try it in the holes |
+| **The click of an ATTEN pot may be far from the electrical zero.** The maker allows the wiper between 40 and 60 % of the resistance there, so up to about 20 % of the input could remain | Measure the pots at the click |
+| The sliders are few at JLCPCB: 17 pieces on 25 December 2026 | Look again before an order |
+| The BAV99 and fuse data sheets were read from distributor copies only | Read the originals |
+
+## Bench checks on the first board
+
+- Click while switching, with signals and with voltages
+- Contact of the switch at its tiny current: with equal signals it carries almost nothing, and the maker states its resistance at 100 mA
+- What remains of an input at the click of each ATTEN pot
+- Feel of the sliders, and how well a voltage can be set by hand
+- Brightness of the three lamps: about 1 mA in the middle, 2.3 mA at 5 V
+- The other channels in MAIN with loud audio, in all three positions
+- +5 V and −5 V, and V at the top of each slider
+- A step at MAIN with a long cable
+- Supply current, power-on and power-off, and with only one rail present

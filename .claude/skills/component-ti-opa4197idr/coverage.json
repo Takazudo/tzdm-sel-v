@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "coverage": [
+    {
+      "coverage_id": "cov-opa4197idr-exact-orderable-identity",
+      "record_id": "rec-opa4197idr",
+      "domain": "exact orderable identity",
+      "status": "COVERED",
+      "reason": "The manufacturer document states these facts for the exact part.",
+      "fact_ids": [
+        "fact-opa4197idr-manufacturer",
+        "fact-opa4197idr-orderable-identity",
+        "fact-opa4197idr-lcsc-identity"
+      ],
+      "blocking_fact_ids": []
+    },
+    {
+      "coverage_id": "cov-opa4197idr-pinout",
+      "record_id": "rec-opa4197idr",
+      "domain": "pinout",
+      "status": "COVERED",
+      "reason": "The manufacturer document states these facts for the exact part.",
+      "fact_ids": [
+        "fact-opa4197idr-pinout"
+      ],
+      "blocking_fact_ids": []
+    },
+    {
+      "coverage_id": "cov-opa4197idr-electrical-limits",
+      "record_id": "rec-opa4197idr",
+      "domain": "electrical limits",
+      "status": "COVERED",
+      "reason": "The manufacturer document states these facts for the exact part.",
+      "fact_ids": [
+        "fact-opa4197idr-supply-absolute",
+        "fact-opa4197idr-input-absolute",
+        "fact-opa4197idr-supply-recommended",
+        "fact-opa4197idr-offset-voltage",
+        "fact-opa4197idr-bias-current",
+        "fact-opa4197idr-common-mode-range",
+        "fact-opa4197idr-output-swing",
+        "fact-opa4197idr-quiescent-current",
+        "fact-opa4197idr-thermal-d"
+      ],
+      "blocking_fact_ids": []
+    },
+    {
+      "coverage_id": "cov-opa4197idr-package-and-land",
+      "record_id": "rec-opa4197idr",
+      "domain": "package and land",
+      "status": "COVERED",
+      "reason": "The manufacturer document states these facts for the exact part.",
+      "fact_ids": [
+        "fact-opa4197idr-package-land"
+      ],
+      "blocking_fact_ids": []
+    },
+    {
+      "coverage_id": "cov-opa4197idr-project-operating-point",
+      "record_id": "rec-opa4197idr",
+      "domain": "project operating point",
+      "status": "OPEN",
+      "reason": "The values are calculated or simulated. No board of this design has been built or measured.",
+      "fact_ids": [
+        "fact-opa4197idr-application"
+      ],
+      "blocking_fact_ids": []
+    },
+    {
+      "coverage_id": "cov-opa4197idr-procurement",
+      "record_id": "rec-opa4197idr",
+      "domain": "procurement",
+      "status": "OPEN",
+      "reason": "Nothing is ordered or allocated. Stock is a dated observation.",
+      "fact_ids": [
+        "fact-opa4197idr-procurement"
+      ],
+      "blocking_fact_ids": [
+        "fact-opa4197idr-procurement"
+      ]
+    },
+    {
+      "coverage_id": "cov-opa4197idr-mechanical-fit",
+      "record_id": "rec-opa4197idr",
+      "domain": "mechanical fit",
+      "status": "OPEN",
+      "reason": "No assembled board exists.",
+      "fact_ids": [
+        "fact-opa4197idr-mechanical-fit"
+      ],
+      "blocking_fact_ids": [
+        "fact-opa4197idr-mechanical-fit"
+      ]
+    }
+  ]
+}

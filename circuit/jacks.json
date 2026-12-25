@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "module": "tzdm-sel-v",
+  "jacks": {
+    "IN 1": {"direction": "in", "kinds": ["audio", "cv"], "ohm": 50000.0, "safe_v": [-12, 12], "sheet": "", "settings": {"knobs": {"ATTEN 1": 1}}},
+    "IN 2": {"direction": "in", "kinds": ["audio", "cv"], "ohm": 50000.0, "safe_v": [-12, 12], "sheet": "", "settings": {"knobs": {"ATTEN 2": 1}}},
+    "IN 3": {"direction": "in", "kinds": ["audio", "cv"], "ohm": 50000.0, "safe_v": [-12, 12], "sheet": "", "settings": {"knobs": {"ATTEN 3": 1}}},
+    "OFFSET": {"direction": "in", "kinds": ["audio", "cv"], "ohm": 50000.0, "safe_v": [-12, 12], "sheet": "", "settings": {"knobs": {"ATTEN OFFSET": 0}}},
+    "OUT 1": {"direction": "out", "kinds": ["audio", "cv"], "ohm": 1500, "volts": [-11.4, 11.4], "sheet": "", "settings": {}},
+    "OUT 2": {"direction": "out", "kinds": ["audio", "cv"], "ohm": 1500, "volts": [-11.4, 11.4], "sheet": "", "settings": {}},
+    "OUT 3": {"direction": "out", "kinds": ["audio", "cv"], "ohm": 1500, "volts": [-11.4, 11.4], "sheet": "", "settings": {}},
+    "MAIN": {"direction": "out", "kinds": ["audio", "cv"], "ohm": 95, "volts": [-11.4, 11.4], "sheet": "", "settings": {}}
+  }
+}

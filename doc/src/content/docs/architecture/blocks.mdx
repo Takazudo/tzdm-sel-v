@@ -1,0 +1,72 @@
+---
+title: "Blocks to reuse"
+description: "Attenuverter that cancels audio, three-way selector with an on-off-on switch, and an output that stays calm with a cable. Values, simulated results and weaknesses."
+sidebar_position: 2
+---
+
+Three small circuits of this module can be used elsewhere. They are functions in `hardware/shared/gen/spec.py`: `attenuverter()`, `selector()` and `exact_output()`. **All results here are simulated, not measured.**
+
+## Attenuverter: a second capacitor cancels audio in the middle
+
+```mermaid
+flowchart LR
+  I["Input"] --> R["100 kΩ with 22 pF"] --> M["minus"]
+  I --> P["Pot 100 kΩ, other end to ground"] --> W["10 kΩ"] --> Q["plus"]
+  M --> A["Op amp"]
+  Q --> A
+  A --> O["Output"]
+  O --> F["100 kΩ with 22 pF"] --> M
+```
+
+The output is the input times 2w − 1, where w is the pot travel from ground to the input. In the middle, two equal signals cancel. The usual circuit has 22 pF across the feedback only. That is enough for slow control voltages. With audio, the capacitor delays one of the two signals and they no longer cancel. The same capacitor across the input resistor delays both alike.
+
+![Audio left at MAIN with the ATTEN knob in the middle, with one and with two capacitors](/simulation/centre.svg)
+
+| Audio left in the middle | 1 kHz | 10 kHz |
+| --- | --- | --- |
+| 22 pF across the feedback only | −42.5 dB | −22.7 dB |
+| 22 pF across both, equal | −64.4 dB | −44.2 dB |
+| 22 pF across both, each 5 % off in the worse direction | −57.8 dB | −37.9 dB |
+
+**The pot is the weak point, not the circuit.** These numbers hold for a wiper at exactly half the resistance. The maker of the pot allows 40 to 60 % at the click. At 60 %, 1 V of 5 V is left. What real pots do is a bench check.
+
+## Selector: three signals with a two-way switch
+
+An on-off-on switch has only two contacts. The third signal comes through a resistor and is heard while no contact is closed.
+
+| Lever | Contact | The common terminal gets |
+| --- | --- | --- |
+| Left | 1 | `V1`, directly. It overrides the resistor |
+| Centre | none | `V2` through 4.7 kΩ |
+| Right | 3 | `V3`, directly |
+
+A follower behind the switch keeps loads away from it. The sources must be op amp outputs, because the closed contact works against 4.7 kΩ to `V2`: 1 mA for each 4.7 V of difference.
+
+**Capacitance across the open contacts lets the others through.** The limit is −60 dB at 10 kHz, which allows about 3 pF.
+
+![Channel 1 heard at MAIN while channel 2 is chosen, for 1, 2 and 4 pF](/simulation/unchosen.svg)
+
+| Position | The others at MAIN, 10 kHz, 1 pF across an open contact |
+| --- | --- |
+| Left or right | Channel 2 −90 dB, the other one below −150 dB |
+| Centre | −70.8 dB |
+
+A smaller resistor would let less through, but it loads the closed channel more.
+
+**While the lever moves, MAIN goes to channel 2.** It stays between the voltages of the channels and never jumps beyond them by more than 0.75 % of the step.
+
+## Exact output: calm with up to 10 nF of cable
+
+A follower whose slow feedback comes from the jack, through 100 kΩ, and whose fast feedback comes from the op amp, through 1 nF. 1.5 kΩ stand between op amp and jack. The cell comes from [tzdm-b-mult](https://github.com/Takazudo/tzdm-b-mult), which has 1 kΩ and 10 kΩ.
+
+![Step of 1 V at MAIN with 0, 1 and 10 nF](/simulation/step.svg)
+
+| Cable | Overshoot of a step | Within 1 % after |
+| --- | --- | --- |
+| 0 | 0 % | 14 µs |
+| 1 nF, about 10 m | 0.5 % | 12 µs |
+| 10 nF | 8.4 % | 270 µs |
+
+- **The first design had 39 % overshoot at 10 nF:** 220 pF from the op amp to the minus input, and 10 kΩ from the jack.
+- **The price is the resistance for audio.** It is exact for slow voltages, about 95 Ω at 100 Hz and near 1.5 kΩ above a few kilohertz.
+- The time of the feedback, 100 kΩ × 1 nF, must stay several times longer than 1.5 kΩ × the cable. That decides the overshoot.

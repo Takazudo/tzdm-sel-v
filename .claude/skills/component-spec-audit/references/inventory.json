@@ -1,0 +1,810 @@
+{
+  "schema_version": 1,
+  "generator_specs": [],
+  "assertions": {
+    "orderable_lines": 24,
+    "fitted_lines": 24,
+    "dnp_or_hand_fit_lines": 0,
+    "fitted_placements": 92,
+    "dnp_placements": 0
+  },
+  "exclusions": [],
+  "lines": [
+    {
+      "line_id": "line-hycw-pj301cm-146b",
+      "mpn": "HYCW-PJ301CM-146B",
+      "manufacturer": "HOAUC",
+      "lcsc": "C56407603",
+      "package": "3.5 mm mono panel jack with switch, threaded bushing, 3 PCB terminals (THT)",
+      "dnp": false,
+      "owner_skill": "component-hoauc-hycw-pj301cm-146b",
+      "identity_state": "UNRESOLVED",
+      "source_state": "SOURCE UNAVAILABLE",
+      "function": "3.5 mm panel jack",
+      "placements": [
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "J1",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "J4",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "J2",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "J5",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "J3",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "J6",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "J8",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "J7",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-ptl30-10r0-103b2",
+      "mpn": "PTL30-10R0-103B2",
+      "manufacturer": "Bourns",
+      "lcsc": "C17590043",
+      "package": "30 mm slide potentiometer, 45 x 9 mm body, 10 mm lever (THT)",
+      "dnp": false,
+      "owner_skill": "component-bourns-ptl30-10r0-103b2",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "10 k linear 30 mm slide potentiometer with a red lamp in the lever",
+      "placements": [
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "RV1",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "RV2",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "RV3",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-rv09af-40-25k-b100k-0c85",
+      "mpn": "RV09AF-40-25K-B100K-0C85",
+      "manufacturer": "Alpha",
+      "lcsc": "",
+      "package": "9 mm potentiometer, rear mount, 25 mm knurled shaft with a white line, centre click (THT)",
+      "dnp": false,
+      "owner_skill": "component-alpha-rv09af-pots",
+      "identity_state": "UNRESOLVED",
+      "source_state": "AVAILABLE",
+      "function": "small 100 k linear panel potentiometer with a centre click without a knob",
+      "placements": [
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "RV4",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "RV5",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "RV6",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "RV7",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-toggle-2ms3t1b1m1qes-5",
+      "mpn": "2MS3T1B1M1QES-5",
+      "manufacturer": "Dailywell",
+      "lcsc": "C908281",
+      "package": "miniature toggle, SPDT ON-OFF-ON, 10-48 bushing, solder lugs (THT)",
+      "dnp": false,
+      "owner_skill": "component-dailywell-2ms-toggles",
+      "identity_state": "UNRESOLVED",
+      "source_state": "SOURCE UNAVAILABLE",
+      "function": "three-position panel toggle with solder lugs",
+      "placements": [
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "SW1",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-idc2-54-01-05pzs",
+      "mpn": "IDC2.54-01-05PZS",
+      "manufacturer": "XUNPU",
+      "lcsc": "C7501626",
+      "package": "2x5 shrouded header, 2.54 mm (THT)",
+      "dnp": false,
+      "owner_skill": "component-xunpu-idc2-54-01-05pzs",
+      "identity_state": "UNRESOLVED",
+      "source_state": "SOURCE UNAVAILABLE",
+      "function": "shrouded Eurorack 10-pin power header",
+      "placements": [
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "P1",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-opa4197idr",
+      "mpn": "OPA4197IDR",
+      "manufacturer": "Texas Instruments",
+      "lcsc": "C2058532",
+      "package": "SOIC-14 (D)",
+      "dnp": false,
+      "owner_skill": "component-ti-opa4197idr",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "quad op amp in SOIC-14",
+      "placements": [
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "U1",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "U2",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "U3",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-opa2197idr",
+      "mpn": "OPA2197IDR",
+      "manufacturer": "Texas Instruments",
+      "lcsc": "C139363",
+      "package": "SOIC-8 (D)",
+      "dnp": false,
+      "owner_skill": "component-ti-opa2197idr",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "dual op amp",
+      "placements": [
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "U4",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-ua78l05acdr",
+      "mpn": "UA78L05ACDR",
+      "manufacturer": "Texas Instruments",
+      "lcsc": "C87360",
+      "package": "SOIC-8 (D)",
+      "dnp": false,
+      "owner_skill": "component-ti-ua78l05acdr",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "positive 5 V regulator",
+      "placements": [
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "U5",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-bav99-215",
+      "mpn": "BAV99,215",
+      "manufacturer": "Nexperia",
+      "lcsc": "C2500",
+      "package": "SOT23",
+      "dnp": false,
+      "owner_skill": "component-nexperia-bav99-215",
+      "identity_state": "UNRESOLVED",
+      "source_state": "AVAILABLE",
+      "function": "series diode pair",
+      "placements": [
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "D501",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "D502",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "D503",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-ss14-e3-61t",
+      "mpn": "SS14-E3/61T",
+      "manufacturer": "Vishay",
+      "lcsc": "C47460",
+      "package": "SMA (DO-214AC)",
+      "dnp": false,
+      "owner_skill": "component-vishay-ss14-e3-61t",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "reverse-polarity Schottky diode",
+      "placements": [
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "D1",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "D2",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-littelfuse-1206l016wr",
+      "mpn": "1206L016WR",
+      "manufacturer": "Littelfuse",
+      "lcsc": "C151161",
+      "package": "1206",
+      "dnp": false,
+      "owner_skill": "component-littelfuse-1206l016wr",
+      "identity_state": "UNRESOLVED",
+      "source_state": "SOURCE UNAVAILABLE",
+      "function": "resettable fuse",
+      "placements": [
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "F1",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "F2",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-rc0603fr-07100rl",
+      "mpn": "RC0603FR-07100RL",
+      "manufacturer": "YAGEO",
+      "lcsc": "C105588",
+      "package": "0603",
+      "dnp": false,
+      "owner_skill": "component-yageo-rc-l-resistors",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "100 ohm 1 % resistor",
+      "placements": [
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "R1",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-rc0603fr-072k2l",
+      "mpn": "RC0603FR-072K2L",
+      "manufacturer": "YAGEO",
+      "lcsc": "C114662",
+      "package": "0603",
+      "dnp": false,
+      "owner_skill": "component-yageo-rc-l-resistors",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "2.2 k 1 % resistor",
+      "placements": [
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "R501",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "R502",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "R503",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-rc0603fr-074k7l",
+      "mpn": "RC0603FR-074K7L",
+      "manufacturer": "YAGEO",
+      "lcsc": "C99782",
+      "package": "0603",
+      "dnp": false,
+      "owner_skill": "component-yageo-rc-l-resistors",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "4.7 k 1 % resistor",
+      "placements": [
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "R401",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-rc0603fr-0710kl",
+      "mpn": "RC0603FR-0710KL",
+      "manufacturer": "YAGEO",
+      "lcsc": "C98220",
+      "package": "0603",
+      "dnp": false,
+      "owner_skill": "component-yageo-rc-l-resistors",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "10 k 1 % resistor",
+      "placements": [
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "R103",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "R203",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "R303",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "R404",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-rt0603brd0710kl",
+      "mpn": "RT0603BRD0710KL",
+      "manufacturer": "YAGEO",
+      "lcsc": "C95204",
+      "package": "0603",
+      "dnp": false,
+      "owner_skill": "component-yageo-rt-precision-resistors",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "10 k 0.1 % resistor",
+      "placements": [
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "R405",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "R406",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "R407",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "R408",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-rt0603brd0751kl",
+      "mpn": "RT0603BRD0751KL",
+      "manufacturer": "YAGEO",
+      "lcsc": "C861458",
+      "package": "0603",
+      "dnp": false,
+      "owner_skill": "component-yageo-rt-precision-resistors",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "51 k 0.1 % resistor",
+      "placements": [
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "R2",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "R3",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-rt0603brd07100kl",
+      "mpn": "RT0603BRD07100KL",
+      "manufacturer": "YAGEO",
+      "lcsc": "C122538",
+      "package": "0603",
+      "dnp": false,
+      "owner_skill": "component-yageo-rt-precision-resistors",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "100 k 0.1 % resistor",
+      "placements": [
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "R101",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "R102",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "R104",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "R105",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "R106",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "R201",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "R202",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "R204",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "R205",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "R206",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "R301",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "R302",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "R304",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "R305",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "R306",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "R402",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "R403",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "R410",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-rc1206fr-7w1k5l",
+      "mpn": "RC1206FR-7W1K5L",
+      "manufacturer": "YAGEO",
+      "lcsc": "C4049550",
+      "package": "1206",
+      "dnp": false,
+      "owner_skill": "component-yageo-rc-l-resistors",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "1.5 k 0.5 W output resistor",
+      "placements": [
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "R107",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "R207",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "R307",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "R409",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-cc0603jrnpo9bn220",
+      "mpn": "CC0603JRNPO9BN220",
+      "manufacturer": "YAGEO",
+      "lcsc": "C105620",
+      "package": "0603",
+      "dnp": false,
+      "owner_skill": "component-yageo-cc0603-capacitors",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "22 pF C0G capacitor",
+      "placements": [
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "C5",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "C101",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "C102",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "C103",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "C201",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "C202",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "C203",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "C301",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "C302",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "C303",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "C401",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "C402",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "C403",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-cl10c102jb8nnnc",
+      "mpn": "CL10C102JB8NNNC",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "lcsc": "C163508",
+      "package": "0603",
+      "dnp": false,
+      "owner_skill": "component-samsung-cl-mlcc",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "1 nF C0G capacitor",
+      "placements": [
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "C404",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-cc0603krx7r9bb104",
+      "mpn": "CC0603KRX7R9BB104",
+      "manufacturer": "YAGEO",
+      "lcsc": "C14663",
+      "package": "0603",
+      "dnp": false,
+      "owner_skill": "component-yageo-cc0603-capacitors",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "100 nF decoupling capacitor",
+      "placements": [
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "C104",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "C105",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "C204",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "C205",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "C304",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "C305",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "C405",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "C406",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-cl10a105kb8nnnc",
+      "mpn": "CL10A105KB8NNNC",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "lcsc": "C15849",
+      "package": "0603",
+      "dnp": false,
+      "owner_skill": "component-samsung-cl-mlcc",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "1 uF X5R capacitor",
+      "placements": [
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "C3",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-cl31a106kbhnnne",
+      "mpn": "CL31A106KBHNNNE",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "lcsc": "C13585",
+      "package": "1206",
+      "dnp": false,
+      "owner_skill": "component-samsung-cl-mlcc",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "10 uF X5R capacitor",
+      "placements": [
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "C1",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "C2",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-sel-v-3u",
+          "refdes": "C4",
+          "dnp": false
+        }
+      ]
+    }
+  ]
+}

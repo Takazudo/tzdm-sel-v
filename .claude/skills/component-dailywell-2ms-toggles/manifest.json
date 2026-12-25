@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "skill": "component-dailywell-2ms-toggles",
+  "records": [
+    {
+      "record_id": "rec-toggle-2ms3t1b1m1qes-5",
+      "line_id": "line-toggle-2ms3t1b1m1qes-5",
+      "kind": "standalone",
+      "parent_record_id": null,
+      "mpn": "2MS3T1B1M1QES-5",
+      "manufacturer": "Dailywell",
+      "lcsc": "C908281",
+      "package": "miniature toggle, SPDT ON-OFF-ON, 10-48 bushing, solder lugs (THT)",
+      "source_ids": [
+        "src-toggle-2ms3t1b1m1qes-5-official",
+        "src-toggle-2ms3t1b1m1qes-5-catalogue",
+        "src-toggle-2ms3t1b1m1qes-5-jlcpcb",
+        "src-toggle-2ms3t1b1m1qes-5-dw2",
+        "src-toggle-2ms3t1b1m1qes-5-project"
+      ],
+      "fact_ids": [
+        "fact-toggle-2ms3t1b1m1qes-5-manufacturer",
+        "fact-toggle-2ms3t1b1m1qes-5-order-code",
+        "fact-toggle-2ms3t1b1m1qes-5-switch-function",
+        "fact-toggle-2ms3t1b1m1qes-5-contact-ratings",
+        "fact-toggle-2ms3t1b1m1qes-5-operating-temperature",
+        "fact-toggle-2ms3t1b1m1qes-5-body",
+        "fact-toggle-2ms3t1b1m1qes-5-lugs",
+        "fact-toggle-2ms3t1b1m1qes-5-land",
+        "fact-toggle-2ms3t1b1m1qes-5-panel-hardware",
+        "fact-toggle-2ms3t1b1m1qes-5-lcsc-identity",
+        "fact-toggle-2ms3t1b1m1qes-5-application",
+        "fact-toggle-2ms3t1b1m1qes-5-procurement",
+        "fact-toggle-2ms3t1b1m1qes-5-mechanical-fit"
+      ],
+      "interaction_ids": [
+        "int-toggle-2ms3t1b1m1qes-5-dry-contact"
+      ],
+      "open_domains": [
+        "exact orderable identity",
+        "pinout",
+        "electrical limits",
+        "package and land",
+        "project operating point",
+        "procurement",
+        "mechanical fit"
+      ]
+    }
+  ]
+}

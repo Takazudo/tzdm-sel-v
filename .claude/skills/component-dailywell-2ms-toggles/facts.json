@@ -1,0 +1,235 @@
+{
+  "schema_version": 1,
+  "facts": [
+    {
+      "fact_id": "fact-toggle-2ms3t1b1m1qes-5-manufacturer",
+      "record_id": "rec-toggle-2ms3t1b1m1qes-5",
+      "source_id": "src-toggle-2ms3t1b1m1qes-5-official",
+      "class": "PROJECT_STATE",
+      "value": "Dailywell",
+      "unit": "NONE",
+      "conditions": "Manufacturer identity for this exact part. The maker's own file was not retrieved.",
+      "locator": "Official Download Center section: the manufacturer PDF bytes were not retrieved.",
+      "provenance": "UNVERIFIED",
+      "verdict": "UNSOURCED",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-toggle-2ms3t1b1m1qes-5-order-code",
+      "record_id": "rec-toggle-2ms3t1b1m1qes-5",
+      "source_id": "src-toggle-2ms3t1b1m1qes-5-catalogue",
+      "class": "PROJECT_STATE",
+      "value": {
+        "series": "2M",
+        "function": "2MS3: single pole, ON-OFF-ON",
+        "actuator": "T1: lever 9.40",
+        "bushing": "B1: threaded 10-48, 5.59 long, with flat",
+        "termination": "M1: solder lug",
+        "contacts": "Q: silver",
+        "seal": "E: epoxy",
+        "suffix": "S-5: not explained by the retained pages"
+      },
+      "unit": "NONE",
+      "conditions": "Built from the option tables. The catalogue shows no row with the complete order code.",
+      "locator": "Section HOW TO ORDER option tables, physical pages 1 to 5, printed pp.25-29",
+      "provenance": "UNVERIFIED",
+      "verdict": "UNSOURCED",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-toggle-2ms3t1b1m1qes-5-switch-function",
+      "record_id": "rec-toggle-2ms3t1b1m1qes-5",
+      "source_id": "src-toggle-2ms3t1b1m1qes-5-catalogue",
+      "class": "PROJECT_STATE",
+      "value": "2MS3 is ON-OFF-ON. Terminal 2 is the common contact. POS. 1 connects 2 and 3, POS. 2 is open, POS. 3 connects 2 and 1. The pictures show the lever leaning to the left in POS. 1 and to the right in POS. 3, over a contact symbol with terminal 1 at the left and 3 at the right. So the lever points away from the contact that it closes.",
+      "unit": "NONE",
+      "conditions": "Two copies of drawings of the maker agree: this catalogue and drawing DW2. The pictures of the lever carry no terminal numbers, so the direction is a reading, not a printed statement. Check one switch with a meter. A wrong reading exchanges the two outer positions.",
+      "locator": "Section SWITCH FUNCTION, table row 2MS3, physical page 1, printed p.25",
+      "provenance": "UNVERIFIED",
+      "verdict": "NEEDS BENCH",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-toggle-2ms3t1b1m1qes-5-contact-ratings",
+      "record_id": "rec-toggle-2ms3t1b1m1qes-5",
+      "source_id": "src-toggle-2ms3t1b1m1qes-5-catalogue",
+      "class": "GUARANTEED_ELECTRICAL",
+      "value": {
+        "contact_material": "Q: silver",
+        "rating": "3 A at 120 VAC or 28 VDC, resistive",
+        "resistance_mohm_max": 20,
+        "resistance_condition": "initial, 2-4 VDC, 100 mA",
+        "insulation_Mohm_min": 1000
+      },
+      "unit": "mOhm / MOhm",
+      "conditions": "The catalogue gives no minimum current and no contact capacitance. A signal of some microamperes on silver contacts needs a low-level test.",
+      "locator": "Section SPECIFICATIONS rows CONTACT RESISTANCE and INSULATION RESISTANCE, printed p.24; contact material table, printed p.29",
+      "provenance": "UNVERIFIED",
+      "verdict": "NEEDS BENCH",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-toggle-2ms3t1b1m1qes-5-operating-temperature",
+      "record_id": "rec-toggle-2ms3t1b1m1qes-5",
+      "source_id": "src-toggle-2ms3t1b1m1qes-5-dw2",
+      "class": "RECOMMENDED_OPERATION",
+      "value": {
+        "minimum": -30,
+        "maximum": 85
+      },
+      "unit": "degC",
+      "conditions": "Printed on the drawing of the sister part 2MS3T1B1M2QES-5. The catalogue prints -40 to 85 for the series; the narrower range is kept.",
+      "locator": "Section SPECIFICATIONS, row OPERATING TEMPERATURE, physical page 0 of drawing DW2",
+      "provenance": "UNVERIFIED",
+      "verdict": "UNSOURCED",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-toggle-2ms3t1b1m1qes-5-body",
+      "record_id": "rec-toggle-2ms3t1b1m1qes-5",
+      "source_id": "src-toggle-2ms3t1b1m1qes-5-dw2",
+      "class": "PROJECT_STATE",
+      "value": {
+        "body_mm": "8.13 x 5.08",
+        "depth_mm": 8.64,
+        "bushing": "10-48 UNS-2A, 4.83 dia, 5.59 long, flat 4.39",
+        "lever_above_bushing_mm": 9.4,
+        "lever_dia_mm": 2.54,
+        "tolerance_mm": 0.25
+      },
+      "unit": "mm",
+      "conditions": "No angle of the lever is printed. Body, bushing and lever are the same for the options M1 and M2 in the catalogue. The row of terminals runs along the 8.13 side, in the plane in which the lever moves.",
+      "locator": "Section body view figures, physical page 0 of drawing DW2; catalogue figure POLE OPTIONS, printed p.25",
+      "provenance": "UNVERIFIED",
+      "verdict": "NEEDS BENCH",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-toggle-2ms3t1b1m1qes-5-lugs",
+      "record_id": "rec-toggle-2ms3t1b1m1qes-5",
+      "source_id": "src-toggle-2ms3t1b1m1qes-5-catalogue",
+      "class": "PROJECT_STATE",
+      "value": {
+        "width_mm": 1.52,
+        "thickness_mm": 0.51,
+        "pitch_mm": 2.54,
+        "outer_to_outer_mm": 5.08,
+        "length_outer_mm": 2.79,
+        "length_middle_mm": 4.06,
+        "eyelet_mm": "0.76 x 1.53",
+        "width_direction": "across the row of terminals"
+      },
+      "unit": "mm",
+      "conditions": "Length below the body. The figure of the single pole switch dimensions the outer lugs with 2.79 and the middle lug with 4.06; the figure M1 prints 4.06 with the eyelet. An outer lug ends 1.19 behind the rear of a 1.6 mm board when the body lies on its front.",
+      "locator": "Section TERMINATION, figure M1 SOLDER LUG, physical page 2, printed p.26; figure of 2MS1T1B1M1QES in POLE OPTIONS, physical page 1, printed p.25",
+      "provenance": "UNVERIFIED",
+      "verdict": "NEEDS BENCH",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-toggle-2ms3t1b1m1qes-5-land",
+      "record_id": "rec-toggle-2ms3t1b1m1qes-5",
+      "source_id": "src-toggle-2ms3t1b1m1qes-5-catalogue",
+      "class": "PROJECT_STATE",
+      "value": {
+        "slot_mm": "1.90 x 0.90, plated, long side across the row",
+        "pad_mm": "2.60 x 1.60",
+        "pitch_mm": 2.54,
+        "spare_long_mm": 0.38,
+        "spare_short_mm": 0.39
+      },
+      "unit": "mm",
+      "conditions": "Choice of this project from the lug size, because the maker prints no pattern for M1 on a board. The spare is slot minus nominal lug; the tolerance of the lug is 0.25 in the drawing of the sister part. Fit one switch before an order.",
+      "locator": "Section TERMINATION, figure M1 SOLDER LUG, printed p.26: the figure has no mounting pattern",
+      "provenance": "UNVERIFIED",
+      "verdict": "NEEDS BENCH",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-toggle-2ms3t1b1m1qes-5-panel-hardware",
+      "record_id": "rec-toggle-2ms3t1b1m1qes-5",
+      "source_id": "src-toggle-2ms3t1b1m1qes-5-dw2",
+      "class": "PROJECT_STATE",
+      "value": {
+        "nut": "10-48, 7.00 across flats, 8.00 across corners, 1.19 thick",
+        "lock_washer": "7.87 dia, 0.46 thick"
+      },
+      "unit": "mm",
+      "conditions": "Sheet HARDWARE of the drawing; the supplied hardware is not measured.",
+      "locator": "Section HARDWARE sheet, 10-48 IN BUSHING PART figures, physical page 1 of drawing DW2",
+      "provenance": "UNVERIFIED",
+      "verdict": "NEEDS BENCH",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-toggle-2ms3t1b1m1qes-5-lcsc-identity",
+      "record_id": "rec-toggle-2ms3t1b1m1qes-5",
+      "source_id": "src-toggle-2ms3t1b1m1qes-5-jlcpcb",
+      "class": "PROJECT_STATE",
+      "value": {
+        "lcsc": "C908281",
+        "manufacturer": "Dailywell",
+        "mpn": "2MS3T1B1M1QES-5",
+        "variant": "listed model 2MS3T1B1M1QES-5, brand Dailywell, package Plugin; JLCPCB library Extended. Stock and price change and are not part of this fact."
+      },
+      "unit": "NONE",
+      "conditions": "Distributor identity only; not stock allocation or assembly acceptance.",
+      "locator": "Section: own record of C908281 in the part detail page",
+      "provenance": "DISTRIBUTOR-IDENTITY",
+      "verdict": "CONFIRMED - distributor identity only",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-toggle-2ms3t1b1m1qes-5-application",
+      "record_id": "rec-toggle-2ms3t1b1m1qes-5",
+      "source_id": "src-toggle-2ms3t1b1m1qes-5-project",
+      "class": "PROJECT_STATE",
+      "value": "SW1 chooses the channel for MAIN. Contact 1 takes V1, contact 3 takes V3, and with no contact closed the 4.7 k resistor brings V2 to the common terminal. The maker's pictures show the lever pointing away from the closed contact, so terminal 1 stands at the right. Placed on tzdm-sel-v-3u: SW1.",
+      "unit": "NONE",
+      "conditions": "Design choice. The simulated levels, loops and fault currents are in hardware/shared/sim/results.json. No board of this design has been built.",
+      "locator": "Section LINES: every part of this line",
+      "provenance": "PROJECT-CHOICE",
+      "verdict": "NOT APPLICABLE",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-toggle-2ms3t1b1m1qes-5-procurement",
+      "record_id": "rec-toggle-2ms3t1b1m1qes-5",
+      "source_id": "src-toggle-2ms3t1b1m1qes-5-jlcpcb",
+      "class": "PROJECT_STATE",
+      "value": "C908281: 1 per module. No parts are ordered or allocated.",
+      "unit": "NONE",
+      "conditions": "Dated stock readings are on the parts and stock page. Read the listing again before an order.",
+      "locator": "Section: procurement of this line; no allocation record exists",
+      "provenance": "UNVERIFIED",
+      "verdict": "UNSOURCED",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-toggle-2ms3t1b1m1qes-5-mechanical-fit",
+      "record_id": "rec-toggle-2ms3t1b1m1qes-5",
+      "source_id": "src-toggle-2ms3t1b1m1qes-5-project",
+      "class": "PROJECT_STATE",
+      "value": "Land pattern, solder joint, placement and board fit are not physically checked.",
+      "unit": "NONE",
+      "conditions": "No assembled board exists.",
+      "locator": "Section: no assembled board exists",
+      "provenance": "PROJECT-CHOICE",
+      "verdict": "NEEDS BENCH",
+      "depends_on": [],
+      "expression": ""
+    }
+  ]
+}
