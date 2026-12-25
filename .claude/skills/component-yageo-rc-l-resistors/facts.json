@@ -768,7 +768,7 @@
       "class": "PROJECT_STATE",
       "value": "YAGEO",
       "unit": "NONE",
-      "conditions": "exact orderable RC1206FR-7W1K55L",
+      "conditions": "exact orderable RC1206FR-7W1K5L",
       "locator": "Page 2 (index 1), section Ordering information - global part number, title block",
       "provenance": "PRIMARY-SPEC",
       "verdict": "PASS - primary-source confirmed",
@@ -899,7 +899,7 @@
         "lcsc": "C4049550",
         "manufacturer": "YAGEO",
         "mpn": "RC1206FR-7W1K5L",
-        "variant": "listed model RC1206FR-7W1K5L, brand YAGEO, package 1206; JLCPCB library Extended; stock 3480 on 2026-12-23 is a dated observation, not an allocation."
+        "variant": "listed model RC1206FR-7W1K5L, brand YAGEO, package 1206; JLCPCB library Extended. Stock and price change and are not part of this fact."
       },
       "unit": "NONE",
       "conditions": "Distributor identity only; not stock allocation or assembly acceptance.",

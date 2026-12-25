@@ -21,6 +21,7 @@ const published = (id) => `viewer/${id}/${id}-assembly.glb`;
 const sources = (id) => [`${cad(id)}/${id}.kicad_pcb`, `${cad(id)}/${id}-panel.kicad_pcb`, 'hardware/shared/gen/model_geometry.py'];
 const drawing = (id) => `/img/${id}/layout.svg`;
 const panel = (id) => `/img/${id}/panel.svg`;
+const paper = (id) => `/img/${id}/panel-1-to-1.pdf`;
 
 function glbJson(bytes) {
   if (bytes.length < 20 || bytes.readUInt32LE(0) !== 0x46546c67 || bytes.readUInt32LE(4) !== 2) throw new Error('not a glTF 2.0 binary');
@@ -186,6 +187,7 @@ async function build(spec, config) {
     mkdirSync(join(ROOT, 'doc/public/img', variant.id), { recursive: true });
     copyFileSync(join(ROOT, cad(variant.id), 'drawings', `${variant.id}-assembly.svg`), join(ROOT, 'doc/public', drawing(variant.id)));
     copyFileSync(join(ROOT, cad(variant.id), 'drawings/panel-front.svg'), join(ROOT, 'doc/public', panel(variant.id)));
+    copyFileSync(join(ROOT, cad(variant.id), 'drawings/panel-1-to-1.pdf'), join(ROOT, 'doc/public', paper(variant.id)));
     writeFileSync(join(ROOT, OUT, variant.id, 'index.html'), page(spec, variant, config[variant.id].nodes));
   }
   const common = { bundle: true, format: 'esm', minify: true, target: 'es2022', legalComments: 'inline', logLevel: 'warning', absWorkingDir: ROOT };

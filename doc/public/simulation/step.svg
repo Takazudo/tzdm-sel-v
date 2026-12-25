@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" role="img" font-family="system-ui, sans-serif" font-size="13">
 <title>Step of 1 V at MAIN with three cable capacitances, simulated</title>
-<desc>Simulated, not measured. Circuit df4b9312c2696386de42fecd596b1dfa0cf5fbd652258aae3ea9282fdefebfe7</desc>
+<desc>Simulated, not measured. Circuit 714549e21f45f165f68a196d77817d462fb7fdce71f8b8b157d714e7d65c9b7c</desc>
 <rect width="640" height="380" rx="6" fill="#ffffff"/>
 <text x="60.0" y="26.0" fill="#1f2328" font-weight="600">Step of 1 V at MAIN with this much cable</text>
 <line x1="60" x2="610" y1="320.0" y2="320.0" stroke="#59636e"/>

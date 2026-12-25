@@ -1,0 +1,130 @@
+---
+title: "tzdm-sel-v-3u"
+description: "Eurorack 3U, 8HP voltage source and switch: size, layout, nets, power cable, checks and holds."
+sidebar_position: 4
+---
+
+Three channels with a slider, an attenuverter, IN and OUT, a switch to MAIN, and OFFSET. **Physical hold:** nothing is ordered, built or measured. All sizes come from drawings.
+
+## It fits 8HP on one two-layer board
+
+| Item | Value |
+| --- | --- |
+| Panel | 40.30 × 128.50 mm (8HP), 1.5 mm black anodised aluminium, white print |
+| Board | 40.0 × 109.8 mm, 2 layers, 1.6 mm. Ground copper covers 75 % of the front and 72 % of the rear, nearly all of the rear in one piece |
+| Parts | 92: eight jacks, three sliders with a lamp in the lever, four small pots and the switch on the front, everything else on the rear |
+| Columns | One per channel, 13.15 mm apart: slider, ATTEN, IN, OUT |
+| Lower rows | The switch at the right, above MAIN; then OFFSET, its ATTEN and MAIN |
+| Depth behind the panel | 29.7 mm to the top of the plugged cable socket, about 40 mm with a cable bend |
+| Fixing | Two slots for M3, 10.28 × 3.2 mm: top right and bottom left |
+
+![Front and rear views of the board with three sliders, eight jacks, four small potentiometers, the switch and the power header](/img/tzdm-sel-v-3u/layout.svg)
+
+The sliders have 30 mm of travel, and up is more. The ATTEN pots are small ones without knobs: their 6 mm shafts stand 13.5 mm out of the panel, with a white line on top, and click in the middle. The board names every jack, slider, pot and the switch on its rear side.
+
+[Parts list](/docs/project/tzdm-sel-v-3u/bom/)
+
+## Black panel with white print
+
+<img src="/img/tzdm-sel-v-3u/panel.svg" alt="Front panel of tzdm-sel-v-3u: OUT 1 to 3 run to the switch and to MAIN, OFFSET runs through its ATTEN to MAIN" width="202" height="642" style={{ "max-width": "100%", height: "auto" }} />
+
+The panel follows the [style of all tzdm panels](https://tzdm.zudolab.dev/docs/architecture/panels/). Black nuts mark inputs, red nuts outputs. The lines run from OUT 1, 2 and 3 to the switch and on to MAIN, and from OFFSET through its ATTEN to MAIN. Lines and names are drawn from the part positions: after a change, run [`cad/build.py`](https://github.com/Takazudo/tzdm-sel-v/tree/main/hardware/tzdm-sel-v-3u). **No panel has been made.**
+
+[Print the panel at its real size (PDF, A4)](/img/tzdm-sel-v-3u/panel-1-to-1.pdf) to try it with your plugs. Print at 100 % and check the ruler on the page.
+
+## Two plugs leave 4.8 mm beside the switch lever
+
+| Plugs | Free above the lever, to OUT 3 | Free below the lever, to MAIN |
+| --- | --- | --- |
+| 8 mm wide | 5.8 mm | 7.1 mm |
+| 10 mm wide | 4.8 mm | 6.1 mm |
+
+The lever moves left and right, and there is no plug at either side: the panel edge is at the right, and nothing stands within 10 mm at the left. A finger reaches it from there. The lever is 2.5 mm wide and stands out as far as the plugs' necks, so **try it on the printed page or on a real panel** before an order.
+
+## Parts on the front cannot touch, but the room is small
+
+The accepted layout left 0.5 mm between a slider and the pot below it, and with the largest tolerances they would overlap by 0.1 mm. ATTEN 1 to 3 and IN 1 to 3 therefore stand 0.2 mm lower. Now 0.7 mm are left, and **0.1 mm with the largest tolerances** of both bodies and of their positions.
+
+The trial drawing of the design also counted a free zone around the terminals. Two such zones were 0.05 mm apart, those of the pot terminals and of the jack below. The copper pads themselves are 0.3 mm apart and the holes 1.0 mm.
+
+## 3D view
+
+<iframe src="/viewer/tzdm-sel-v-3u/" title="tzdm-sel-v-3u interactive 3D viewer" loading="lazy" width="100%" height="760" style={{ border: "0", display: "block" }} />
+
+## The common contact of the switch stays short
+
+`COM` is the most sensitive net: channel 2 reaches it through 4.7 kΩ, and the open contacts beside it carry the other channels. R401 and the buffer U4 stand beside the switch, so its tracks are 7.0 mm long. V 1 and V 3 come no closer than at the switch itself.
+
+| Net | Pins | Note |
+| --- | --- | --- |
+| `/main/COM` | SW1.2, R401.2, U4.3 | Test point. 7.0 mm of track |
+| `V1` | U1.7, R107.1, SW1.1, U1.10 | Test point: voltage of channel 1 before the output resistor |
+| `V2` | U2.7, R207.1, R401.1, U2.10 | Test point |
+| `V3` | U3.7, R307.1, SW1.3, U3.10 | Test point |
+| `/channels/A1_FB` | R101.2, C101.2, R102.2, C102.2, U1.2 | Attenuverter of channel 1, 5.6 mm of track. Channels 2 and 3 have 7.7 and 6.7 mm |
+| `/main/MIX` | U4.7, R408.1, C403.1, U3.12 | Sum of the chosen channel and OFFSET |
+| `/main/MAIN_D` | U3.14, C404.1, R409.1 | Output amplifier of MAIN |
+| `/main/MAIN` | J7.T, R409.2, R410.1 | Feedback from the jack |
+| `/power/NEG_RAW` | P1.1, P1.2, D2.2 | −12 V from the cable |
+| `/power/POS_RAW` | P1.9, P1.10, D1.2 | +12 V from the cable |
+| `GND` | All sleeves, TN of every input jack, P1.3 to P1.8, pin 1 of every slider and of RV7, pin 3 of RV4 to RV6, potentiometer tabs | Ground copper on both sides |
+| none | TN of J4 to J7, pin L of RV1 to RV3 | |
+
+`VCC`, `VEE`, `+5V`, `-5V` and `GND` have marked test points too. The [architecture](/docs/architecture/) page explains the other nets.
+
+## The red stripe goes to the left
+
+Pin 1 and the red stripe are at the **left**, seen from the front of the installed module. From the rear that is the right side, marked `-12 V`, `RED` and `STRIPE`. Pins 1, 3, 5, 7 and 9 are the upper row.
+
+The header drawing shows the key slot in the middle of one long side but does not mark pin 1. The project assumes the slot is on the odd-pin side, so the key should face up. **Check the slot against pin 1 on the real part, and against your cable, before soldering the header.** The diodes block a reversed cable.
+
+## The other channels stay quiet with the real tracks too
+
+The simulation was repeated with the capacitance of every track, pad and via, estimated on the high side.
+
+| Check | Limit | With the tracks |
+| --- | --- | --- |
+| A channel that is not chosen, at MAIN at 10 kHz | −60 dB | −66.9 dB in position 2, −76 dB or less in positions 1 and 3 |
+| Capacitance across an open contact, with 1 pF for the contact itself | 3 pF | 1.2 pF |
+| Phase margin of every op amp | 45 degrees or more | 63.7 degrees |
+| Audio left with ATTEN exactly in the middle | reported | −61 dB at 1 kHz and −41 dB at 10 kHz |
+
+These are simple models and estimates. The capacitance of an open contact is an assumption, because the maker prints none.
+
+## Digital checks pass
+
+| Check | Result |
+| --- | --- |
+| Design rules with schematic parity | 0 violations, 0 unconnected |
+| Copper traced without net names | Each of the 57 nets is one separate piece, and every open pin is alone |
+| Rebuild | Board, panel, drawings, printed page, review files, parts list, placement file and 3D model are identical |
+| Turning directions | Right is + at every ATTEN pot, up is more at every slider |
+| Lever of the switch | Left takes channel 1, right takes channel 3 |
+| Bodies, terminals, levers, shafts and cable | No collision, also with the same module next door |
+| Pads to the board edge | 0.35 mm, 0.05 mm left after the edge rule |
+| Board edge in the 40.64 mm slot | 0.32 mm, 0.02 mm left after tolerances |
+| 100 nF capacitors | 1.7 mm or less from the supply pins |
+| Quiet nets to tracks of other signals | 0.6 mm or more on the same side |
+| Thread in front of the nut | 1.4 mm at a jack, 1.1 mm at the switch |
+| Slider lever in front of the panel | 5.5 mm nominal, 4.2 mm at the worst tolerances |
+| Shaft of a small pot to a Ø8 mm plug | 6.3 mm |
+| Ø10 mm plugs, reported only | 3.1 mm between plugs, 5.3 mm to a shaft |
+| 10 N on an ATTEN pot | The board bends back 0.2 mm at most. The shaft stays inside its hole |
+
+The checks also reject 88 deliberate faults, such as swapped ends of a pot, a switch turned around, a cut common contact, or a switch too close to OUT 3.
+
+## Holds
+
+| Hold | Settled by |
+| --- | --- |
+| Jack holes | Try one real jack in the holes |
+| Which way the lever of the switch points for each contact, and its lugs in the slots | Try one real switch with a continuity tester |
+| Room for a finger at the switch | Try the printed page with your plugs |
+| No lamp of a real slider was lit yet | Light the lamp of one slider with plus at B and minus at E before a board is ordered |
+| JLCPCB mounting the sliders by wave soldering | Ask JLCPCB, or solder them by hand |
+| How far the clicks of the ATTEN pots are from the electrical zero | Measure a few loose pots |
+| Lugs of the small pots in their slots, and the direction of the white line | Try one real pot |
+| 0.1 mm between sliders and ATTEN pots at the largest tolerances | Lay a real slider and pot on the board |
+| Stiffness at the sliders and pots, and at the header | Move the sliders and plug the power cable on a real board |
+| Side of the key slot against pin 1, and the height of a plugged cable | Measure a real header and cable |
+| Metal beside the screw slots (0.90 mm), print and tolerances of the panel | [Settle with a panel maker](https://tzdm.zudolab.dev/docs/architecture/panels/#open-before-a-panel-is-ordered) |

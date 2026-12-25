@@ -61,6 +61,7 @@ class Part:
     bipolar: bool = False                   # knob or trimmer with its zero in the middle: a mark at the top, - and + at the ends
     ends: tuple = ()                        # names of the switch positions: up, down
     middle: tuple = ()                      # third position of a switch: (name, dx, dy)
+    sideways: tuple = ()                    # names of the positions of a lever that moves left and right: left, centre, right
     red: bool = False                       # colour of a lamp in pictures
     dx: float = 0.0
     dy: float | None = None
@@ -78,6 +79,7 @@ class Panel:
     holes: list = field(default_factory=list)       # further slots: (x, y, length, width)
     screw: str = ''                         # 'fit' where print or parts leave no room for the hole that belongs to the width
     foot_line: bool = False                 # one line between the lower screw hole and the name, where bare metal there looks empty
+    one_line_name: bool = False             # 2HP only: the short name on one line, where the names under the jacks take the room of the second line
 
     def __getitem__(self, ref):
         return next(p for p in self.parts if p.ref == ref)
@@ -241,6 +243,8 @@ def labels(panel):
         if p.ends:
             for t, dy in zip(p.ends, (-5.35, 5.4)):
                 out.append((p, p.x, p.y + dy, t, 2.0 if len(t) == 1 else 1.65))
+        if p.sideways:
+            out += [(p, p.x + dx, p.y + dy, t, 2.0) for t, (dx, dy) in zip(p.sideways, ((-5.0, -3.9), (0.0, -5.35), (5.0, -3.9)), strict=True)]
         if p.middle:
             out.append((p, p.x + p.middle[1], p.y + p.middle[2], p.middle[0], 1.4))
         if p.kind == 'knob' and p.bipolar:
@@ -275,6 +279,8 @@ def name_print(panel):
 def title(panel):
     """(bare fields, print) of the logo at the top left and the module name at the bottom right."""
     w, h, name = panel.w, panel.h, panel.full
+    if panel.one_line_name and not (w < 12 and h > 60):
+        raise ValueError(f'{name}: the one-line name is for 2HP panels of 3U')
     beside = w - screw_heads(panel)[1].bounds[2] - SCREW_HEAD / 2 - 0.2      # room beside a screw head
     if h < 60:                              # 1U: a little smaller, because the jacks sit closer
         s = min(3.1, 2.7 * (beside - 1.4) / text_width(name, 2.7, 600, 0.06))
@@ -283,8 +289,11 @@ def title(panel):
                 [logo('all', 1.2, 1.2, 5.3), text(w - 1.4, y, name, s, 600, 0.06, 'end')])
     if w < 12:                              # 2HP: nothing is free beside a screw, so both stand inside the screws
         lh, short = 3.75, panel.name
+        names = [text(w / 2, h - 9.95, 'tzdm-', 2.35, 700, 0.04), text(w / 2, h - 7.5, short, 2.35, 700, 0.04)]
+        if panel.one_line_name:
+            names = [text(w / 2, h - 7.35, short, min(2.35, 2.35 * (w - 1.3) / text_width(short, 2.35, 700, 0.04)), 700, 0.04)]
         return ([box(0, 6.2, w, 6.2 + lh + 0.9), box(0, h - 11.4, w, h - 5.9)],
-                [logo('all', (w - logo_width('all', lh)) / 2, 6.6, lh), text(w / 2, h - 9.95, 'tzdm-', 2.35, 700, 0.04), text(w / 2, h - 7.5, short, 2.35, 700, 0.04)])
+                [logo('all', (w - logo_width('all', lh)) / 2, 6.6, lh), *names])
     if w < 18:                              # 3HP: one half of the logo in each free corner, the name above the lower screw
         lh = 5.7
         s = min(2.35, 1.75 * (w - 1.8) / text_width(name, 1.75, 600))

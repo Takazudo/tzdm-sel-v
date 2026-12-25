@@ -256,8 +256,13 @@ def spread(run, what: str, **kw):
     return rows[0], np.abs(rows[1:] - rows[0]).sum(axis=0)
 
 
-def margin(out: str, **kw) -> float:
-    """Phase margin in degrees of the loop around one op amp with the TI model, by Middlebrook's double injection at its output."""
+def margin(out: str, strays=None, **kw) -> float:
+    """Phase margin in degrees of the loop around one op amp with the TI model, by Middlebrook's double injection at its output.
+
+    Of the strays only those at the pins of this op amp count: with all of them the model finds no operating point."""
+    ref, unit = AMPS[out]
+    pins = {at(ref, p) for p in SECTIONS[PLACED[ref]['MPN']][unit]} - {'0'}
+    kw['strays'] = {k: v for k, v in (strays or {}).items() if pins & set(k)}
     control = (f'ac dec 100 3k 100meg\nlet tv=-v({out}_amp)/v({out})\nwrdata out1 tv\nalter vinj ac=0\nalter iinj ac=1\n'
                'ac dec 100 3k 100meg\nlet ti=-i(vinj)/(i(vinj)+1)\nwrdata out2 ti')
     knobs = HOME | kw.pop('knobs', {})
@@ -353,29 +358,26 @@ def attenuverters(run):
 
 
 @gate('stated, no limit: audio at MAIN with the ATTEN knob exactly in the middle, against the knob at x1')
-def centre_leak(run):
+def centre_leak(run, strays=None):
     first, second = _between('in2', 'a2_fb', 'C'), _between('a2', 'a2_fb', 'C')
     cases = {'equal capacitors': {}, 'capacitors 5 % apart from their values, one way': {first: 1.05, second: 0.95}, 'the other way': {first: 0.95, second: 1.05}, 'without the capacitor across the input resistor': {first: 1e-6}}
-    level = lambda kw: db(response('v(main)', position=2, sources={'IN 2': 'DC 0 AC 1'}, **kw)[:, 0])
+    level = lambda kw: db(response('v(main)', position=2, strays=strays, sources={'IN 2': 'DC 0 AC 1'}, **kw)[:, 0])
     rows = run(level, [{'knobs': {'ATTEN 2': 0.5}, 'tweaks': t} for t in cases.values()])
     return True, {'at 1 kHz and 10 kHz, dB': {n: rounded(r) for n, r in zip(cases, rows)}}
 
 
-STRAYS: dict = {}                  # the tracks of the board, filled in when it is routed
-
-
 @gate('-60 dB or less at 10 kHz for each channel that is not chosen, in every position, with 1 pF across an open contact')
-def unchosen(run):
+def unchosen(run, strays=None):
     def one(c):
         position, source, strays, contact = c
         kw = {'position': position, 'sources': {f'IN {source}': 'DC 0 AC 1'}, 'strays': strays, 'contact': contact}
         return db(response('v(main)', **kw)[:, 0])
     cases = [(p, s) for p in CHANNELS for s in others(p)]
-    rows = dict(zip(cases, run(lambda c: one((*c, STRAYS, CONTACT)), cases)))
+    rows = dict(zip(cases, run(lambda c: one((*c, strays, CONTACT)), cases)))
     each = run(lambda farad: float(one((2, 1, {}, farad))[1]), (1e-12, 2e-12, 3e-12, 4e-12))
     return max(r[1] for r in rows.values()) <= -60, {
         **{f'position {p}, channel {s}, at 1 kHz and 10 kHz, dB': rounded(r) for (p, s), r in rows.items()},
-        'position 2 at 10 kHz with 1, 2, 3 and 4 pF across the contact, dB': rounded(each), 'tracks': 'the capacitance of the tracks is not included yet: no board' if not STRAYS else 'with the tracks of the board'}
+        'position 2 at 10 kHz with 1, 2, 3 and 4 pF across the contact, dB': rounded(each), 'tracks': 'included' if strays else 'not included; test/stray.py of the board adds the capacitance of its tracks and repeats this gate'}
 
 
 @gate('0.5 dB or less from an IN to MAIN and to its OUT at 10 kHz, against 100 Hz')
@@ -390,7 +392,7 @@ def loss(run):
 
 
 @gate('45 degrees or more around every op amp, with 0 to 10 nF at every output; the amplifier under test uses the TI model')
-def loops(run):
+def loops(run, strays=None):
     knobs = {'V 1': 0.4, 'V 2': 0.4, 'V 3': 0.4}
     cases = {o: (o, {'knobs': knobs, 'cable': 1e-9}) for o in AMPS if o != 'main_d'}
     cases |= {f'v1, {c * 1e9:g} nF at its OUT': ('v1', {'knobs': knobs, 'cable': c}) for c in (0.0, 10e-9)}
@@ -398,7 +400,7 @@ def loops(run):
     cases |= {'main_d, 1 k at MAIN': ('main_d', {'knobs': knobs, 'load': 1e3}), 'buf, position 1': ('buf', {'knobs': knobs, 'position': 1})}
     cases |= {f'{o}, dark lamp': (o, {'knobs': {'V 1': 0.0}, 'sources': {'IN 1': 'DC -3'}}) for o in ('l1_b',)}
     cases |= {f'a1, knob at x{g}': ('a1', {'knobs': knobs | {'ATTEN 1': x}}) for x, g in ((0.0, -1), (0.5, 0))}
-    rows = dict(zip(cases, run(lambda c: round(margin(c[0], **c[1]), 1), cases.values())))
+    rows = dict(zip(cases, run(lambda c: round(margin(c[0], strays=strays, **c[1]), 1), cases.values())))
     return min(rows.values()) >= 45 and set(AMPS) == {c[0] for c in cases.values()}, {'phase margin, degrees': rows}
 
 
