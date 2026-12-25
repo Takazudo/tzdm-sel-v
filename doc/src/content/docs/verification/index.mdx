@@ -42,6 +42,17 @@ All results are checks on committed files and simulations. There are no bench me
 | Lamps | 0.2 mA or less at 0 V, 1.8 to 2.8 mA at 5 V, never above 10 mA | 0.005, 2.27 and at most 4.5 mA |
 | Power-up in 1, 10 and 100 ms, one rail late, a gap of 20 ms | settles, no latch-up | settles to the same voltages |
 
+## It works together with the filter
+
+The [signals check of the tzdm hub](https://tzdm.zudolab.dev/docs/verification/signals/) joins this circuit with tzdm-osc and tzdm-vcf in simulation. All its limits are met.
+
+| Check | Limit | Result |
+| --- | --- | --- |
+| MAIN against the chosen channel, into the FREQ CV of tzdm-vcf | 1 mV | 0.03 mV in the worst position |
+| An OUT into the same load, below its channel | 2.5 to 3.3 % | 2.9 %. For exact voltages, use MAIN |
+| LFO of ±5 V, ATTEN halfway to the right, slider in the middle | bottom 0 V within 0.15 V, top 4.7 to 5.05 V | −0.02 to 4.90 V |
+| Sound behind the filter, top of the LFO against its bottom | 5 times or more | 28 times |
+
 ## What the simulation does not cover
 
 - **The tracks are estimated.** `hardware/tzdm-sel-v-3u/test/stray.py` repeats the sensitive checks with their capacitance: [results](/docs/project/tzdm-sel-v-3u/#the-other-channels-stay-quiet-with-the-real-tracks-too). It is a formula on the high side, not a field solver.

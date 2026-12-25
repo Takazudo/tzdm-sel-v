@@ -9,22 +9,7 @@ concurrency:
   group: signals-${{ github.ref }}
   cancel-in-progress: true
 jobs:
-  # The check can only run once catalog/hub.json in tzdm-central lists this module. Until then it is skipped, not passed.
-  listed:
-    runs-on: ubuntu-24.04
-    timeout-minutes: 5
-    outputs:
-      hub: ${{ steps.hub.outputs.listed }}
-    steps:
-      - id: hub
-        run: |
-          curl --retry 3 -fsSL https://raw.githubusercontent.com/Takazudo/tzdm-central/main/catalog/hub.json -o hub.json
-          listed=$(jq 'any(.modules[]; .id == "tzdm-sel-v")' hub.json)
-          echo "listed=$listed" >> "$GITHUB_OUTPUT"
-          [[ $listed == true ]] || echo '::notice::NOT RUN: tzdm-central does not list tzdm-sel-v yet'
   with-other-modules:
-    needs: listed
-    if: needs.listed.outputs.hub == 'true'
     uses: Takazudo/tzdm-central/.github/workflows/signals.yml@main
     with:
       module: tzdm-sel-v
