@@ -2,5 +2,16 @@
   "schema_version": 1,
   "site": "https://tzdm-sel-v.zudolab.dev",
   "three": "0.180.0",
-  "variants": []
+  "variants": [
+    {
+      "id": "tzdm-sel-v-3u",
+      "sha256": "94997a760a85225fd50ec130a8dd861b99aaad4f61764a880b32d87c1d40c1ac",
+      "bytes": 3191232,
+      "sources": {
+        "hardware/tzdm-sel-v-3u/cad/tzdm-sel-v-3u.kicad_pcb": "38d33def30d0ce968d8a3f8dd1cd61ea357d41f5d22553b1224e2e16416407e0",
+        "hardware/tzdm-sel-v-3u/cad/tzdm-sel-v-3u-panel.kicad_pcb": "a08dc52c1ed5a72dcfbbd7d57ce48b3b8ffe9a41cfe9db03dcae16af17a69378",
+        "hardware/shared/gen/model_geometry.py": "2c44fcb42d0b6c72a40884186e7a8f240fdfde82abc5c7054fea9fc7c067da0d"
+      }
+    }
+  ]
 }

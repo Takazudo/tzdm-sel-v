@@ -4,9 +4,10 @@
 
 Three fixed voltages with a slider each, three attenuverters, a left / centre / right switch that sends one channel to MAIN, and an OFFSET input before MAIN. It also switches signals, audio too. For Takazudo Modular (tzdm): Eurorack 3U, 8HP, one board.
 
-The circuit is designed and passes its simulated and digital checks. The board is not drawn yet. **Physical hold:** nothing is ordered, built or measured.
+Circuit, board and panel are designed and pass their simulated and digital checks. **Physical hold:** nothing is ordered, built or measured.
 
 - Documentation site: https://tzdm-sel-v.zudolab.dev/, **not live yet** ([source](doc/src/content/docs/project/index.mdx), [deployment](circuit/WORKFLOW.md#deployment))
+- [Board and panel](hardware/tzdm-sel-v-3u/README.md)
 - [Shared hardware and tools](hardware/shared/README.md), with three blocks that other modules can copy
 - [Workflow](circuit/WORKFLOW.md)
 

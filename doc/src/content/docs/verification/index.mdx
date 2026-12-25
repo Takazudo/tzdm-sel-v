@@ -44,7 +44,7 @@ All results are checks on committed files and simulations. There are no bench me
 
 ## What the simulation does not cover
 
-- **The capacitance of the tracks.** The check of the channels that are not chosen is repeated when the board is drawn.
+- **The tracks are estimated.** `hardware/tzdm-sel-v-3u/test/stray.py` repeats the sensitive checks with their capacitance: [results](/docs/project/tzdm-sel-v-3u/#the-tracks-let-less-than-66-db-of-another-channel-through). It is a formula on the high side, not a field solver.
 - **The op amps are a simple 10 MHz model** fitted to the data sheet. The amplifier under test in the phase margin and overshoot checks uses the model of Texas Instruments.
 - **The lamps are a generic red model.** How bright 1 mA looks is a bench question.
 - **The contacts are ideal.** Their behaviour below 1 mA is a bench question.
@@ -52,7 +52,7 @@ All results are checks on committed files and simulations. There are no bench me
 
 `sim/plots.py` draws the curves on the [blocks page](/docs/architecture/blocks/) from the same circuit. `run.py --check` confirms offline that the recorded results belong to the current circuit.
 
-## The schematics pass their checks
+## The schematics and the board pass their checks
 
 `bash verification/kicad.sh` runs with KiCad 10.0.9:
 
@@ -62,7 +62,11 @@ All results are checks on committed files and simulations. There are no bench me
 | Electrical rules | No finding |
 | Netlist | The whole circuit is traced from the jacks and the header by data sheet pin numbers: every value, the ends of every pot and slider, the order of the switch, both capacitors of each attenuverter, the feedback of MAIN from the jack, lamp and diode directions, supplies and unused pins. OFFSET has no way to OUT 1 to 3 |
 
-60 deliberately broken copies must be rejected, such as an ATTEN pot turned round, the switch connected behind an output resistor, or a reversed lamp.
+| Board rebuild and design rules | Board, panel, drawings, review files and 3D model come out identical, with 0 violations |
+| Copper | Each net is one piece, traced without net names |
+| Fit | Bodies, pads, holes, levers, knobs, plugs and the cable with their tolerances, on the [board page](/docs/project/tzdm-sel-v-3u/) |
+
+60 deliberately broken circuits and 88 broken boards must be rejected, such as an ATTEN pot turned round, the switch connected behind an output resistor, or a reversed lamp.
 
 `bash verification/validate.sh` checks the simulation record, component evidence, generated pages, links and what the site publishes. It needs no KiCad.
 
@@ -74,4 +78,4 @@ All results are checks on committed files and simulations. There are no bench me
 | Centre click against electrical zero | No pot measured |
 | Direction of the switch, its contact at small currents | No switch measured |
 | Lamp direction and brightness | No slider lit |
-| Fit of jacks, sliders, pots, switch, panel and power cable | No part tried, no board drawn |
+| Fit of jacks, sliders, pots, switch, panel and power cable | No part tried |

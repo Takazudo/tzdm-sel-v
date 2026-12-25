@@ -36,4 +36,6 @@ The [accepted design](https://github.com/Takazudo/tzdm-central/blob/a99315101a34
 | Output resistors | 1 kΩ in 1206 | 1.5 kΩ in 1206, 0.5 W | 1 kΩ would carry 0.55 W when a jack meets a 12 V rail. 1.5 kΩ carries 0.36 W. The common rules of tzdm ask for 1.5 kΩ |
 | Output of MAIN | One amplifier for sum and output, 220 pF | The sum, then a separate output amplifier with 100 kΩ and 1 nF | A step had 39 % overshoot with 10 nF of cable; now it has 8.4 % |
 | Spare amplifier | One, tied off | None | It is the new output amplifier of MAIN |
+| Rows of ATTEN 1 to 3 and IN 1 to 3 | 60.6 and 75.95 mm from the top | 60.8 and 76.15 mm | The pots would overlap the sliders by 0.1 mm at the largest tolerances. Now 0.1 mm is left |
+| ATTEN of OFFSET | 111.1 mm from the top | 110.95 mm | Its pads were 0.2 mm from the board edge. Now they are 0.35 mm away |
 | Difference between MAIN and OUT | About 1 % into 100 kΩ | 1.5 % | Follows from the 1.5 kΩ |

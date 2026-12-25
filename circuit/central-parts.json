@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "central": "https://github.com/Takazudo/tzdm-central",
-  "commit": "b414e175eefe99bdfceb020be9b98e356bacd1f8",
+  "commit": "8d1730e4ad076f592437b570c11464efd4b4f81b",
   "parts": [
     {
       "manufacturer": "Alpha",
@@ -959,6 +959,54 @@
         "working-voltage": {
           "digest": "f872657d954d1e8f",
           "conditions": "RC0603 maximum working voltage; maximum overload voltage 150 V"
+        }
+      },
+      "not_copied": []
+    },
+    {
+      "manufacturer": "YAGEO",
+      "mpn": "RC1206FR-7W1K5L",
+      "record": "rec-rc1206fr-7w1k5l",
+      "facts": {
+        "code": {
+          "digest": "8a191752a83e7d02",
+          "conditions": "decoded through the manufacturer global part number scheme"
+        },
+        "dimensions": {
+          "digest": "d361115fa3d6c724",
+          "conditions": "RC1206 body outline"
+        },
+        "lcsc-identity": {
+          "digest": "43567ae722b46678",
+          "conditions": ""
+        },
+        "manufacturer": {
+          "digest": "3f6676c92a2be94e",
+          "conditions": "exact orderable RC1206FR-7W1K5L"
+        },
+        "power": {
+          "digest": "07a3235d9b6ea093",
+          "conditions": "RC1206 with 2 x standard power (reel code 7W); derating per the manufacturer power derating curve"
+        },
+        "rcwv-squared": {
+          "digest": "66aad9e2050ef3db",
+          "conditions": "rated continuous working voltage squared, P times R; the applicable limit is the lower of sqrt(P*R) and the maximum working voltage"
+        },
+        "resistance": {
+          "digest": "bdb3712745c91d80",
+          "conditions": "nominal resistance from value code 1K5"
+        },
+        "tcr": {
+          "digest": "8ec85b32644efa64",
+          "conditions": "1% grade at 1/2 W, 1 Ohm <= R <= 10 MOhm range row"
+        },
+        "tolerance": {
+          "digest": "2b8cbdef3b73aed8",
+          "conditions": "plus/minus resistance tolerance, code F"
+        },
+        "working-voltage": {
+          "digest": "1f6487f9f777cd74",
+          "conditions": "RC1206 maximum working voltage; maximum overload voltage 400 V"
         }
       },
       "not_copied": []
