@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "tzdm-sel-v") (type "KiCad") (uri "${KIPRJMOD}/../../shared/lib/tzdm-sel-v.kicad_sym") (options "") (descr "Shared library"))
+)

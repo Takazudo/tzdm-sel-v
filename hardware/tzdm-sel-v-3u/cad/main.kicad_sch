@@ -1,0 +1,1232 @@
+(kicad_sch
+  (version 20260306)
+  (generator "tzdm_schgen")
+  (generator_version "10.0")
+  (uuid "c689c865-1534-5e40-802f-bed03821890a")
+  (paper "A2")
+  (title_block (title "Switch, OFFSET and MAIN") (comment 1 "Draft for review. Physical hold, see the verification page."))
+  (lib_symbols
+    (symbol "tzdm-sel-v:C"
+          (pin_numbers
+            (hide yes)
+          )
+          (pin_names
+            (offset 0.254)
+          )
+          (exclude_from_sim no)
+          (in_bom yes)
+          (on_board yes)
+          (in_pos_files yes)
+          (duplicate_pin_numbers_are_jumpers no)
+          (property "Reference" "C"
+            (at 0.635 2.54 0)
+            (show_name no)
+            (do_not_autoplace no)
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+              (justify left)
+            )
+          )
+          (property "Value" "C"
+            (at 0.635 -2.54 0)
+            (show_name no)
+            (do_not_autoplace no)
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+              (justify left)
+            )
+          )
+          (property "Footprint" ""
+            (at 0.9652 -3.81 0)
+            (show_name no)
+            (do_not_autoplace no)
+            (hide yes)
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (property "Datasheet" ""
+            (at 0 0 0)
+            (show_name no)
+            (do_not_autoplace no)
+            (hide yes)
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (property "Description" "Unpolarized capacitor"
+            (at 0 0 0)
+            (show_name no)
+            (do_not_autoplace no)
+            (hide yes)
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (property "ki_keywords" "cap capacitor"
+            (at 0 0 0)
+            (show_name no)
+            (do_not_autoplace no)
+            (hide yes)
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (property "ki_fp_filters" "C_*"
+            (at 0 0 0)
+            (show_name no)
+            (do_not_autoplace no)
+            (hide yes)
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (symbol "C_0_1"
+            (polyline
+              (pts
+                (xy -2.032 0.762) (xy 2.032 0.762)
+              )
+              (stroke
+                (width 0.508)
+                (type default)
+              )
+              (fill
+                (type none)
+              )
+            )
+            (polyline
+              (pts
+                (xy -2.032 -0.762) (xy 2.032 -0.762)
+              )
+              (stroke
+                (width 0.508)
+                (type default)
+              )
+              (fill
+                (type none)
+              )
+            )
+          )
+          (symbol "C_1_1"
+            (pin passive line
+              (at 0 3.81 270)
+              (length 2.794)
+              (name ""
+                (effects
+                  (font
+                    (size 1.27 1.27)
+                  )
+                )
+              )
+              (number "1"
+                (effects
+                  (font
+                    (size 1.27 1.27)
+                  )
+                )
+              )
+            )
+            (pin passive line
+              (at 0 -3.81 90)
+              (length 2.794)
+              (name ""
+                (effects
+                  (font
+                    (size 1.27 1.27)
+                  )
+                )
+              )
+              (number "2"
+                (effects
+                  (font
+                    (size 1.27 1.27)
+                  )
+                )
+              )
+            )
+          )
+          (embedded_fonts no)
+        )
+    (symbol "tzdm-sel-v:OPA2197IDR"
+        (exclude_from_sim no) (in_bom yes) (on_board yes)
+        (property "Reference" "U" (at 0 3.81 0) (effects (font (size 1.27 1.27)) (justify left)))
+        (property "Value" "OPA2197IDR" (at 0 -3.81 0) (effects (font (size 1.27 1.27)) (justify left)))
+        (property "Footprint" "tzdm-sel-v:SOIC-8_3.9x4.9mm_P1.27mm" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+        (property "Datasheet" "https://www.ti.com/lit/ds/symlink/opa2197.pdf" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+        (property "Description" "Dual 36 V precision rail-to-rail input/output op amp, SOIC-8" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+        (property "ki_locked" "" (at 0 0 0) (effects (font (size 1.27 1.27))))
+        (symbol "OPA2197IDR_1_1"
+          (polyline (pts (xy -5.08 5.08) (xy 5.08 0) (xy -5.08 -5.08) (xy -5.08 5.08)) (stroke (width 0.254) (type default)) (fill (type background)))
+          (pin output line (at 7.62 0 180) (length 2.54) (name "" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+          (pin input line (at -7.62 -2.54 0) (length 2.54) (name "-" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+          (pin input line (at -7.62 2.54 0) (length 2.54) (name "+" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+        )
+        (symbol "OPA2197IDR_2_1"
+          (polyline (pts (xy -5.08 5.08) (xy 5.08 0) (xy -5.08 -5.08) (xy -5.08 5.08)) (stroke (width 0.254) (type default)) (fill (type background)))
+          (pin output line (at 7.62 0 180) (length 2.54) (name "" (effects (font (size 1.27 1.27)))) (number "7" (effects (font (size 1.27 1.27)))))
+          (pin input line (at -7.62 -2.54 0) (length 2.54) (name "-" (effects (font (size 1.27 1.27)))) (number "6" (effects (font (size 1.27 1.27)))))
+          (pin input line (at -7.62 2.54 0) (length 2.54) (name "+" (effects (font (size 1.27 1.27)))) (number "5" (effects (font (size 1.27 1.27)))))
+        )
+        (symbol "OPA2197IDR_3_1"
+          (pin power_in line (at -2.54 7.62 270) (length 3.81) (name "V+" (effects (font (size 1.27 1.27)))) (number "8" (effects (font (size 1.27 1.27)))))
+          (pin power_in line (at -2.54 -7.62 90) (length 3.81) (name "V-" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))
+        )
+      )
+    (symbol "tzdm-sel-v:OPA4197IDR"
+          (property "LCSC" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+          (property "Manufacturer" "Texas Instruments" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+          (property "MPN" "OPA4197IDR" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+            (exclude_from_sim no)
+            (in_bom yes)
+            (on_board yes)
+            (in_pos_files yes)
+            (duplicate_pin_numbers_are_jumpers no)
+            (property "Reference" "U"
+              (at 0 3.81 0)
+              (show_name no)
+              (do_not_autoplace no)
+              (effects
+                (font
+                  (size 1.27 1.27)
+                )
+                (justify left)
+              )
+            )
+            (property "Value" "OPA4197IDR"
+              (at 0 -3.81 0)
+              (show_name no)
+              (do_not_autoplace no)
+              (effects
+                (font
+                  (size 1.27 1.27)
+                )
+                (justify left)
+              )
+            )
+            (property "Footprint" "tzdm-sel-v:SOIC-14_3.9x8.7mm_P1.27mm"
+              (at 0 0 0)
+              (show_name no)
+              (do_not_autoplace no)
+              (hide yes)
+              (effects
+                (font
+                  (size 1.27 1.27)
+                )
+              )
+            )
+            (property "Datasheet" "https://www.ti.com/lit/ds/symlink/opa4197.pdf"
+              (at 0 0 0)
+              (show_name no)
+              (do_not_autoplace no)
+              (hide yes)
+              (effects
+                (font
+                  (size 1.27 1.27)
+                )
+              )
+            )
+            (property "Description" "Quad 36V, Precision, Rail-to-Rail Input/Output, Low Offset Voltage, Operational Amplifier, TSSOP-14"
+              (at 0 0 0)
+              (show_name no)
+              (do_not_autoplace no)
+              (hide yes)
+              (effects
+                (font
+                  (size 1.27 1.27)
+                )
+              )
+            )
+            (property "ki_locked" ""
+              (at 0 0 0)
+              (show_name no)
+              (do_not_autoplace no)
+              (effects
+                (font
+                  (size 1.27 1.27)
+                )
+              )
+            )
+            (property "ki_keywords" "quad opamp rtor"
+              (at 0 0 0)
+              (show_name no)
+              (do_not_autoplace no)
+              (hide yes)
+              (effects
+                (font
+                  (size 1.27 1.27)
+                )
+              )
+            )
+            (property "ki_fp_filters" "TSSOP*4.4x5mm*P0.65mm*"
+              (at 0 0 0)
+              (show_name no)
+              (do_not_autoplace no)
+              (hide yes)
+              (effects
+                (font
+                  (size 1.27 1.27)
+                )
+              )
+            )
+            (symbol "OPA4197IDR_1_1"
+              (polyline
+                (pts
+                  (xy -5.08 5.08) (xy 5.08 0) (xy -5.08 -5.08) (xy -5.08 5.08)
+                )
+                (stroke
+                  (width 0.254)
+                  (type default)
+                )
+                (fill
+                  (type background)
+                )
+              )
+              (pin output line
+                (at 7.62 0 180)
+                (length 2.54)
+                (name ""
+                  (effects
+                    (font
+                      (size 1.27 1.27)
+                    )
+                  )
+                )
+                (number "1"
+                  (effects
+                    (font
+                      (size 1.27 1.27)
+                    )
+                  )
+                )
+              )
+              (pin input line
+                (at -7.62 -2.54 0)
+                (length 2.54)
+                (name "-"
+                  (effects
+                    (font
+                      (size 1.27 1.27)
+                    )
+                  )
+                )
+                (number "2"
+                  (effects
+                    (font
+                      (size 1.27 1.27)
+                    )
+                  )
+                )
+              )
+              (pin input line
+                (at -7.62 2.54 0)
+                (length 2.54)
+                (name "+"
+                  (effects
+                    (font
+                      (size 1.27 1.27)
+                    )
+                  )
+                )
+                (number "3"
+                  (effects
+                    (font
+                      (size 1.27 1.27)
+                    )
+                  )
+                )
+              )
+            )
+            (symbol "OPA4197IDR_2_1"
+              (polyline
+                (pts
+                  (xy -5.08 5.08) (xy 5.08 0) (xy -5.08 -5.08) (xy -5.08 5.08)
+                )
+                (stroke
+                  (width 0.254)
+                  (type default)
+                )
+                (fill
+                  (type background)
+                )
+              )
+              (pin input line
+                (at -7.62 2.54 0)
+                (length 2.54)
+                (name "+"
+                  (effects
+                    (font
+                      (size 1.27 1.27)
+                    )
+                  )
+                )
+                (number "5"
+                  (effects
+                    (font
+                      (size 1.27 1.27)
+                    )
+                  )
+                )
+              )
+              (pin input line
+                (at -7.62 -2.54 0)
+                (length 2.54)
+                (name "-"
+                  (effects
+                    (font
+                      (size 1.27 1.27)
+                    )
+                  )
+                )
+                (number "6"
+                  (effects
+                    (font
+                      (size 1.27 1.27)
+                    )
+                  )
+                )
+              )
+              (pin output line
+                (at 7.62 0 180)
+                (length 2.54)
+                (name ""
+                  (effects
+                    (font
+                      (size 1.27 1.27)
+                    )
+                  )
+                )
+                (number "7"
+                  (effects
+                    (font
+                      (size 1.27 1.27)
+                    )
+                  )
+                )
+              )
+            )
+            (symbol "OPA4197IDR_3_1"
+              (polyline
+                (pts
+                  (xy -5.08 5.08) (xy 5.08 0) (xy -5.08 -5.08) (xy -5.08 5.08)
+                )
+                (stroke
+                  (width 0.254)
+                  (type default)
+                )
+                (fill
+                  (type background)
+                )
+              )
+              (pin output line
+                (at 7.62 0 180)
+                (length 2.54)
+                (name ""
+                  (effects
+                    (font
+                      (size 1.27 1.27)
+                    )
+                  )
+                )
+                (number "8"
+                  (effects
+                    (font
+                      (size 1.27 1.27)
+                    )
+                  )
+                )
+              )
+              (pin input line
+                (at -7.62 -2.54 0)
+                (length 2.54)
+                (name "-"
+                  (effects
+                    (font
+                      (size 1.27 1.27)
+                    )
+                  )
+                )
+                (number "9"
+                  (effects
+                    (font
+                      (size 1.27 1.27)
+                    )
+                  )
+                )
+              )
+              (pin input line
+                (at -7.62 2.54 0)
+                (length 2.54)
+                (name "+"
+                  (effects
+                    (font
+                      (size 1.27 1.27)
+                    )
+                  )
+                )
+                (number "10"
+                  (effects
+                    (font
+                      (size 1.27 1.27)
+                    )
+                  )
+                )
+              )
+            )
+            (symbol "OPA4197IDR_4_1"
+              (polyline
+                (pts
+                  (xy -5.08 5.08) (xy 5.08 0) (xy -5.08 -5.08) (xy -5.08 5.08)
+                )
+                (stroke
+                  (width 0.254)
+                  (type default)
+                )
+                (fill
+                  (type background)
+                )
+              )
+              (pin input line
+                (at -7.62 2.54 0)
+                (length 2.54)
+                (name "+"
+                  (effects
+                    (font
+                      (size 1.27 1.27)
+                    )
+                  )
+                )
+                (number "12"
+                  (effects
+                    (font
+                      (size 1.27 1.27)
+                    )
+                  )
+                )
+              )
+              (pin input line
+                (at -7.62 -2.54 0)
+                (length 2.54)
+                (name "-"
+                  (effects
+                    (font
+                      (size 1.27 1.27)
+                    )
+                  )
+                )
+                (number "13"
+                  (effects
+                    (font
+                      (size 1.27 1.27)
+                    )
+                  )
+                )
+              )
+              (pin output line
+                (at 7.62 0 180)
+                (length 2.54)
+                (name ""
+                  (effects
+                    (font
+                      (size 1.27 1.27)
+                    )
+                  )
+                )
+                (number "14"
+                  (effects
+                    (font
+                      (size 1.27 1.27)
+                    )
+                  )
+                )
+              )
+            )
+            (symbol "OPA4197IDR_5_1"
+              (pin power_in line
+                (at -2.54 7.62 270)
+                (length 3.81)
+                (name "V+"
+                  (effects
+                    (font
+                      (size 1.27 1.27)
+                    )
+                  )
+                )
+                (number "4"
+                  (effects
+                    (font
+                      (size 1.27 1.27)
+                    )
+                  )
+                )
+              )
+              (pin power_in line
+                (at -2.54 -7.62 90)
+                (length 3.81)
+                (name "V-"
+                  (effects
+                    (font
+                      (size 1.27 1.27)
+                    )
+                  )
+                )
+                (number "11"
+                  (effects
+                    (font
+                      (size 1.27 1.27)
+                    )
+                  )
+                )
+              )
+            )
+            (embedded_fonts no)
+          )
+    (symbol "tzdm-sel-v:PJ301CM"
+          (pin_names (offset 0.508)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+          (property "Reference" "J" (at 0 5.08 0) (effects (font (size 1.27 1.27))))
+          (property "Value" "PJ301CM" (at 0 -5.08 0) (effects (font (size 1.27 1.27))))
+          (property "Footprint" "tzdm-sel-v:Jack_3.5mm_HOAUC_PJ301CM" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+          (property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/87212fd51f06827f30b6071624af04f9.pdf?productCode=C56407603" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+          (property "MPN" "HYCW-PJ301CM-146B" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+          (property "Manufacturer" "HOAUC" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+          (property "LCSC" "C56407603" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+          (symbol "PJ301CM_0_1"
+           (rectangle (start -2.54 3.81) (end 2.54 -3.81) (stroke (width 0.254) (type default)) (fill (type background)))
+           (pin passive line (at 5.08 2.54 180) (length 2.54) (name "Tip" (effects (font (size 1.27 1.27)))) (number "T" (effects (font (size 1.27 1.27)))))
+           (pin passive line (at -5.08 0 0) (length 2.54) (name "Sleeve" (effects (font (size 1.27 1.27)))) (number "S" (effects (font (size 1.27 1.27)))))
+           (pin passive line (at 5.08 -2.54 180) (length 2.54) (name "Tip-normal" (effects (font (size 1.27 1.27)))) (number "TN" (effects (font (size 1.27 1.27)))))
+          )
+         )
+    (symbol "tzdm-sel-v:R"
+          (pin_numbers
+            (hide yes)
+          )
+          (pin_names
+            (offset 0)
+          )
+          (exclude_from_sim no)
+          (in_bom yes)
+          (on_board yes)
+          (in_pos_files yes)
+          (duplicate_pin_numbers_are_jumpers no)
+          (property "Reference" "R"
+            (at 2.032 0 90)
+            (show_name no)
+            (do_not_autoplace no)
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (property "Value" "R"
+            (at 0 0 90)
+            (show_name no)
+            (do_not_autoplace no)
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (property "Footprint" ""
+            (at -1.778 0 90)
+            (show_name no)
+            (do_not_autoplace no)
+            (hide yes)
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (property "Datasheet" ""
+            (at 0 0 0)
+            (show_name no)
+            (do_not_autoplace no)
+            (hide yes)
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (property "Description" "Resistor"
+            (at 0 0 0)
+            (show_name no)
+            (do_not_autoplace no)
+            (hide yes)
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (property "ki_keywords" "R res resistor"
+            (at 0 0 0)
+            (show_name no)
+            (do_not_autoplace no)
+            (hide yes)
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (property "ki_fp_filters" "R_*"
+            (at 0 0 0)
+            (show_name no)
+            (do_not_autoplace no)
+            (hide yes)
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (symbol "R_0_1"
+            (rectangle
+              (start -1.016 -2.54)
+              (end 1.016 2.54)
+              (stroke
+                (width 0.254)
+                (type default)
+              )
+              (fill
+                (type none)
+              )
+            )
+          )
+          (symbol "R_1_1"
+            (pin passive line
+              (at 0 3.81 270)
+              (length 1.27)
+              (name ""
+                (effects
+                  (font
+                    (size 1.27 1.27)
+                  )
+                )
+              )
+              (number "1"
+                (effects
+                  (font
+                    (size 1.27 1.27)
+                  )
+                )
+              )
+            )
+            (pin passive line
+              (at 0 -3.81 90)
+              (length 1.27)
+              (name ""
+                (effects
+                  (font
+                    (size 1.27 1.27)
+                  )
+                )
+              )
+              (number "2"
+                (effects
+                  (font
+                    (size 1.27 1.27)
+                  )
+                )
+              )
+            )
+          )
+          (embedded_fonts no)
+        )
+    (symbol "tzdm-sel-v:RV09AF"
+        (exclude_from_sim no) (in_bom yes) (on_board yes)
+        (property "Reference" "U" (at 0 0 0) (effects (font (size 1.27 1.27))))
+        (property "Value" "RV09AF" (at 0 0 0) (effects (font (size 1.27 1.27))))
+        (property "Footprint" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+        (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+        (property "Description" "9 mm potentiometer, 25 mm shaft with a white line" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+        (symbol "RV09AF_1_1"
+          (rectangle (start -12.7 5.08) (end 12.7 -5.08) (stroke (width 0.254) (type default)) (fill (type background)))
+          (pin passive line (at -15.24 2.54 0) (length 2.54) (name "CCW" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+          (pin passive line (at -15.24 0 0) (length 2.54) (name "WIPER" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+          (pin passive line (at -15.24 -2.54 0) (length 2.54) (name "CW" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+          (pin passive line (at 15.24 0 180) (length 2.54) (name "MOUNT" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))
+          (pin passive line (at 15.24 2.54 180) (length 2.54) (name "MOUNT" (effects (font (size 1.27 1.27)))) (number "5" (effects (font (size 1.27 1.27)))))
+        )
+      )
+    (symbol "tzdm-sel-v:Toggle_SPDT"
+        (pin_names (offset 0.508)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+        (property "Reference" "SW" (at 0 5.08 0) (effects (font (size 1.27 1.27))))
+        (property "Value" "2MS3T1B1M1QES-5" (at 0 -5.08 0) (effects (font (size 1.27 1.27))))
+        (property "Footprint" "tzdm-sel-v:Toggle_Dailywell_2MS_T1B1M1" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+        (property "Datasheet" "https://www.thonk.co.uk/wp-content/uploads/2017/05/DW2-SPDT-ON-OFF-ON-2MS3T1B1M2QES.pdf" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+        (property "MPN" "2MS3T1B1M1QES-5" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+        (property "Manufacturer" "Dailywell" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+        (property "LCSC" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+        (symbol "Toggle_SPDT_0_1"
+         (rectangle (start -2.54 3.81) (end 2.54 -3.81) (stroke (width 0.254) (type default)) (fill (type background)))
+         (pin passive line (at -5.08 2.54 0) (length 2.54) (name "Left" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+         (pin passive line (at 0 -6.35 90) (length 2.54) (name "Common" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+         (pin passive line (at 5.08 2.54 180) (length 2.54) (name "Right" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+        )
+       )
+  )
+  (symbol (lib_id "tzdm-sel-v:Toggle_SPDT") (at 38.1 43.18 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "c51efc63-7d46-5924-a6ed-e0bebc5f8788")
+    (property "Reference" "SW1" (at 40.64 35.56 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "on-off-on" (at 40.64 54.61 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "tzdm-sel-v:Toggle_Dailywell_2MS_T1B1M1" (at 38.1 43.18 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Datasheet" "" (at 38.1 43.18 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "MPN" "2MS3T1B1M1QES-5" (at 38.1 43.18 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Manufacturer" "Dailywell" (at 38.1 43.18 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "LCSC" "C908281" (at 38.1 43.18 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Role" "channel for MAIN" (at 38.1 43.18 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (pin "3" (uuid "2d828f3a-4f18-5f40-98b0-c6f660674387"))
+    (pin "2" (uuid "00a58c92-5520-5975-b2eb-1dc4c0da47bc"))
+    (pin "1" (uuid "e3da54aa-1990-5278-8357-18b1e6265b54"))
+    (instances (project "tzdm-sel-v-3u" (path "/eb3908bb-cac3-5c58-80de-27e2f66d1428/7962c66b-0f00-5703-9ec2-e79cbc0f83b9" (reference "SW1") (unit 1))))
+  )
+  (global_label "V3" (shape passive) (at 33.02 40.64 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "38c16b86-ede9-560a-9b14-0699324fe452"))
+  (label "COM" (at 38.1 49.53 270) (effects (font (size 1.27 1.27)) (justify right)) (uuid "7118927e-284a-5806-9c58-f3110cc5c62f"))
+  (global_label "V1" (shape passive) (at 43.18 40.64 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "dc31cf6c-baf6-5c57-82e4-adb905fe8bb4"))
+  (symbol (lib_id "tzdm-sel-v:R") (at 93.98 43.18 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "0b5f2a67-9f11-5992-83b7-e93deb628f70")
+    (property "Reference" "R401" (at 96.52 34.29 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "4.7k 1%" (at 96.52 52.07 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "tzdm-sel-v:R_0603_1608Metric" (at 93.98 43.18 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Datasheet" "" (at 93.98 43.18 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "MPN" "RC0603FR-074K7L" (at 93.98 43.18 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Manufacturer" "YAGEO" (at 93.98 43.18 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "LCSC" "C99782" (at 93.98 43.18 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Role" "middle position of the toggle" (at 93.98 43.18 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (pin "1" (uuid "32654c0c-bf53-5693-8de2-2c56dbada185"))
+    (pin "2" (uuid "0becd9f4-6bca-5573-af7b-212f7e954f1d"))
+    (instances (project "tzdm-sel-v-3u" (path "/eb3908bb-cac3-5c58-80de-27e2f66d1428/7962c66b-0f00-5703-9ec2-e79cbc0f83b9" (reference "R401") (unit 1))))
+  )
+  (global_label "V2" (shape passive) (at 93.98 39.37 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "e526e16a-2baf-5875-a677-07e0fd96377b"))
+  (label "COM" (at 93.98 46.99 270) (effects (font (size 1.27 1.27)) (justify right)) (uuid "ff421bea-59d6-503e-8d54-7d6357514a04"))
+  (symbol (lib_id "tzdm-sel-v:OPA2197IDR") (at 149.86 43.18 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "08f7f247-f66e-5d8c-aba5-1e80f2a268be")
+    (property "Reference" "U4" (at 152.4 35.56 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "OPA2197IDR" (at 152.4 50.8 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "tzdm-sel-v:SOIC-8_3.9x4.9mm_P1.27mm" (at 149.86 43.18 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Datasheet" "" (at 149.86 43.18 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "MPN" "OPA2197IDR" (at 149.86 43.18 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Manufacturer" "Texas Instruments" (at 149.86 43.18 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "LCSC" "C139363" (at 149.86 43.18 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Role" "follower of the common contact" (at 149.86 43.18 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (pin "1" (uuid "b61ad8c2-4a80-53f3-974e-5f303b85502e"))
+    (pin "2" (uuid "c89da8d8-84ea-5794-8ec9-75d6d1d18304"))
+    (pin "3" (uuid "3cd3798f-a686-555a-9b49-ffed9393424e"))
+    (instances (project "tzdm-sel-v-3u" (path "/eb3908bb-cac3-5c58-80de-27e2f66d1428/7962c66b-0f00-5703-9ec2-e79cbc0f83b9" (reference "U4") (unit 1))))
+  )
+  (label "BUF" (at 157.48 43.18 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "e26937b2-3578-5634-a686-b49ee2a290f0"))
+  (label "BUF" (at 142.24 45.72 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "ea75f6f9-c100-5561-b2c3-01e5cff184ff"))
+  (label "COM" (at 142.24 40.64 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "8395c40d-d4c1-55bf-9a3b-1e52f89eb1dd"))
+  (symbol (lib_id "tzdm-sel-v:PJ301CM") (at 205.74 43.18 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "580bb49b-50b3-5005-80aa-e19f602bf362")
+    (property "Reference" "J8" (at 208.28 35.56 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "PJ301CM" (at 208.28 50.8 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "tzdm-sel-v:Jack_3.5mm_HOAUC_PJ301CM" (at 205.74 43.18 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Datasheet" "" (at 205.74 43.18 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "MPN" "HYCW-PJ301CM-146B" (at 205.74 43.18 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Manufacturer" "HOAUC" (at 205.74 43.18 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "LCSC" "C56407603" (at 205.74 43.18 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Role" "OFFSET" (at 205.74 43.18 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (pin "T" (uuid "e21c614e-7098-56cc-b272-640fe7371a1a"))
+    (pin "S" (uuid "81fca1e6-7d02-5e99-8e28-851670b60f15"))
+    (pin "TN" (uuid "3412556c-b91f-58e1-a738-5f3d2aa2af5a"))
+    (instances (project "tzdm-sel-v-3u" (path "/eb3908bb-cac3-5c58-80de-27e2f66d1428/7962c66b-0f00-5703-9ec2-e79cbc0f83b9" (reference "J8") (unit 1))))
+  )
+  (label "OFFSET" (at 210.82 40.64 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "39169ffd-8bce-5e34-87d9-e519ee61769b"))
+  (global_label "GND" (shape passive) (at 200.66 43.18 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "ed732416-da40-50e3-8b89-a4b4aeb650ec"))
+  (global_label "GND" (shape passive) (at 210.82 45.72 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "911cd250-0f99-51c5-b056-b752dd655d38"))
+  (symbol (lib_id "tzdm-sel-v:RV09AF") (at 261.62 43.18 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "6c30668e-39ee-5386-86ea-d77f7f0c2dd4")
+    (property "Reference" "RV7" (at 264.16 35.56 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "100k linear, centre click" (at 264.16 50.8 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "tzdm-sel-v:Potentiometer_Alpha_RV09AF-40" (at 261.62 43.18 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Datasheet" "" (at 261.62 43.18 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "MPN" "RV09AF-40-25K-B100K-0C85" (at 261.62 43.18 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Manufacturer" "Alpha" (at 261.62 43.18 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "LCSC" "" (at 261.62 43.18 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Role" "ATTEN OFFSET" (at 261.62 43.18 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (pin "1" (uuid "1e492163-c84e-5636-aabf-44f30fd3f93e"))
+    (pin "2" (uuid "8d295990-324d-5ac6-a6b6-4bc78703f8ad"))
+    (pin "3" (uuid "fcd962c1-1ef1-53d8-8a21-80bf9b596c51"))
+    (pin "4" (uuid "091197a8-b54a-5db3-8fab-5c215d272298"))
+    (pin "5" (uuid "b465c4ef-68f5-5316-96bf-015915fa2750"))
+    (instances (project "tzdm-sel-v-3u" (path "/eb3908bb-cac3-5c58-80de-27e2f66d1428/7962c66b-0f00-5703-9ec2-e79cbc0f83b9" (reference "RV7") (unit 1))))
+  )
+  (global_label "GND" (shape passive) (at 246.38 40.64 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "b7a705c1-b6c6-5310-b22b-ec424717f9a8"))
+  (label "WO" (at 246.38 43.18 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "7e06ee70-57ca-5011-ad4f-677ca34c98d5"))
+  (label "OFFSET" (at 246.38 45.72 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "b64a01e0-a3a0-566c-92a8-d0efd09f6d0e"))
+  (global_label "GND" (shape passive) (at 276.86 43.18 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "8e3a0db8-5752-5b3f-b86e-5f59a8b94c4f"))
+  (global_label "GND" (shape passive) (at 276.86 40.64 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "01d300df-834b-58cd-9f58-32515c995f00"))
+  (symbol (lib_id "tzdm-sel-v:R") (at 317.5 43.18 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "5ff30773-77a5-5f10-94ba-d3607791361a")
+    (property "Reference" "R402" (at 320.04 34.29 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "100k 0.1%" (at 320.04 52.07 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "tzdm-sel-v:R_0603_1608Metric" (at 317.5 43.18 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Datasheet" "" (at 317.5 43.18 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "MPN" "RT0603BRD07100KL" (at 317.5 43.18 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Manufacturer" "YAGEO" (at 317.5 43.18 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "LCSC" "C122538" (at 317.5 43.18 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Role" "ATTEN OFFSET input" (at 317.5 43.18 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (pin "1" (uuid "de43ba83-aacb-59b5-8f40-7c9b676befd4"))
+    (pin "2" (uuid "14d9e287-09c2-53ef-aa46-3a94666bcf5f"))
+    (instances (project "tzdm-sel-v-3u" (path "/eb3908bb-cac3-5c58-80de-27e2f66d1428/7962c66b-0f00-5703-9ec2-e79cbc0f83b9" (reference "R402") (unit 1))))
+  )
+  (label "OFFSET" (at 317.5 39.37 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "84c04b6e-fa53-5c9f-a111-c8f703b8e213"))
+  (label "AO_FB" (at 317.5 46.99 270) (effects (font (size 1.27 1.27)) (justify right)) (uuid "5134b47f-acfe-5d8b-a6b9-fe914392d2f3"))
+  (symbol (lib_id "tzdm-sel-v:C") (at 373.38 43.18 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "cbebd369-2bcf-54a1-9a24-f6480076e77d")
+    (property "Reference" "C401" (at 375.92 34.29 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "22p 50V C0G" (at 375.92 52.07 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "tzdm-sel-v:C_0603_1608Metric" (at 373.38 43.18 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Datasheet" "" (at 373.38 43.18 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "MPN" "CC0603JRNPO9BN220" (at 373.38 43.18 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Manufacturer" "YAGEO" (at 373.38 43.18 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "LCSC" "C105620" (at 373.38 43.18 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Role" "ATTEN OFFSET: cancels audio with the knob in the middle" (at 373.38 43.18 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (pin "1" (uuid "b0fa605d-9161-5ac5-8151-5d0e6e69b299"))
+    (pin "2" (uuid "a9d3995c-f0b3-59d3-ad0d-4f5bc30aced3"))
+    (instances (project "tzdm-sel-v-3u" (path "/eb3908bb-cac3-5c58-80de-27e2f66d1428/7962c66b-0f00-5703-9ec2-e79cbc0f83b9" (reference "C401") (unit 1))))
+  )
+  (label "OFFSET" (at 373.38 39.37 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "5b66370e-1b3c-55d2-8965-8c98bb3d64d7"))
+  (label "AO_FB" (at 373.38 46.99 270) (effects (font (size 1.27 1.27)) (justify right)) (uuid "b45881b8-09cd-5da1-b557-b912babb8dbf"))
+  (symbol (lib_id "tzdm-sel-v:R") (at 429.26 43.18 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "af0fcc5a-b6e6-5f99-8a2a-be610cfacce6")
+    (property "Reference" "R403" (at 431.8 34.29 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "100k 0.1%" (at 431.8 52.07 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "tzdm-sel-v:R_0603_1608Metric" (at 429.26 43.18 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Datasheet" "" (at 429.26 43.18 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "MPN" "RT0603BRD07100KL" (at 429.26 43.18 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Manufacturer" "YAGEO" (at 429.26 43.18 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "LCSC" "C122538" (at 429.26 43.18 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Role" "ATTEN OFFSET feedback" (at 429.26 43.18 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (pin "1" (uuid "d429c1c1-c318-5e75-9242-b356abbc14f4"))
+    (pin "2" (uuid "1460a7a3-8742-59ea-ae78-b390320e9f42"))
+    (instances (project "tzdm-sel-v-3u" (path "/eb3908bb-cac3-5c58-80de-27e2f66d1428/7962c66b-0f00-5703-9ec2-e79cbc0f83b9" (reference "R403") (unit 1))))
+  )
+  (label "AO" (at 429.26 39.37 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "21468889-945e-5d37-888e-cde0c536123a"))
+  (label "AO_FB" (at 429.26 46.99 270) (effects (font (size 1.27 1.27)) (justify right)) (uuid "dd3304cd-d240-51f5-86a8-965b4b06dc1d"))
+  (symbol (lib_id "tzdm-sel-v:C") (at 485.14 43.18 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "f71aad38-c325-5188-9985-3113c70356b0")
+    (property "Reference" "C402" (at 487.68 34.29 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "22p 50V C0G" (at 487.68 52.07 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "tzdm-sel-v:C_0603_1608Metric" (at 485.14 43.18 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Datasheet" "" (at 485.14 43.18 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "MPN" "CC0603JRNPO9BN220" (at 485.14 43.18 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Manufacturer" "YAGEO" (at 485.14 43.18 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "LCSC" "C105620" (at 485.14 43.18 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Role" "ATTEN OFFSET compensation" (at 485.14 43.18 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (pin "1" (uuid "134d0c71-2876-5844-84c0-a5e2e3961fe5"))
+    (pin "2" (uuid "44a76b1c-d4b6-5fbc-a9c0-7699fa80e77d"))
+    (instances (project "tzdm-sel-v-3u" (path "/eb3908bb-cac3-5c58-80de-27e2f66d1428/7962c66b-0f00-5703-9ec2-e79cbc0f83b9" (reference "C402") (unit 1))))
+  )
+  (label "AO" (at 485.14 39.37 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "94a3ae9f-0948-5080-86cb-e584d1678b2a"))
+  (label "AO_FB" (at 485.14 46.99 270) (effects (font (size 1.27 1.27)) (justify right)) (uuid "20f7f2de-2022-5929-9870-416311c1b401"))
+  (symbol (lib_id "tzdm-sel-v:R") (at 541.02 43.18 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "cb79ea7b-e86b-5951-8f38-d826b1f7e79f")
+    (property "Reference" "R404" (at 543.56 34.29 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "10k 1%" (at 543.56 52.07 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "tzdm-sel-v:R_0603_1608Metric" (at 541.02 43.18 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Datasheet" "" (at 541.02 43.18 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "MPN" "RC0603FR-0710KL" (at 541.02 43.18 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Manufacturer" "YAGEO" (at 541.02 43.18 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "LCSC" "C98220" (at 541.02 43.18 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Role" "ATTEN OFFSET input protection" (at 541.02 43.18 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (pin "1" (uuid "98f9d1af-b37e-54e2-9c7c-c53e429e25cf"))
+    (pin "2" (uuid "8e3dd3b5-9ac7-5742-9681-29cd2eb8744b"))
+    (instances (project "tzdm-sel-v-3u" (path "/eb3908bb-cac3-5c58-80de-27e2f66d1428/7962c66b-0f00-5703-9ec2-e79cbc0f83b9" (reference "R404") (unit 1))))
+  )
+  (label "WO" (at 541.02 39.37 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "28637329-970a-5505-84ad-cc6a1fbf7b21"))
+  (label "AO_P" (at 541.02 46.99 270) (effects (font (size 1.27 1.27)) (justify right)) (uuid "ce6d0fab-62e2-5f7a-83f7-1db0d626432d"))
+  (symbol (lib_id "tzdm-sel-v:OPA4197IDR") (at 38.1 93.98 0) (unit 4)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "492ffc47-55d8-5ff3-afd5-c8df50c6cf43")
+    (property "Reference" "U2" (at 40.64 86.36 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "OPA4197IDR" (at 40.64 101.6 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "tzdm-sel-v:SOIC-14_3.9x8.7mm_P1.27mm" (at 38.1 93.98 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Datasheet" "" (at 38.1 93.98 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "MPN" "OPA4197IDR" (at 38.1 93.98 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Manufacturer" "Texas Instruments" (at 38.1 93.98 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "LCSC" "C2058532" (at 38.1 93.98 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Role" "ATTEN OFFSET" (at 38.1 93.98 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (pin "12" (uuid "e4b7f0a7-2614-5d1f-adc2-fb6704cbb5b2"))
+    (pin "13" (uuid "7089294b-e934-5a96-8650-ff4462ca783f"))
+    (pin "14" (uuid "e70a05e4-5991-5c19-9e33-4df839c158bb"))
+    (instances (project "tzdm-sel-v-3u" (path "/eb3908bb-cac3-5c58-80de-27e2f66d1428/7962c66b-0f00-5703-9ec2-e79cbc0f83b9" (reference "U2") (unit 4))))
+  )
+  (label "AO_P" (at 30.48 91.44 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "8c247ad7-e739-548e-922f-5c313e3eb8a2"))
+  (label "AO_FB" (at 30.48 96.52 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "5188f08f-3822-5f52-937f-81f0cece95e3"))
+  (label "AO" (at 45.72 93.98 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "370ead12-66e1-5266-a5fe-6386d03bdeb5"))
+  (symbol (lib_id "tzdm-sel-v:R") (at 93.98 93.98 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "67ebe8bd-6848-5c31-8a71-0ac8efa7c59a")
+    (property "Reference" "R405" (at 96.52 85.09 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "10k 0.1%" (at 96.52 102.87 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "tzdm-sel-v:R_0603_1608Metric" (at 93.98 93.98 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Datasheet" "" (at 93.98 93.98 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "MPN" "RT0603BRD0710KL" (at 93.98 93.98 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Manufacturer" "YAGEO" (at 93.98 93.98 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "LCSC" "C95204" (at 93.98 93.98 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Role" "MAIN sum: chosen channel" (at 93.98 93.98 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (pin "1" (uuid "7b5f6ed8-13cd-54f5-9752-d31db95d59bc"))
+    (pin "2" (uuid "c123a0ab-bc69-52ed-8f6f-a2466bc069fb"))
+    (instances (project "tzdm-sel-v-3u" (path "/eb3908bb-cac3-5c58-80de-27e2f66d1428/7962c66b-0f00-5703-9ec2-e79cbc0f83b9" (reference "R405") (unit 1))))
+  )
+  (label "BUF" (at 93.98 90.17 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "b428e8e2-03e0-5fe6-a480-c0337dd6ce50"))
+  (label "MIX_P" (at 93.98 97.79 270) (effects (font (size 1.27 1.27)) (justify right)) (uuid "7c2cd122-ab3c-5bb8-bad7-7b8a71dafbab"))
+  (symbol (lib_id "tzdm-sel-v:R") (at 149.86 93.98 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "04aac4ae-7629-5f8c-be79-4b69e778965f")
+    (property "Reference" "R406" (at 152.4 85.09 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "10k 0.1%" (at 152.4 102.87 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "tzdm-sel-v:R_0603_1608Metric" (at 149.86 93.98 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Datasheet" "" (at 149.86 93.98 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "MPN" "RT0603BRD0710KL" (at 149.86 93.98 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Manufacturer" "YAGEO" (at 149.86 93.98 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "LCSC" "C95204" (at 149.86 93.98 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Role" "MAIN sum: OFFSET" (at 149.86 93.98 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (pin "1" (uuid "c8950d27-f0a4-54ae-843d-7871050e9892"))
+    (pin "2" (uuid "70abd89e-5b62-563e-a75f-932f9fbe08b0"))
+    (instances (project "tzdm-sel-v-3u" (path "/eb3908bb-cac3-5c58-80de-27e2f66d1428/7962c66b-0f00-5703-9ec2-e79cbc0f83b9" (reference "R406") (unit 1))))
+  )
+  (label "AO" (at 149.86 90.17 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "81adb462-540a-50ea-914f-4367af77bc65"))
+  (label "MIX_P" (at 149.86 97.79 270) (effects (font (size 1.27 1.27)) (justify right)) (uuid "7aaae218-c6b1-5855-b0cb-995e629ef464"))
+  (symbol (lib_id "tzdm-sel-v:R") (at 205.74 93.98 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "3b971b74-83c6-5a14-b4c8-7cc8c6d6b280")
+    (property "Reference" "R407" (at 208.28 85.09 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "10k 0.1%" (at 208.28 102.87 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "tzdm-sel-v:R_0603_1608Metric" (at 205.74 93.98 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Datasheet" "" (at 205.74 93.98 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "MPN" "RT0603BRD0710KL" (at 205.74 93.98 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Manufacturer" "YAGEO" (at 205.74 93.98 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "LCSC" "C95204" (at 205.74 93.98 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Role" "MAIN sum: gain 2" (at 205.74 93.98 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (pin "1" (uuid "b2d89e1e-1292-582d-996a-0c2e7f66cc93"))
+    (pin "2" (uuid "4517bb5b-78d6-531b-a3f0-fa875bcfecd6"))
+    (instances (project "tzdm-sel-v-3u" (path "/eb3908bb-cac3-5c58-80de-27e2f66d1428/7962c66b-0f00-5703-9ec2-e79cbc0f83b9" (reference "R407") (unit 1))))
+  )
+  (label "MIX_FB" (at 205.74 90.17 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "5e02a963-a3cf-5302-b4b5-bdc9b878a3c0"))
+  (global_label "GND" (shape passive) (at 205.74 97.79 270) (effects (font (size 1.27 1.27)) (justify right)) (uuid "7030bcd8-dcde-522b-9f70-eca2f54077f4"))
+  (symbol (lib_id "tzdm-sel-v:R") (at 261.62 93.98 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "4cec3bfe-a0b3-55b6-b6b6-4b563ea697e3")
+    (property "Reference" "R408" (at 264.16 85.09 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "10k 0.1%" (at 264.16 102.87 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "tzdm-sel-v:R_0603_1608Metric" (at 261.62 93.98 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Datasheet" "" (at 261.62 93.98 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "MPN" "RT0603BRD0710KL" (at 261.62 93.98 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Manufacturer" "YAGEO" (at 261.62 93.98 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "LCSC" "C95204" (at 261.62 93.98 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Role" "MAIN sum: gain 2" (at 261.62 93.98 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (pin "1" (uuid "f608a017-6c6d-5408-b017-8028d14b006f"))
+    (pin "2" (uuid "81a3a885-b21a-5fbb-9dde-8a7b77f73cc2"))
+    (instances (project "tzdm-sel-v-3u" (path "/eb3908bb-cac3-5c58-80de-27e2f66d1428/7962c66b-0f00-5703-9ec2-e79cbc0f83b9" (reference "R408") (unit 1))))
+  )
+  (label "MIX" (at 261.62 90.17 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "52379e90-a8ff-5fb8-8f7a-4d690d9320c8"))
+  (label "MIX_FB" (at 261.62 97.79 270) (effects (font (size 1.27 1.27)) (justify right)) (uuid "fbb2d414-ee8e-510f-9cab-3bcfd8c6a0a9"))
+  (symbol (lib_id "tzdm-sel-v:C") (at 317.5 93.98 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "ae66534a-348e-51c9-a838-f68cca98e0b9")
+    (property "Reference" "C403" (at 320.04 85.09 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "22p 50V C0G" (at 320.04 102.87 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "tzdm-sel-v:C_0603_1608Metric" (at 317.5 93.98 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Datasheet" "" (at 317.5 93.98 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "MPN" "CC0603JRNPO9BN220" (at 317.5 93.98 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Manufacturer" "YAGEO" (at 317.5 93.98 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "LCSC" "C105620" (at 317.5 93.98 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Role" "MAIN sum compensation" (at 317.5 93.98 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (pin "1" (uuid "a50ca411-0073-5571-b9fe-89f466f1de7d"))
+    (pin "2" (uuid "db44677d-8e61-5ee1-854c-9b4721010a54"))
+    (instances (project "tzdm-sel-v-3u" (path "/eb3908bb-cac3-5c58-80de-27e2f66d1428/7962c66b-0f00-5703-9ec2-e79cbc0f83b9" (reference "C403") (unit 1))))
+  )
+  (label "MIX" (at 317.5 90.17 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "d5b8be10-4095-5c0c-8262-da7edde0602c"))
+  (label "MIX_FB" (at 317.5 97.79 270) (effects (font (size 1.27 1.27)) (justify right)) (uuid "27d2e372-ef92-5ae7-843b-c9294e56e93f"))
+  (symbol (lib_id "tzdm-sel-v:OPA2197IDR") (at 373.38 93.98 0) (unit 2)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "4b00fd1f-3520-5c0c-aa3b-d0bb88bb0009")
+    (property "Reference" "U4" (at 375.92 86.36 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "OPA2197IDR" (at 375.92 101.6 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "tzdm-sel-v:SOIC-8_3.9x4.9mm_P1.27mm" (at 373.38 93.98 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Datasheet" "" (at 373.38 93.98 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "MPN" "OPA2197IDR" (at 373.38 93.98 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Manufacturer" "Texas Instruments" (at 373.38 93.98 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "LCSC" "C139363" (at 373.38 93.98 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Role" "MAIN sum, does not invert" (at 373.38 93.98 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (pin "7" (uuid "5883780c-a14e-557c-8f8b-0eb4ba3b1455"))
+    (pin "6" (uuid "3707d783-3f5d-5218-9ddb-96fefe7b0b20"))
+    (pin "5" (uuid "585835ad-9af2-5d56-84f8-913129fbc31b"))
+    (instances (project "tzdm-sel-v-3u" (path "/eb3908bb-cac3-5c58-80de-27e2f66d1428/7962c66b-0f00-5703-9ec2-e79cbc0f83b9" (reference "U4") (unit 2))))
+  )
+  (label "MIX" (at 381 93.98 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "5c829646-8667-527a-af1a-6ab404e41cac"))
+  (label "MIX_FB" (at 365.76 96.52 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "4cfc781f-fa0b-5aa6-a91b-2fed3e16fc93"))
+  (label "MIX_P" (at 365.76 91.44 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "e9e0ff3e-fb38-57bf-8f06-4ea80ca8cef9"))
+  (symbol (lib_id "tzdm-sel-v:OPA4197IDR") (at 429.26 93.98 0) (unit 4)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "70cc4692-d11b-5909-aea7-f1dc34a59465")
+    (property "Reference" "U3" (at 431.8 86.36 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "OPA4197IDR" (at 431.8 101.6 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "tzdm-sel-v:SOIC-14_3.9x8.7mm_P1.27mm" (at 429.26 93.98 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Datasheet" "" (at 429.26 93.98 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "MPN" "OPA4197IDR" (at 429.26 93.98 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Manufacturer" "Texas Instruments" (at 429.26 93.98 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "LCSC" "C2058532" (at 429.26 93.98 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Role" "MAIN output" (at 429.26 93.98 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (pin "12" (uuid "ca7d49fd-c387-5e2f-a20b-8f767b5582a9"))
+    (pin "13" (uuid "36abb148-7d53-5fdd-844f-ecffe5b0de79"))
+    (pin "14" (uuid "b4d0378e-f0b7-5792-a4e3-b9058eb7ef4c"))
+    (instances (project "tzdm-sel-v-3u" (path "/eb3908bb-cac3-5c58-80de-27e2f66d1428/7962c66b-0f00-5703-9ec2-e79cbc0f83b9" (reference "U3") (unit 4))))
+  )
+  (label "MIX" (at 421.64 91.44 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "f73789c4-98df-5e37-833e-d079be4a404c"))
+  (label "MAIN_FB" (at 421.64 96.52 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "47d22396-7635-5a98-be25-d16db20eaf05"))
+  (label "MAIN_D" (at 436.88 93.98 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "4f906d93-8c8c-54f2-ac57-6f6ee6005e91"))
+  (symbol (lib_id "tzdm-sel-v:C") (at 485.14 93.98 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "ff26c92e-b403-5db7-b88b-e1a0a46b7dff")
+    (property "Reference" "C404" (at 487.68 85.09 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "1n 50V C0G" (at 487.68 102.87 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "tzdm-sel-v:C_0603_1608Metric" (at 485.14 93.98 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Datasheet" "" (at 485.14 93.98 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "MPN" "CL10C102JB8NNNC" (at 485.14 93.98 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Manufacturer" "Samsung Electro-Mechanics" (at 485.14 93.98 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "LCSC" "C163508" (at 485.14 93.98 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Role" "MAIN: fast feedback, keeps the loop stable with a cable" (at 485.14 93.98 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (pin "1" (uuid "9ca692a9-d9eb-5129-9917-f4f8f14a703d"))
+    (pin "2" (uuid "5f71e282-e52c-54b0-8643-903ffb3c8a2b"))
+    (instances (project "tzdm-sel-v-3u" (path "/eb3908bb-cac3-5c58-80de-27e2f66d1428/7962c66b-0f00-5703-9ec2-e79cbc0f83b9" (reference "C404") (unit 1))))
+  )
+  (label "MAIN_D" (at 485.14 90.17 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "f4e3e0a6-120f-5219-a01c-c41d2d013131"))
+  (label "MAIN_FB" (at 485.14 97.79 270) (effects (font (size 1.27 1.27)) (justify right)) (uuid "83845e99-bdc2-5741-adbb-e0e0848aa020"))
+  (symbol (lib_id "tzdm-sel-v:R") (at 541.02 93.98 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "3a308fbd-6d81-5a83-a7bf-87c21b8992c6")
+    (property "Reference" "R409" (at 543.56 85.09 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "1.5k 1% 0.5W" (at 543.56 102.87 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "tzdm-sel-v:R_1206_3216Metric" (at 541.02 93.98 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Datasheet" "" (at 541.02 93.98 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "MPN" "RC1206FR-7W1K5L" (at 541.02 93.98 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Manufacturer" "YAGEO" (at 541.02 93.98 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "LCSC" "C4049550" (at 541.02 93.98 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Role" "MAIN short protection, inside the loop" (at 541.02 93.98 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (pin "1" (uuid "069ab4a6-522d-5433-a069-e59cd4cfa10a"))
+    (pin "2" (uuid "107291c9-787e-5961-88b3-dffdc2032044"))
+    (instances (project "tzdm-sel-v-3u" (path "/eb3908bb-cac3-5c58-80de-27e2f66d1428/7962c66b-0f00-5703-9ec2-e79cbc0f83b9" (reference "R409") (unit 1))))
+  )
+  (label "MAIN_D" (at 541.02 90.17 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "84d37f3e-8643-5c6a-9b7b-47658c257e14"))
+  (label "MAIN" (at 541.02 97.79 270) (effects (font (size 1.27 1.27)) (justify right)) (uuid "accb67bb-ca71-560b-a6db-c3c2f4595369"))
+  (symbol (lib_id "tzdm-sel-v:R") (at 38.1 144.78 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "8ef34b58-a416-5972-a9f6-a31296a57ceb")
+    (property "Reference" "R410" (at 40.64 135.89 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "100k 0.1%" (at 40.64 153.67 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "tzdm-sel-v:R_0603_1608Metric" (at 38.1 144.78 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Datasheet" "" (at 38.1 144.78 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "MPN" "RT0603BRD07100KL" (at 38.1 144.78 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Manufacturer" "YAGEO" (at 38.1 144.78 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "LCSC" "C122538" (at 38.1 144.78 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Role" "MAIN: feedback from the jack" (at 38.1 144.78 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (pin "1" (uuid "5beab0ab-f1bf-54f7-aa99-2b74688011a2"))
+    (pin "2" (uuid "ddff7c46-da54-5033-b239-2e2623e29622"))
+    (instances (project "tzdm-sel-v-3u" (path "/eb3908bb-cac3-5c58-80de-27e2f66d1428/7962c66b-0f00-5703-9ec2-e79cbc0f83b9" (reference "R410") (unit 1))))
+  )
+  (label "MAIN" (at 38.1 140.97 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "3949df54-4c73-5721-ab61-a8ba948da354"))
+  (label "MAIN_FB" (at 38.1 148.59 270) (effects (font (size 1.27 1.27)) (justify right)) (uuid "6ba808bb-6b88-5d44-a916-456447451a1c"))
+  (symbol (lib_id "tzdm-sel-v:PJ301CM") (at 93.98 144.78 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "d338fa1f-0aac-5dc5-9254-ab70326fa135")
+    (property "Reference" "J7" (at 96.52 137.16 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "PJ301CM" (at 96.52 152.4 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "tzdm-sel-v:Jack_3.5mm_HOAUC_PJ301CM" (at 93.98 144.78 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Datasheet" "" (at 93.98 144.78 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "MPN" "HYCW-PJ301CM-146B" (at 93.98 144.78 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Manufacturer" "HOAUC" (at 93.98 144.78 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "LCSC" "C56407603" (at 93.98 144.78 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Role" "MAIN" (at 93.98 144.78 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (pin "T" (uuid "3e605e9f-4c53-5cef-af51-e90619b8459e"))
+    (pin "S" (uuid "68cc407f-6ded-5615-a836-91405e850317"))
+    (pin "TN" (uuid "6d897f86-411c-5550-9a49-0e41c8fe7bf1"))
+    (instances (project "tzdm-sel-v-3u" (path "/eb3908bb-cac3-5c58-80de-27e2f66d1428/7962c66b-0f00-5703-9ec2-e79cbc0f83b9" (reference "J7") (unit 1))))
+  )
+  (label "MAIN" (at 99.06 142.24 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "66e5b0a1-2d95-53fc-8c04-8cb42e637391"))
+  (global_label "GND" (shape passive) (at 88.9 144.78 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "864e4f9f-f7fd-54ac-aab7-5a3e64467408"))
+  (no_connect (at 99.06 147.32) (uuid "992f5496-f415-5d56-91a9-2bd03e62b0e3"))
+  (symbol (lib_id "tzdm-sel-v:OPA2197IDR") (at 149.86 144.78 0) (unit 3)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "7d9206df-3c45-51ab-b9d3-b3a2d356ad18")
+    (property "Reference" "U4" (at 152.4 132.08 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "OPA2197IDR" (at 152.4 157.48 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "tzdm-sel-v:SOIC-8_3.9x4.9mm_P1.27mm" (at 149.86 144.78 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Datasheet" "" (at 149.86 144.78 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "MPN" "OPA2197IDR" (at 149.86 144.78 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Manufacturer" "Texas Instruments" (at 149.86 144.78 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "LCSC" "C139363" (at 149.86 144.78 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Role" "supply pins" (at 149.86 144.78 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (pin "8" (uuid "46e4a982-8932-5bd9-ac88-b3102f518eb8"))
+    (pin "4" (uuid "a8407c4b-4081-5e85-995d-b20232c5d182"))
+    (instances (project "tzdm-sel-v-3u" (path "/eb3908bb-cac3-5c58-80de-27e2f66d1428/7962c66b-0f00-5703-9ec2-e79cbc0f83b9" (reference "U4") (unit 3))))
+  )
+  (global_label "VCC" (shape passive) (at 147.32 137.16 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "102ecc91-52a7-5363-8d4c-42d9c6b1f8a9"))
+  (global_label "VEE" (shape passive) (at 147.32 152.4 270) (effects (font (size 1.27 1.27)) (justify right)) (uuid "86f5216f-b8b1-59c5-ba81-5a59d9029d17"))
+  (symbol (lib_id "tzdm-sel-v:C") (at 205.74 144.78 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "d87a1d4c-4c2f-592d-8e3f-8ec425537989")
+    (property "Reference" "C405" (at 208.28 135.89 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "100n 50V X7R" (at 208.28 153.67 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "tzdm-sel-v:C_0603_1608Metric" (at 205.74 144.78 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Datasheet" "" (at 205.74 144.78 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "MPN" "CC0603KRX7R9BB104" (at 205.74 144.78 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Manufacturer" "YAGEO" (at 205.74 144.78 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "LCSC" "C14663" (at 205.74 144.78 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Role" "U4 VCC decoupling" (at 205.74 144.78 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (pin "1" (uuid "06a3c191-b2e9-576e-8f5f-9e40c720478e"))
+    (pin "2" (uuid "9785a316-e145-5870-914a-5da1202db564"))
+    (instances (project "tzdm-sel-v-3u" (path "/eb3908bb-cac3-5c58-80de-27e2f66d1428/7962c66b-0f00-5703-9ec2-e79cbc0f83b9" (reference "C405") (unit 1))))
+  )
+  (global_label "VCC" (shape passive) (at 205.74 140.97 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "1018fc0d-e031-53c0-a0b3-1928f623bf08"))
+  (global_label "GND" (shape passive) (at 205.74 148.59 270) (effects (font (size 1.27 1.27)) (justify right)) (uuid "e3446e57-4fe5-538b-8bb0-a0329fed1e27"))
+  (symbol (lib_id "tzdm-sel-v:C") (at 261.62 144.78 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "bf9d6eea-892a-5528-a121-097ae9331e04")
+    (property "Reference" "C406" (at 264.16 135.89 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "100n 50V X7R" (at 264.16 153.67 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "tzdm-sel-v:C_0603_1608Metric" (at 261.62 144.78 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Datasheet" "" (at 261.62 144.78 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "MPN" "CC0603KRX7R9BB104" (at 261.62 144.78 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Manufacturer" "YAGEO" (at 261.62 144.78 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "LCSC" "C14663" (at 261.62 144.78 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Role" "U4 VEE decoupling" (at 261.62 144.78 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (pin "1" (uuid "03962c0f-5030-5178-ac80-a20f89ad4983"))
+    (pin "2" (uuid "65542724-9c88-588c-82a6-cf060df4c21a"))
+    (instances (project "tzdm-sel-v-3u" (path "/eb3908bb-cac3-5c58-80de-27e2f66d1428/7962c66b-0f00-5703-9ec2-e79cbc0f83b9" (reference "C406") (unit 1))))
+  )
+  (global_label "GND" (shape passive) (at 261.62 140.97 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "e74eb042-611f-5ca2-ac26-995294e45881"))
+  (global_label "VEE" (shape passive) (at 261.62 148.59 270) (effects (font (size 1.27 1.27)) (justify right)) (uuid "b5ba6c75-53ea-5868-82fe-0c66b3d81a7e"))
+  (embedded_fonts no)
+)
