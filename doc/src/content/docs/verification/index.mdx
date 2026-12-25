@@ -1,0 +1,77 @@
+---
+title: "Verification"
+description: "Which digital checks exist, what they prove, and the physical checks that have not been run."
+sidebar_position: 1
+---
+
+All results are checks on committed files and simulations. There are no bench measurements and no fit results.
+
+## The circuit meets all simulation limits
+
+`python3 hardware/shared/sim/run.py` simulates the circuit in ngspice 42. "Stated" means that the task set no limit.
+
+### Voltages
+
+| Check | Limit | Result |
+| --- | --- | --- |
+| MAIN against the chosen OUT, 100 kΩ on every output | explained by the output resistor of OUT | MAIN is 73.8 mV higher at 5 V, 1.5 %. 0.08 mV remain unexplained |
+| Slider at the bottom | within 20 mV of 0 V, never below −20 mV | −1.1 to 11.7 mV with all tolerances |
+| Slider at the top | 5 V within the 5 % of the regulator plus 2 % | 4.71 to 5.28 V |
+| ATTEN at −1, 0 and +1 | the sum of the resistor tolerances, 0.7 % | worst error 0.63 % of the input |
+| ATTEN at the click, with the pot at its own limit | stated | 1 V left of 5 V |
+| Clipping | no change of sign, no falling back | clips at about ±11.4 V and stays there. 5 V + 5 V + 5 V gives 11.4 V instead of 15 V |
+
+### Signals
+
+| Check | Limit | Result |
+| --- | --- | --- |
+| Channels that are not chosen, at 10 kHz with 1 pF across an open contact | −60 dB or less | −70.8 dB or less in every position |
+| Loss from any input to MAIN at 10 kHz | 0.5 dB or less | 0.16 dB |
+| Audio left with ATTEN in the middle, 1 kHz and 10 kHz | stated | −64 and −44 dB; −58 and −38 dB with capacitors 5 % off |
+| The lever moving through all positions, with bouncing contacts | no jump beyond the levels of the channels | 0.75 % of the step or less. From 1 to 3 it passes channel 2 |
+
+### Whole circuit
+
+| Check | Limit | Result |
+| --- | --- | --- |
+| Phase margin of every op amp, outputs with 0 to 10 nF | 45 degrees or more | 63 degrees or more |
+| Overshoot of a step at MAIN and OUT, 0 to 10 nF | 25 % or less | 8.4 % at MAIN, 0 % at OUT |
+| One output shorted, or on a 12 V rail | the others do not move, all parts inside their ratings | 0.001 mV; 364 mW in a resistor for 500 mW |
+| ±12 V on every input, module on or off | inside the ratings of all parts | 1.2 mA into an op amp, 1.8 mW in a pot |
+| Supply current, all lamps bright | 70 mA or less | 33.9 mA and 22.6 mA from data sheet maxima |
+| Lamps | 0.2 mA or less at 0 V, 1.8 to 2.8 mA at 5 V, never above 10 mA | 0.005, 2.27 and at most 4.5 mA |
+| Power-up in 1, 10 and 100 ms, one rail late, a gap of 20 ms | settles, no latch-up | settles to the same voltages |
+
+## What the simulation does not cover
+
+- **The capacitance of the tracks.** The check of the channels that are not chosen is repeated when the board is drawn.
+- **The op amps are a simple 10 MHz model** fitted to the data sheet. The amplifier under test in the phase margin and overshoot checks uses the model of Texas Instruments.
+- **The lamps are a generic red model.** How bright 1 mA looks is a bench question.
+- **The contacts are ideal.** Their behaviour below 1 mA is a bench question.
+- **Start-up is idealised.** The models work at any supply voltage.
+
+`sim/plots.py` draws the curves on the [blocks page](/docs/architecture/blocks/) from the same circuit. `run.py --check` confirms offline that the recorded results belong to the current circuit.
+
+## The schematics pass their checks
+
+`bash verification/kicad.sh` runs with KiCad 10.0.9:
+
+| Check | What it proves |
+| --- | --- |
+| Library and schematic regeneration | Committed files match their generators exactly |
+| Electrical rules | No finding |
+| Netlist | The whole circuit is traced from the jacks and the header by data sheet pin numbers: every value, the ends of every pot and slider, the order of the switch, both capacitors of each attenuverter, the feedback of MAIN from the jack, lamp and diode directions, supplies and unused pins. OFFSET has no way to OUT 1 to 3 |
+
+60 deliberately broken copies must be rejected, such as an ATTEN pot turned round, the switch connected behind an output resistor, or a reversed lamp.
+
+`bash verification/validate.sh` checks the simulation record, component evidence, generated pages, links and what the site publishes. It needs no KiCad.
+
+## Physical checks: NOT RUN
+
+| Check | Reason |
+| --- | --- |
+| Voltages, crosstalk, click while switching, steps with a cable, supply current, power-on | No board exists |
+| Centre click against electrical zero | No pot measured |
+| Direction of the switch, its contact at small currents | No switch measured |
+| Lamp direction and brightness | No slider lit |
+| Fit of jacks, sliders, pots, switch, panel and power cable | No part tried, no board drawn |

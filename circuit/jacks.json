@@ -2,13 +2,13 @@
   "schema_version": 1,
   "module": "tzdm-sel-v",
   "jacks": {
-    "IN": {"direction": "in", "kinds": ["audio"], "ohm": 99000.0, "safe_v": [-12, 12], "clean_v": 5.5, "sheet": "", "settings": {}},
-    "FREQ CV": {"direction": "in", "kinds": ["cv", "audio"], "ohm": 50000.0, "safe_v": [-12, 12], "sheet": "", "settings": {"knobs": {"FREQ CV depth": 0}}},
-    "RES CV": {"direction": "in", "kinds": ["cv"], "ohm": 50000.0, "safe_v": [-12, 12], "full_v": 5, "sheet": "", "settings": {"knobs": {"RES CV depth": 0}}},
-    "GAIN CV": {"direction": "in", "kinds": ["cv"], "ohm": 50000.0, "safe_v": [-12, 12], "full_v": 5, "sheet": "", "settings": {"knobs": {"GAIN CV depth": 0}}},
-    "LP": {"direction": "out", "kinds": ["audio"], "ohm": 1500, "volts": [-11, 11], "sheet": "", "settings": {}},
-    "BP": {"direction": "out", "kinds": ["audio"], "ohm": 1500, "volts": [-11, 11], "sheet": "", "settings": {}},
-    "HP": {"direction": "out", "kinds": ["audio"], "ohm": 1500, "volts": [-11, 11], "sheet": "", "settings": {}},
-    "OUT": {"direction": "out", "kinds": ["audio", "cv"], "ohm": 7, "volts": [-11, 11], "sheet": "", "settings": {}}
+    "IN 1": {"direction": "in", "kinds": ["audio", "cv"], "ohm": 50000.0, "safe_v": [-12, 12], "sheet": "", "settings": {"knobs": {"ATTEN 1": 1}}},
+    "IN 2": {"direction": "in", "kinds": ["audio", "cv"], "ohm": 50000.0, "safe_v": [-12, 12], "sheet": "", "settings": {"knobs": {"ATTEN 2": 1}}},
+    "IN 3": {"direction": "in", "kinds": ["audio", "cv"], "ohm": 50000.0, "safe_v": [-12, 12], "sheet": "", "settings": {"knobs": {"ATTEN 3": 1}}},
+    "OFFSET": {"direction": "in", "kinds": ["audio", "cv"], "ohm": 50000.0, "safe_v": [-12, 12], "sheet": "", "settings": {"knobs": {"ATTEN OFFSET": 0}}},
+    "OUT 1": {"direction": "out", "kinds": ["audio", "cv"], "ohm": 1500, "volts": [-11.4, 11.4], "sheet": "", "settings": {}},
+    "OUT 2": {"direction": "out", "kinds": ["audio", "cv"], "ohm": 1500, "volts": [-11.4, 11.4], "sheet": "", "settings": {}},
+    "OUT 3": {"direction": "out", "kinds": ["audio", "cv"], "ohm": 1500, "volts": [-11.4, 11.4], "sheet": "", "settings": {}},
+    "MAIN": {"direction": "out", "kinds": ["audio", "cv"], "ohm": 95, "volts": [-11.4, 11.4], "sheet": "", "settings": {}}
   }
 }

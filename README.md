@@ -2,13 +2,12 @@
 
 **Look at [tzdm-central](https://github.com/Takazudo/tzdm-central#readme) first.** It has the index of all tzdm modules, the shared parts and circuits, the common dimensions and rules, and the combined holds. This repository holds only what belongs to tzdm-sel-v.
 
-Voltage-controlled filter with low-pass, band-pass and high-pass outputs, and a separate voltage-controlled amplifier for the dry signal. For Takazudo Modular (tzdm): Eurorack 3U, 8HP, one board.
+Three fixed voltages with a slider each, three attenuverters, a left / centre / right switch that sends one channel to MAIN, and an OFFSET input before MAIN. It also switches signals, audio too. For Takazudo Modular (tzdm): Eurorack 3U, 8HP, one board.
 
-The circuit, the board and the panel are designed and pass their simulated and digital checks. **Physical hold:** nothing is ordered, built or measured.
+The circuit is designed and passes its simulated and digital checks. The board is not drawn yet. **Physical hold:** nothing is ordered, built or measured.
 
-- [Documentation site with 3D viewer](https://tzdm-sel-v.zudolab.dev/) ([source](doc/src/content/docs/project/index.mdx), [deployment](circuit/WORKFLOW.md#deployment))
-- [Board and panel](hardware/tzdm-sel-v-3u/README.md)
-- [Shared hardware and tools](hardware/shared/README.md), with the temperature-compensated FREQ control that other modules can copy
+- Documentation site: https://tzdm-sel-v.zudolab.dev/, **not live yet** ([source](doc/src/content/docs/project/index.mdx), [deployment](circuit/WORKFLOW.md#deployment))
+- [Shared hardware and tools](hardware/shared/README.md), with three blocks that other modules can copy
 - [Workflow](circuit/WORKFLOW.md)
 
 ```sh

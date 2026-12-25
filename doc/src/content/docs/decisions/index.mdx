@@ -1,0 +1,39 @@
+---
+title: "Decisions"
+description: "The owner's decisions, the choices of the work with their reasons, and what changed from the accepted design."
+sidebar_position: 1
+---
+
+## The owner's decisions
+
+Accepted on 26 December 2026 (Tokyo).
+
+- Three channels in the style of tzdm-ao: an attenuverter plus an offset. The offset is a vertical slider V from 0 to 5 V and never negative.
+- Every channel has its own IN, OUT and attenuverter.
+- A left, centre, right switch chooses the channel for MAIN.
+- An OFFSET input before MAIN with its own attenuverter, with a click in the middle.
+- 3U, 8HP, with the switch above MAIN, and OFFSET, its ATTEN and MAIN in the bottom row.
+- It is used for three fixed voltages with a switch, for an offset under an LFO, and as a switch for signals, audio too.
+- The name is tzdm-sel-v.
+
+## Choices of the work
+
+| Choice | Reason |
+| --- | --- |
+| OPA4197IDR in SOIC-14, not the OPA4197IPWR of the other modules | 3,702 in stock against 202, at about a third of the price |
+| The switch works before the output resistors | A load at an OUT does not change MAIN |
+| Gains set by 0.1 % resistors | They cost a few cents each, and the error stays below 0.7 % of the input |
+| A 78L05 and an inverter make the −5 V for the sliders | A slider is set by hand and by ear. Its error of 5 % does not matter there |
+| Lamps driven by op amps, 2.3 mA at 5 V | A lamp on a resistor alone would stay dark over the lower part of the range |
+| No clamp for a missing −12 V rail | tzdm-vcf needs it for its 2164 chips only |
+
+## What changed from the accepted design
+
+The [accepted design](https://github.com/Takazudo/tzdm-central/blob/a99315101a34cf4d31b56ab772580add9144adfa/_temp-resource/tzdm-sel-v/brief.md) allowed such changes with a reason.
+
+| Part | Accepted design | Now | Reason |
+| --- | --- | --- | --- |
+| Output resistors | 1 kΩ in 1206 | 1.5 kΩ in 1206, 0.5 W | 1 kΩ would carry 0.55 W when a jack meets a 12 V rail. 1.5 kΩ carries 0.36 W. The common rules of tzdm ask for 1.5 kΩ |
+| Output of MAIN | One amplifier for sum and output, 220 pF | The sum, then a separate output amplifier with 100 kΩ and 1 nF | A step had 39 % overshoot with 10 nF of cable; now it has 8.4 % |
+| Spare amplifier | One, tied off | None | It is the new output amplifier of MAIN |
+| Difference between MAIN and OUT | About 1 % into 100 kΩ | 1.5 % | Follows from the 1.5 kΩ |

@@ -68,7 +68,7 @@ sidebar_position: 1
 | --- | --- | --- | --- | --- |
 {table}
 
-Goal: [JLCPCB assembles everything](https://tzdm.zudolab.dev/docs/architecture/rules/#jlcpcb-assembles-everything). Parts that it cannot get yet are on the [list in tzdm-central](https://tzdm.zudolab.dev/docs/project/hand-parts/#parts-that-do-not-fit-the-rule-yet). RV4 to RV6 are the small pots without knobs. RV7 is a trimmer on the rear. Each jack needs an M6 × 0.5 nut and a [washer 6 × 9 × 0.5 mm](https://tzdm.zudolab.dev/docs/architecture/panels/#jack-holes-and-washers). The drawing of the jack shows a nut, 8 mm wide and 1.9 mm thick; whether it comes with the jacks is not known. The list also needs one board, one panel and the rack screws for your case.
+Goal: [JLCPCB assembles everything](https://tzdm.zudolab.dev/docs/architecture/rules/#jlcpcb-assembles-everything). Parts that it cannot get yet are on the [list in tzdm-central](https://tzdm.zudolab.dev/docs/project/hand-parts/#parts-that-do-not-fit-the-rule-yet). RV4 to RV7 are the small pots without knobs. The switch needs the nut and lock washer that its maker supplies, and a printed ring of 1.4 mm between its body and the panel. Each jack needs an M6 × 0.5 nut and a [washer 6 × 9 × 0.5 mm](https://tzdm.zudolab.dev/docs/architecture/panels/#jack-holes-and-washers). The drawing of the jack shows a nut, 8 mm wide and 1.9 mm thick; whether it comes with the jacks is not known. The list also needs one board, one panel and the rack screws for your case.
 '''
 
 
@@ -84,7 +84,7 @@ def self_test():
             ('a jack missing from the BOM', csv_path, f'"{refs}",{count},', f'"{refs.rpartition(",")[0]}",{count - 1},', 'differs from the board'),
             ('a wrong quantity', csv_path, f'"{refs}",{count},', f'"{refs}",{count + 1},', f'quantity {count + 1}'),
             ('a different part on the board', board, '"HYCW-PJ301CM-146B"', '"OTHER"', 'differs from the board'),
-            ('a part without a footprint', csv_path, ',OPA4197IPWR,TSSOP-14_4.4x5mm_P0.65mm,', ',OPA4197IPWR,,', 'has no footprint'),
+            ('a part without a footprint', csv_path, ',OPA4197IDR,SOIC-14_3.9x8.7mm_P1.27mm,', ',OPA4197IDR,,', 'has no footprint'),
             ('a missing inventory placement', INVENTORY, '"refdes": "J4"', '"refdes": "J99"', 'differs from the inventory')):
         def mutated(p):
             text = read(p)

@@ -379,7 +379,7 @@ After a board or panel change, rebuild the variant with its `cad/build.py`, then
 
 The site goes to a static Cloudflare Worker named `tzdm-sel-v`, at <https://tzdm-sel-v.zudolab.dev>. This is the same rule as for the other tzdm modules: Worker name and subdomain both equal the repository name.
 
-Every push to `main` runs the `production` job in `.github/workflows/docs.yml`. It uses:
+With all settings below, every push to `main` runs the `production` job in `.github/workflows/docs.yml`. It uses:
 
 | Where | Setting |
 | --- | --- |
@@ -387,4 +387,4 @@ Every push to `main` runs the `production` job in `.github/workflows/docs.yml`. 
 | GitHub repository variable | `SEL_V_PRODUCTION_ENABLED` = `true` |
 | Cloudflare Worker `tzdm-sel-v`, custom domain | `tzdm-sel-v.zudolab.dev`, attached by hand |
 
-First published on 2026-12-23 from `9cfc797` ([run](https://github.com/Takazudo/tzdm-sel-v/actions/runs/51401455049)). `bash verification/smoke.sh` compares the live site with a build of the same commit. To stop publishing, set the variable to `false`, then restore an earlier version in the Worker's deployments.
+**The site is not live yet.** The owner makes these settings; until then the `production` job is skipped. `bash verification/smoke.sh` compares the live site with a build of the same commit. To stop publishing later, set the variable to `false`, then restore an earlier version in the Worker's deployments.

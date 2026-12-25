@@ -8,7 +8,7 @@ import { zudoDoc } from "@takazudo/zudo-doc/config";
 const site = zudoDoc({
   siteName: "tzdm-sel-v",
   siteUrl: "https://tzdm-sel-v.zudolab.dev",
-  siteDescription: "Voltage-controlled filter and amplifier for Eurorack 3U, 8HP. Digital design; nothing built or measured.",
+  siteDescription: "Three selectable voltages, attenuverters and a signal switch for Eurorack 3U, 8HP. Digital design; nothing built or measured.",
   trailingSlash: true,
   // Required by the v1 asset URLs (FOOTPRINT_ASSET_BASE / MODEL_ASSET_BASE
   // in the package are root-absolute) — this already is the default, kept

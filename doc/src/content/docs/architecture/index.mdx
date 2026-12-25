@@ -1,0 +1,124 @@
+---
+title: "Architecture"
+description: "Signal path, gain formulas, nets and supplies of the selectable voltage module."
+sidebar_position: 1
+---
+
+## Three equal channels, one switch, one sum
+
+```mermaid
+flowchart LR
+  I1((IN 1)) --> A1["ATTEN 1"] --> S1["Sum"] --> O1((OUT 1))
+  K1["Slider V 1"] --> S1
+  I2((IN 2)) --> A2["ATTEN 2"] --> S2["Sum"] --> O2((OUT 2))
+  K2["Slider V 2"] --> S2
+  I3((IN 3)) --> A3["ATTEN 3"] --> S3["Sum"] --> O3((OUT 3))
+  K3["Slider V 3"] --> S3
+  S1 -- "left" --> W["Switch"]
+  S2 -- "centre" --> W
+  S3 -- "right" --> W
+  W --> B["Buffer"] --> M["Sum"] --> MO((MAIN))
+  OF((OFFSET)) --> AO["ATTEN"] --> M
+```
+
+The switch takes its signals before the output resistors. So a load or a short at OUT 1 does not change MAIN.
+
+## Formulas
+
+`w` is the travel of a knob from fully left (0) to fully right (1), `x` the voltage at the slider wiper as a share of 5 V.
+
+| Output | Formula |
+| --- | --- |
+| `V1` to `V3` | (2w − 1) × IN + 5 V × x |
+| OUT 1 to 3 | `V1` to `V3` behind 1.5 kΩ |
+| MAIN | `V1`, `V2` or `V3` + (2w − 1) × OFFSET |
+
+- **The middle of a slider is 2.44 V, not 2.5 V.** The 100 kΩ after the wiper loads the 10 kΩ track. Both ends are exact.
+- **OUT is 1.5 % lower than MAIN** into a load of 100 kΩ: the current of the load drops 74 mV of 5 V in the 1.5 kΩ. MAIN corrects its own resistor.
+
+## The sign changes twice in a channel
+
+The channel sum inverts. So the attenuverter before it must be reversed as well: ATTEN 1 to 3 have their clockwise end at ground. The sum of MAIN does not invert, and ATTEN of OFFSET has its clockwise end at the jack. The sliders run from ground to **−5 V** for the same reason. A netlist check holds these ends.
+
+## MAIN is exact for voltages, and 1.5 kΩ for audio
+
+The last amplifier measures at the jack, but only slowly: 100 kΩ and 1 nF let it correct up to about 1.6 kHz. That keeps it calm with a long cable. Slow voltages arrive exactly at MAIN. Audio sees the 1.5 kΩ, as at the other outputs. The [blocks page](/docs/architecture/blocks/) has the numbers.
+
+## The lamps show the channel
+
+An op amp drives each lamp and holds the voltage at its 2.2 kΩ resistor equal to `V1` to `V3`. So the lamp shows slider and input together.
+
+| Channel | Current (simulated) |
+| --- | --- |
+| 0 V | 0.005 mA, dark |
+| Slider in the middle | 1.1 mA |
+| 5 V | 2.3 mA |
+| Clipping at +11 V | 4.5 mA. The lamp allows 10 mA |
+| Below 0 V | dark. A BAV99 takes the current, so the lamp sees at most about 0.7 V in reverse |
+
+Plus of the lamp is pin B and minus is pin E; pin L is a dummy terminal (Bourns PTL data sheet, page 4, figure Circuit). No real slider was lit yet; that is a [hold](/docs/project/next-actions/).
+
+## Values
+
+| Block | Values |
+| --- | --- |
+| Attenuverter, four times | 100 kΩ and 100 kΩ with 22 pF across each, 10 kΩ from the wiper to the other input |
+| Channel sum, three times | 100 kΩ from the attenuverter, from the slider and in the feedback, with 22 pF |
+| Sum of MAIN | Four 10 kΩ, with 22 pF |
+| Middle position of the switch | 4.7 kΩ |
+| Outputs | 1.5 kΩ, 0.5 W. At MAIN with 100 kΩ and 1 nF in the feedback |
+| Lamp current | 2.2 kΩ |
+
+All resistors that set a gain are 0.1 %.
+
+## Chips
+
+| Chip | Use |
+| --- | --- |
+| U1, OPA4197 | Channel 1: attenuverter, sum, lamp. Fourth amplifier: −5 V |
+| U2, OPA4197 | Channel 2: attenuverter, sum, lamp. Fourth amplifier: attenuverter of OFFSET |
+| U3, OPA4197 | Channel 3: attenuverter, sum, lamp. Fourth amplifier: output of MAIN |
+| U4, OPA2197 | Buffer behind the switch, and the sum of MAIN |
+| U5, UA78L05 | +5 V |
+
+All 14 amplifiers are used.
+
+## Nets
+
+| Net | Pins | Note |
+| --- | --- | --- |
+| `IN1` to `IN3`, `OFFSET` | Tips of J1 to J3 and J8 | An input without a plug reads 0 V |
+| `W1` to `W3`, `WO` | Pin 2 of RV4 to RV7 | Wipers of the ATTEN pots |
+| `A1` to `A3`, `AO` | U1.1, U2.1, U3.1, U2.14 | Attenuverter outputs |
+| `S1` to `S3` | Pin 2 of RV1 to RV3 | Slider wipers, 0 to −5 V |
+| `SUM1` to `SUM3` | U1.6, U2.6, U3.6 | Summing nodes, held at 0 V |
+| `V1`, `V2`, `V3` | U1.7, U2.7, U3.7 | The channels, before the output resistors. `V1` is at SW1.1 and `V3` at SW1.3 |
+| `COM` | SW1.2, U4.3 | **Common contact of the switch. Sensitive:** in the centre it has 4.7 kΩ, and each picofarad to `V1` or `V3` lets more of them through |
+| `BUF`, `MIX`, `MAIN_D` | U4.1, U4.7, U3.14 | Way to MAIN |
+| `MAIN_FB` | U3.13 | Feedback from the MAIN jack |
+| `OUT1` to `OUT3`, `MAIN` | Tips of J4 to J7 | Behind the 1.5 kΩ |
+| `VCC`, `VEE` | Supply pins | Rails behind the diodes and fuses |
+| `+5V`, `N5V` | U5.1, U1.14 | Only the sliders use them |
+| none | U5 pins 4 and 5, switch contacts of J4 to J7, pin L of RV1 to RV3 | Explicit no-connects |
+
+`hardware/shared/gen/spec.py` is the complete list.
+
+## Power entry and slider voltage
+
+```mermaid
+flowchart TB
+  P9["P1 pins 9, 10: +12 V"] --> D1["SS14"] --> F1["160 mA fuse"] --> VCC["VCC, 10 µF"]
+  P1["P1 pins 1, 2: −12 V"] --> D2["SS14"] --> F2["160 mA fuse"] --> VEE["VEE, 10 µF"]
+  VCC --> R["100 Ω, 1 µF"] --> U5["UA78L05"] --> V5["+5 V, 10 µF"] --> INV["Inverter"] --> N5["−5 V, sliders"]
+```
+
+| | +12 V | −12 V |
+| --- | --- | --- |
+| All lamps bright, typical | 24.5 mA | 15.6 mA |
+| All lamps bright, from data sheet maxima | 33.9 mA | 22.6 mA |
+| Every channel at its limit, from data sheet maxima | 39.8 mA | 35.3 mA |
+
+- A shorted output adds up to 8 mA.
+- The resettable fuse holds 160 mA at 20 °C and 120 mA at 50 °C.
+- The diodes in the rails block a reversed power cable.
+- The top of the sliders follows the regulator, which may be 5 % off: 4.71 to 5.28 V with all tolerances.
