@@ -1,0 +1,76 @@
+---
+title: "How to use it"
+description: "Fixed voltages, an offset for an LFO, switching audio, the OFFSET input, clicks, the power cable, assembly and the first power-up."
+sidebar_position: 2
+---
+
+## Three voltages, one lever
+
+| To get | Patch | Set |
+| --- | --- | --- |
+| Three fixed voltages by hand | Nothing into IN. MAIN to the input that you want to change, for example FREQ CV of [tzdm-vcf](https://github.com/Takazudo/tzdm-vcf) | One voltage on each slider, then move the lever |
+| The same three voltages for other modules | OUT 1, 2 and 3 | They stay on, whatever the lever does |
+| An LFO that never goes negative | LFO of ±5 V into IN | ATTEN halfway to the right, V just above the middle: about 0 to 5 V |
+| A smaller LFO around a voltage | LFO into IN | V sets the middle, ATTEN the size |
+| An envelope upside down | Envelope into IN | ATTEN left, V up: it rests at 5 V and falls |
+| One of three audio signals | Signals into IN 1, 2 and 3, take MAIN | ATTEN fully right, V down |
+| A mix of two signals | One into IN, one into OFFSET, take MAIN | The lever on that channel, both ATTEN to taste |
+| Three movements around the same base | The base voltage into OFFSET, take MAIN | ATTEN of OFFSET right, the lever chooses the channel |
+
+- Left is channel 1, the middle is channel 2, right is channel 3.
+- The lamp in each lever shows the voltage of its channel, slider and input together. It is dark at 0 V and below.
+- Channels add up, but no output goes beyond about ±11 V. It clips there and does no harm.
+
+## OFFSET moves only MAIN
+
+OFFSET × its ATTEN is added after the switch: right adds it, the click in the middle turns it off, left subtracts it. OUT 1 to 3 do not change.
+
+ATTEN alone gives no voltage. With nothing in OFFSET, turning it does nothing. For a voltage that you can turn, patch an OUT into OFFSET.
+
+## It clicks when you switch audio
+
+The lever changes from one signal to the other at once, wherever the two waves stand. **The larger the difference at that moment, the louder the click.** Between 1 and 3 it passes channel 2.
+
+- Equal V on all three channels removes the step between fixed voltages, but not the one between two waves.
+- To change without a click, use a fader such as [tzdm-mix4](https://github.com/Takazudo/tzdm-mix4).
+- With an ATTEN pot at its click, a little of the input may still be heard. The maker allows the click to be off the electrical middle.
+
+## The sliders are not made for exact notes
+
+30 mm of travel stand for 5 V. **One semitone is 0.5 mm,** and a cent is 0.005 mm. The top is 4.7 to 5.3 V, because it follows a 5 V regulator with 5 % tolerance, and the middle is 2.44 V. It suits a cutoff, a level or a transposition by ear. For exact notes, use a quantizer behind it or an exact source such as [tzdm-ao](https://github.com/Takazudo/tzdm-ao).
+
+MAIN passes a pitch voltage much better than OUT: OUT loses 1.5 % into a 100 kΩ input, which is 18 cents per octave. MAIN corrects this loss.
+
+## Patch it safely
+
+- A short from any output to ground does no harm.
+- ±12 V on every input and output does no harm, also with the module off.
+
+These are results of the simulation and of data sheet limits, not of a test.
+
+## Fit the power cable with the power off
+
+- The red stripe goes to the **−12 V** side, pins 1 and 2: at the left, seen from the front.
+- The shroud takes a keyed socket one way only. A fully reversed cable is also blocked by a diode in each rail.
+- The side of the key against pin 1 comes from a drawing. Compare the first cable with the marking on the board.
+
+## Test a new board outside the case first
+
+The assembly order is on the [board page](/docs/project/tzdm-sel-v-3u/#jlcpcb-assembles-the-board-the-panel-comes-last). Use a bench supply with a current limit of 80 mA for each rail. Move all sliders down, turn all ATTEN pots to their click and put the lever in the middle. Stop at the first step that fails.
+
+| Step | Do | Expect |
+| --- | --- | --- |
+| 1. Shorts, no power | Measure header pins 1 and 9, `VCC`, `VEE`, `+5V` and `-5V` to ground | No short |
+| 2. Rails | Switch on ±12 V. Measure `VCC` and `VEE` | At least 11.3 V each way |
+| 3. Current | Read both rails with nothing patched | About 18 mA from +12 V and 16 mA from −12 V, at most 28 and 23 mA |
+| 4. Slider voltages | Measure `+5V` and `-5V` | 4.75 to 5.25 V, and the same value negative within 1 % |
+| 5. Sliders | Move each one up. Measure `V1`, `V2`, `V3` | From 0 V to the value of `+5V`, within 0.05 V. The lamp gets brighter on the way up. If one stays dark, look at the [hold on the lamps](/docs/project/next-actions/) |
+| 6. Current, lamps bright | Leave all sliders up | About 25 mA and 16 mA, at most 34 and 23 mA |
+| 7. Switch | Set V to 1, 2 and 3 V. Measure MAIN with the lever left, middle, right | 1, 2, 3 V. If left and right are swapped, the drawing of the switch was read wrongly: write it down |
+| 8. ATTEN | +5 V into each IN, V down. Turn ATTEN left, to the click, right | −5 V, near 0 V, +5 V at `V1` to `V3`. **Write down the voltage at the click** |
+| 9. OFFSET | +5 V into OFFSET. Turn its ATTEN the same way | MAIN moves by −5, about 0 and +5 V. OUT 1 to 3 stay |
+| 10. Other channels | 10 kHz, ±5 V into IN 1, ATTEN right. Lever in the middle, IN 2 empty | At most about 2.5 mV peak of it at MAIN by the simulation with the tracks |
+| 11. Cable | A 1 V square wave through a channel, 3 m of cable at MAIN | A clean step |
+| 12. Shorts | Short OUT 1 to 3 and MAIN to ground, one after the other | The others do not move, and the output comes back at once |
+
+Expected values are calculated or simulated. Write every result down; these are the first measurements of the design.

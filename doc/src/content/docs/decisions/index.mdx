@@ -27,6 +27,16 @@ Accepted on 26 December 2026 (Tokyo).
 | Lamps driven by op amps, 2.3 mA at 5 V | A lamp on a resistor alone would stay dark over the lower part of the range |
 | No clamp for a missing −12 V rail | tzdm-vcf needs it for its 2164 chips only |
 
+## Form
+
+| Choice | Reason |
+| --- | --- |
+| 8HP, not 6HP | Three sliders, three small pots and three jacks stand side by side at 13.15 mm. In 6HP only two fit |
+| 8HP, not 10HP | The bottom row holds OFFSET, its ATTEN and MAIN, and the switch stands above MAIN. Nothing is left over, and a wider panel would only add room for fingers |
+| One board | All 92 parts fit: the parts for the hands on the front, the rest on the rear. A second board would add connectors and depth. All tracks fit on two layers, with ground copper over 72 % of the rear |
+| Jacks below, not at the left | The [common rule](https://tzdm.zudolab.dev/docs/architecture/rules/) is jacks at the left and knobs at the right, so that cables stay off the knobs. Here each channel is a column of slider, ATTEN, IN and OUT, and three columns fill the width. The jacks stand below, so hanging cables stay off the sliders and ATTEN 1 to 3. Cables from OUT 1 to 3 do hang past the switch and the ATTEN of OFFSET |
+| Power header on the rear between OUT and OFFSET | The only place where its body stays clear of the pads of the front parts |
+
 ## What changed from the accepted design
 
 The [accepted design](https://github.com/Takazudo/tzdm-central/blob/a99315101a34cf4d31b56ab772580add9144adfa/_temp-resource/tzdm-sel-v/brief.md) allowed such changes with a reason.

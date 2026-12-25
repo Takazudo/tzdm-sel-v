@@ -39,7 +39,7 @@ The panel follows the [style of all tzdm panels](https://tzdm.zudolab.dev/docs/a
 | 8 mm wide | 5.8 mm | 7.1 mm |
 | 10 mm wide | 4.8 mm | 6.1 mm |
 
-The lever moves left and right, and there is no plug at either side: the panel edge is at the right, and nothing stands within 10 mm at the left. A finger reaches it from there. The lever is 2.5 mm wide and stands out as far as the plugs' necks, so **try it on the printed page or on a real panel** before an order.
+The lever moves left and right, and there is no plug at either side: the panel edge is at the right, and nothing stands within 10 mm at the left. A finger reaches it from there. **Try it on the printed page or on a real panel** before an order.
 
 ## Parts on the front cannot touch, but the room is small
 
@@ -112,6 +112,19 @@ These are simple models and estimates. The capacitance of an open contact is an 
 | 10 N on an ATTEN pot | The board bends back 0.2 mm at most. The shaft stays inside its hole |
 
 The checks also reject 88 deliberate faults, such as swapped ends of a pot, a switch turned around, a cut common contact, or a switch too close to OUT 3.
+
+## JLCPCB assembles the board, the panel comes last
+
+Goal: [JLCPCB assembles everything](https://tzdm.zudolab.dev/docs/architecture/rules/#jlcpcb-assembles-everything). The small pots are not sold there; they are on the [list in tzdm-central](https://tzdm.zudolab.dev/docs/project/hand-parts/#parts-that-do-not-fit-the-rule-yet).
+
+1. Look along the board: every front part must lie flat on it. Correct one that does not.
+2. Compare the key slot of the header with pin 1, and pin 1 of U1 to U5 with the mark on the board. Four pins of a slider point down, two up. The terminals of the small pots point down.
+3. **Do not wash the board** once the sliders, pots and the switch are on it. JLCPCB must know this before an order. For a pot that you solder yourself: once, for 3 seconds at 350 °C or less, turned to its click.
+4. Put the [printed ring](https://github.com/Takazudo/tzdm-central/blob/main/prints/README.md) of 1.4 mm over the thread of the switch. Without it, the nut pulls the switch towards the panel and strains its solder joints.
+5. Put the panel over the threads. It lies on the steps of the jacks, 10.0 mm in front of the board. Centre the jacks in their holes, put the [washers](https://tzdm.zudolab.dev/docs/architecture/panels/#jack-holes-and-washers) on, and tighten the jack nuts first. Then put the lock washer and the nut on the switch.
+6. Check that the slider levers run freely in their slots, and that the lever of the switch reaches all three positions.
+
+Then follow the [first power-up](/docs/project/how-to-use/#test-a-new-board-outside-the-case-first).
 
 ## Holds
 
