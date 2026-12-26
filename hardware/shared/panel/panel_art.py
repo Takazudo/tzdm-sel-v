@@ -37,6 +37,7 @@ WIDE_FROM = 6                               # HP
 HP = 5.08
 MARGIN = 0.6                                # no print nearer to the panel edge
 MIN_LINE = 0.25
+THINNEST = 0.15                             # JLCCNC prints no line below this, silkscreen or laser
 LINE_TOP, LINE_FOOT = 0.25, 0.95            # line width at the top and at the foot of the panel
 FIRST, PITCH = 0.95, 3.1                    # first line from the bare metal round a part, then from line to line
 
@@ -187,44 +188,64 @@ def text(x, y, value, size, weight=700, spacing=0.1, anchor='middle'):
     return unary_union(out)
 
 
-LOGO_BOX = {'bird': (50, 50, 950, 950), 'block': (1050, 50, 1973.2, 950), 'all': (50, 50, 1973.2, 950)}
+LOGO_SIZES = 3.75, 5.1, 5.3, 5.7, 6.2      # heights in mm that panels/redraw_logo.py of tzdm-central drew the logo for
+LOGO_PARTS = {'bird': (0, 1), 'block': (10 / 9, 923.2 / 900), 'all': (0, 1923.2 / 900)}     # left edge and width at height 1
+
+
+def svg_paths(source):
+    """The filled areas of the paths in an SVG file, even-odd."""
+    from fontTools.pens.recordingPen import RecordingPen
+    from fontTools.svgLib.path import parse_path
+    found = []
+    for tag in re.findall(r'<path\b[^>]*>', source):
+        pen = RecordingPen()
+        parse_path(re.search(r'\bd="([^"]*)"', tag)[1], pen)
+        rings = []
+        for op, args in pen.value:
+            if op == 'moveTo':
+                rings.append([args[0]])
+            elif op in ('lineTo', 'curveTo', 'qCurveTo'):
+                rings[-1] += _curve([rings[-1][-1], *args], 1 if op == 'lineTo' else 6)
+        out = Polygon()
+        for r in rings:
+            if len(r) > 2:
+                out = out.symmetric_difference(make_valid(Polygon(r)))
+        if move := re.search(r'translate\(([-.\d]+)[ ,]([-.\d]+)\)', tag):
+            out = affinity.translate(out, float(move[1]), float(move[2]))
+        found.append(out)
+    return found
 
 
 @functools.cache
-def _logo(part):
-    """The tzdm logo without its background: the bird, the block with the letters, or both."""
-    if part == 'all':
-        return unary_union([_logo('bird'), _logo('block')])
-    from fontTools.pens.recordingPen import RecordingPen
-    from fontTools.svgLib.path import parse_path
-    tag = re.findall(r'<path\b[^>]*>', (ASSETS / 'tzdm-logo.svg').read_text())[{'bird': 1, 'block': 2}[part]]
-    pen = RecordingPen()
-    parse_path(re.search(r'\bd="([^"]*)"', tag)[1], pen)
-    rings = []
-    for op, args in pen.value:
-        if op == 'moveTo':
-            rings.append([args[0]])
-        elif op in ('lineTo', 'curveTo', 'qCurveTo'):
-            rings[-1] += _curve([rings[-1][-1], *args], 1 if op == 'lineTo' else 6)
-    out = Polygon()                         # even-odd, as in the file
-    for r in rings:
-        if len(r) > 2:
-            out = out.symmetric_difference(make_valid(Polygon(r)))
-    if move := re.search(r'translate\(([-.\d]+)[ ,]([-.\d]+)\)', tag):
-        out = affinity.translate(out, float(move[1]), float(move[2]))
+def _logos():
+    """The logo as redrawn for panels: (bird, block with the letters) at height 1 for each size."""
+    shapes = svg_paths((ASSETS / 'panel-logo.svg').read_text())
+    out, top = {}, 0.0
+    for i, h in enumerate(LOGO_SIZES):
+        out[h] = [affinity.scale(affinity.translate(s, 0, -top), 1 / h, 1 / h, origin=(0, 0)) for s in shapes[2 * i:2 * i + 2]]
+        top += h + 1
     return out
 
 
 def logo_width(part, h):
-    x0, y0, x1, y1 = LOGO_BOX[part]
-    return (x1 - x0) * h / (y1 - y0)
+    return LOGO_PARTS[part][1] * h
 
 
 def logo(part, x, y, h):
-    """Logo with its top left corner at (x, y) and height h."""
-    x0, y0, _, y1 = LOGO_BOX[part]
-    k = h / (y1 - y0)
-    return affinity.translate(affinity.scale(_logo(part), k, k, origin=(0, 0)), x - x0 * k, y - y0 * k)
+    """Logo with its top left corner at (x, y) and height h, from the drawing for the next smaller size: enlarging keeps lines wide enough."""
+    sizes = [size for size in LOGO_SIZES if size <= h + 1e-6]
+    if not sizes:
+        raise ValueError(f'the logo is drawn for {LOGO_SIZES[0]} mm and more, not for {h}')
+    bird, block = _logos()[sizes[-1]]
+    shape = {'bird': bird, 'block': block, 'all': unary_union([bird, block])}[part]
+    return affinity.translate(affinity.scale(shape, h, h, origin=(0, 0)), x - LOGO_PARTS[part][0] * h, y)
+
+
+def thin(shape, width=None):
+    """The places where a shape is narrower than the print allows. Sharp corners do not count."""
+    r = (width or THINNEST) / 2 - 0.0005
+    rest = polygons(shape.difference(shape.buffer(-r).buffer(r * 1.03)))
+    return [p for p in rest if max(p.bounds[2] - p.bounds[0], p.bounds[3] - p.bounds[1]) > 0.2]
 
 
 # --- names ----------------------------------------------------------------------------------------------------
@@ -604,6 +625,7 @@ def check(panel: Panel) -> list[str]:
     art, metal = draw(panel), cut(panel)
     if lost := art.difference(metal.buffer(-0.2)).area:
         out.append(f'{lost:.2f} mm2 of print within 0.2 mm of a hole or edge')
+    out += [f'print thinner than {THINNEST} mm at {p.centroid.x:.1f}, {p.centroid.y:.1f}' for p in thin(art)]
     return out
 
 
